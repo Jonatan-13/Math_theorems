@@ -565,7 +565,7 @@
       "kind": "formula",
       "text": "\\neg (\\neg A) \\equiv A"
     },
-    "topicId": "relations",
+    "topicId": "logic:relations",
     "aliases": [
       "double ¬"
     ],
@@ -580,7 +580,7 @@
       "kind": "formula",
       "text": "A \\lor A \\equiv A"
     },
-    "topicId": "relations",
+    "topicId": "logic:relations",
     "aliases": [
       "idempotency ∨",
       "idemp ∨"
@@ -596,7 +596,7 @@
       "kind": "formula",
       "text": "A \\lor B \\equiv B \\lor A"
     },
-    "topicId": "relations",
+    "topicId": "logic:relations",
     "aliases": [
       "commutativity ∨",
       "comm ∨",
@@ -614,7 +614,7 @@
       "kind": "formula",
       "text": "(A \\lor B) \\lor C \\equiv A \\lor (B \\lor C)"
     },
-    "topicId": "relations",
+    "topicId": "logic:relations",
     "aliases": [
       "associativity ∨",
       "assoc ∨"
@@ -630,7 +630,7 @@
       "kind": "formula",
       "text": "A \\land A \\equiv A"
     },
-    "topicId": "relations",
+    "topicId": "logic:relations",
     "aliases": [
       "idempotency ∧",
       "idemp ∧"
@@ -646,7 +646,7 @@
       "kind": "formula",
       "text": "A \\land B \\equiv B \\land A"
     },
-    "topicId": "relations",
+    "topicId": "logic:relations",
     "aliases": [
       "commutativity ∧",
       "comm ∧",
@@ -664,7 +664,7 @@
       "kind": "formula",
       "text": "(A \\land B) \\land C \\equiv A \\land (B \\land C)"
     },
-    "topicId": "relations",
+    "topicId": "logic:relations",
     "aliases": [
       "associativity ∧",
       "assoc ∧"
@@ -680,7 +680,7 @@
       "kind": "formula",
       "text": "A \\to A"
     },
-    "topicId": "relations",
+    "topicId": "logic:relations",
     "aliases": [
       "reflexivity →",
       "ref →"
@@ -696,7 +696,7 @@
       "kind": "formula",
       "text": "A \\equiv A"
     },
-    "topicId": "relations",
+    "topicId": "logic:relations",
     "aliases": [
       "reflexivity ≡",
       "ref ≡"
@@ -712,7 +712,7 @@
       "kind": "formula",
       "text": "(A \\equiv B) \\equiv (B \\equiv A)"
     },
-    "topicId": "relations",
+    "topicId": "logic:relations",
     "aliases": [
       "commutativity ≡",
       "comm ∨",
@@ -730,7 +730,7 @@
       "kind": "formula",
       "text": "((A \\equiv B) \\equiv C) \\equiv (A \\equiv (B \\equiv C))"
     },
-    "topicId": "relations",
+    "topicId": "logic:relations",
     "aliases": [
       "associativity ≡",
       "assoc ≡"
@@ -746,7 +746,7 @@
       "kind": "formula",
       "text": "\\neg (A \\nrightarrow A)"
     },
-    "topicId": "relations",
+    "topicId": "logic:relations",
     "aliases": [
       "irreflexivity ↛",
       "irref ↛"
@@ -762,7 +762,7 @@
       "kind": "formula",
       "text": "\\neg (A \\neq A)"
     },
-    "topicId": "relations",
+    "topicId": "logic:relations",
     "aliases": [
       "irreflexivity ≠",
       "irref ≠"
@@ -778,7 +778,7 @@
       "kind": "formula",
       "text": "(A \\neq B) \\equiv (B \\neq A)"
     },
-    "topicId": "relations",
+    "topicId": "logic:relations",
     "aliases": [
       "commutativity ≠",
       "comm ≠",
@@ -796,7 +796,7 @@
       "kind": "formula",
       "text": "((A \\neq B) \\neq C) \\equiv (A \\neq (B \\neq C))"
     },
-    "topicId": "relations",
+    "topicId": "logic:relations",
     "aliases": [
       "associativity ≠",
       "assoc ≠"
@@ -812,7 +812,7 @@
       "kind": "formula",
       "text": "\\neg \\bot"
     },
-    "topicId": "boolean-constants",
+    "topicId": "logic:boolean-constants",
     "aliases": [
       "¬⊥"
     ],
@@ -827,7 +827,7 @@
       "kind": "formula",
       "text": "A \\lor \\top"
     },
-    "topicId": "boolean-constants",
+    "topicId": "logic:boolean-constants",
     "aliases": [
       "absorption ∨",
       "abs ∨"
@@ -843,7 +843,7 @@
       "kind": "formula",
       "text": "A \\lor \\bot \\equiv A"
     },
-    "topicId": "boolean-constants",
+    "topicId": "logic:boolean-constants",
     "aliases": [
       "identity ∨",
       "id ∨"
@@ -859,7 +859,7 @@
       "kind": "formula",
       "text": "A \\land \\top \\equiv A"
     },
-    "topicId": "boolean-constants",
+    "topicId": "logic:boolean-constants",
     "aliases": [
       "identity ∧",
       "id ∧"
@@ -875,7 +875,7 @@
       "kind": "formula",
       "text": "\\neg (A \\land \\bot)"
     },
-    "topicId": "boolean-constants",
+    "topicId": "logic:boolean-constants",
     "aliases": [
       "absorption ∧",
       "abs ∧"
@@ -891,7 +891,7 @@
       "kind": "formula",
       "text": "A \\to \\top"
     },
-    "topicId": "boolean-constants",
+    "topicId": "logic:boolean-constants",
     "aliases": [
       "absorption →",
       "abs →"
@@ -907,7 +907,7 @@
       "kind": "formula",
       "text": "\\bot \\to A"
     },
-    "topicId": "boolean-constants",
+    "topicId": "logic:boolean-constants",
     "aliases": [
       "absorption →",
       "abs →"
@@ -923,7 +923,7 @@
       "kind": "formula",
       "text": "\\top \\to A \\equiv A"
     },
-    "topicId": "boolean-constants",
+    "topicId": "logic:boolean-constants",
     "aliases": [
       "identity →",
       "id →"
@@ -939,7 +939,7 @@
       "kind": "formula",
       "text": "A \\to \\bot \\equiv \\neg A"
     },
-    "topicId": "boolean-constants",
+    "topicId": "logic:boolean-constants",
     "aliases": [
       "¬ as →"
     ],
@@ -954,7 +954,7 @@
       "kind": "formula",
       "text": "A \\equiv \\top \\equiv A"
     },
-    "topicId": "boolean-constants",
+    "topicId": "logic:boolean-constants",
     "aliases": [
       "identity ≡",
       "id ≡"
@@ -970,7 +970,7 @@
       "kind": "formula",
       "text": "A \\equiv \\bot \\equiv \\neg A"
     },
-    "topicId": "boolean-constants",
+    "topicId": "logic:boolean-constants",
     "aliases": [
       "¬ as ≡",
       "contradiction ≡",
@@ -987,7 +987,7 @@
       "kind": "formula",
       "text": "\\neg (A \\nrightarrow \\top)"
     },
-    "topicId": "boolean-constants",
+    "topicId": "logic:boolean-constants",
     "aliases": [
       "absorption ↛",
       "abs ↛"
@@ -1003,7 +1003,7 @@
       "kind": "formula",
       "text": "\\neg (\\bot \\nrightarrow A)"
     },
-    "topicId": "boolean-constants",
+    "topicId": "logic:boolean-constants",
     "aliases": [
       "absorption ↛",
       "abs ↛"
@@ -1019,7 +1019,7 @@
       "kind": "formula",
       "text": "\\top \\nrightarrow A \\equiv \\neg A"
     },
-    "topicId": "boolean-constants",
+    "topicId": "logic:boolean-constants",
     "aliases": [
       "¬ as ↛"
     ],
@@ -1034,7 +1034,7 @@
       "kind": "formula",
       "text": "A \\nrightarrow \\bot \\equiv A"
     },
-    "topicId": "boolean-constants",
+    "topicId": "logic:boolean-constants",
     "aliases": [
       "identity ↛",
       "id ↛"
@@ -1050,7 +1050,7 @@
       "kind": "formula",
       "text": "(A \\neq \\top) \\equiv \\neg A"
     },
-    "topicId": "boolean-constants",
+    "topicId": "logic:boolean-constants",
     "aliases": [
       "¬ as ≠",
       "excluded middle ≠",
@@ -1067,7 +1067,7 @@
       "kind": "formula",
       "text": "(A \\neq \\bot) \\equiv A"
     },
-    "topicId": "boolean-constants",
+    "topicId": "logic:boolean-constants",
     "aliases": [
       "identity ≠",
       "id ≠"
@@ -1083,7 +1083,7 @@
       "kind": "formula",
       "text": "A \\equiv B \\equiv \\neg A \\equiv \\neg B"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "switch ¬",
       "switch ¬ ≡"
@@ -1099,7 +1099,7 @@
       "kind": "formula",
       "text": "((A \\neq B) \\equiv C) \\equiv (A \\neq (B \\equiv C))"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "associativity ≠ ≡",
       "assoc ≠ ≡"
@@ -1115,7 +1115,7 @@
       "kind": "formula",
       "text": "(A \\neq B \\equiv C) \\equiv (A \\equiv B \\neq C)"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "double ≠",
       "exchange ≠ ≡",
@@ -1132,7 +1132,7 @@
       "kind": "formula",
       "text": "A \\neq B \\equiv \\neg A \\neq \\neg B"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "switch ¬",
       "switch ¬ ≠"
@@ -1148,7 +1148,7 @@
       "kind": "formula",
       "text": "A \\equiv B \\equiv \\neg A \\neq B"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "≡ as ≠"
     ],
@@ -1163,7 +1163,7 @@
       "kind": "formula",
       "text": "A \\neq B \\equiv \\neg A \\equiv B"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "≠ as ≡"
     ],
@@ -1178,7 +1178,7 @@
       "kind": "formula",
       "text": "\\top \\equiv \\neg \\bot"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "⊤ as ⊥",
       "¬⊥"
@@ -1194,7 +1194,7 @@
       "kind": "formula",
       "text": "\\bot \\equiv \\neg \\top"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "⊥ as ⊤",
       "¬⊤"
@@ -1210,7 +1210,7 @@
       "kind": "formula",
       "text": "A \\lor B \\equiv \\neg (\\neg A \\land \\neg B)"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "DeMorgan"
     ],
@@ -1225,7 +1225,7 @@
       "kind": "formula",
       "text": "A \\land B \\equiv \\neg (\\neg A \\lor \\neg B)"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "DeMorgan"
     ],
@@ -1240,7 +1240,7 @@
       "kind": "formula",
       "text": "\\neg (A \\lor B) \\equiv \\neg A \\land \\neg B"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "¬ over ∨"
     ],
@@ -1255,7 +1255,7 @@
       "kind": "formula",
       "text": "\\neg (A \\land B) \\equiv \\neg A \\lor \\neg B"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "¬ over ∧"
     ],
@@ -1270,7 +1270,7 @@
       "kind": "formula",
       "text": "A \\lor B \\equiv \\neg A \\to B"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "∨ as →"
     ],
@@ -1285,7 +1285,7 @@
       "kind": "formula",
       "text": "A \\land B \\equiv A \\nrightarrow \\neg B"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "∧ as ↛"
     ],
@@ -1300,7 +1300,7 @@
       "kind": "formula",
       "text": "A \\to B \\equiv \\neg A \\lor B"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "→ as ∨"
     ],
@@ -1315,7 +1315,7 @@
       "kind": "formula",
       "text": "A \\nrightarrow B \\equiv A \\land \\neg B"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "↛ as ∧"
     ],
@@ -1330,7 +1330,7 @@
       "kind": "formula",
       "text": "\\neg (A \\to B) \\equiv A \\land \\neg B"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "¬ over →"
     ],
@@ -1345,7 +1345,7 @@
       "kind": "formula",
       "text": "\\neg (A \\nrightarrow B) \\equiv A \\to B"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "→ as ↛",
       "¬ over ↛"
@@ -1361,7 +1361,7 @@
       "kind": "formula",
       "text": "\\neg (A \\equiv B) \\equiv \\neg A \\equiv B"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "¬ over ≡"
     ],
@@ -1376,7 +1376,7 @@
       "kind": "formula",
       "text": "\\neg (A \\neq B) \\equiv A \\equiv B"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "¬ over ≠",
       "≡ as ≠"
@@ -1392,7 +1392,7 @@
       "kind": "formula",
       "text": "A \\lor (B \\lor C) \\equiv (A \\lor B) \\lor (A \\lor C)"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "∨ dist ∨"
     ],
@@ -1407,7 +1407,7 @@
       "kind": "formula",
       "text": "A \\land (B \\land C) \\equiv (A \\land B) \\land (A \\land C)"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "∧ dist ∧"
     ],
@@ -1422,7 +1422,7 @@
       "kind": "formula",
       "text": "A \\lor (B \\land C) \\equiv (A \\lor B) \\land (A \\lor C)"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "∨ dist ∧"
     ],
@@ -1437,7 +1437,7 @@
       "kind": "formula",
       "text": "A \\land (B \\lor C) \\equiv (A \\land B) \\lor (A \\land C)"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "∧ dist ∨"
     ],
@@ -1452,7 +1452,7 @@
       "kind": "formula",
       "text": "A \\land B \\to C \\lor D \\equiv A \\land \\neg C \\to \\neg B \\lor D"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "contrapositive",
       "contrapos"
@@ -1468,7 +1468,7 @@
       "kind": "formula",
       "text": "A \\land B \\nrightarrow C \\lor D \\equiv A \\land \\neg C \\nrightarrow \\neg B \\lor D"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "contrapositive",
       "contrapos"
@@ -1484,7 +1484,7 @@
       "kind": "formula",
       "text": "A \\to (B \\to C) \\equiv A \\land B \\to C"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "coupling"
     ],
@@ -1499,7 +1499,7 @@
       "kind": "formula",
       "text": "(A \\nrightarrow B) \\nrightarrow C \\equiv A \\nrightarrow B \\lor C"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "coupling",
       "coupling ↛"
@@ -1515,7 +1515,7 @@
       "kind": "formula",
       "text": "A \\lor (B \\to C) \\equiv A \\lor B \\to A \\lor C"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "∨ dist →"
     ],
@@ -1530,7 +1530,7 @@
       "kind": "formula",
       "text": "A \\land (B \\nrightarrow C) \\equiv A \\land B \\nrightarrow A \\land C"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "∧ dist ↛"
     ],
@@ -1545,7 +1545,7 @@
       "kind": "formula",
       "text": "A \\equiv B \\equiv (A \\to B) \\land (B \\to A)"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "double →",
       "mutual →",
@@ -1562,7 +1562,7 @@
       "kind": "formula",
       "text": "A \\neq B \\equiv (A \\nrightarrow B) \\lor (B \\nrightarrow A)"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "≠ as double ↛"
     ],
@@ -1577,7 +1577,7 @@
       "kind": "formula",
       "text": "A \\lor (B \\equiv C) \\equiv A \\lor B \\equiv A \\lor C"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "∨ dist ≡"
     ],
@@ -1592,7 +1592,7 @@
       "kind": "formula",
       "text": "A \\land (B \\neq C) \\equiv A \\land B \\neq A \\land C"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "∧ dist ≠"
     ],
@@ -1607,7 +1607,7 @@
       "kind": "formula",
       "text": "A \\to (B \\equiv C) \\equiv A \\to B \\equiv A \\to B"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "→ dist ≡"
     ],
@@ -1622,7 +1622,7 @@
       "kind": "formula",
       "text": "A \\nleftarrow (B \\neq C) \\equiv A \\nleftarrow B \\neq A \\nleftarrow C"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "↚ dist ≠"
     ],
@@ -1637,7 +1637,7 @@
       "kind": "formula",
       "text": "A \\lor B \\equiv \\neg A \\lor B \\equiv B"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "∨ as ∨",
       "∨ as ∨ ≡"
@@ -1653,7 +1653,7 @@
       "kind": "formula",
       "text": "A \\land B \\equiv A \\land \\neg B \\neq A"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "∧ as ∧",
       "∧ as ∧ ≠"
@@ -1669,7 +1669,7 @@
       "kind": "formula",
       "text": "A \\to B \\equiv A \\lor B \\equiv B"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "→ as ∨ ≡",
       "∨ as → ≡",
@@ -1687,7 +1687,7 @@
       "kind": "formula",
       "text": "A \\nrightarrow B \\equiv A \\land B \\neq A"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "↛ as ∧ ≠",
       "∧ as ↛ ≠",
@@ -1705,7 +1705,7 @@
       "kind": "formula",
       "text": "A \\lor B \\equiv \\neg A \\land B \\neq A"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "∨ as ∧ ≠"
     ],
@@ -1720,7 +1720,7 @@
       "kind": "formula",
       "text": "A \\land B \\equiv A \\lor \\neg B \\equiv B"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "∧ as ∨ ≡"
     ],
@@ -1735,7 +1735,7 @@
       "kind": "formula",
       "text": "A \\to B \\equiv A \\land B \\equiv A"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "→ as ∧ ≡",
       "∧ as → ≡"
@@ -1751,7 +1751,7 @@
       "kind": "formula",
       "text": "A \\nrightarrow B \\equiv A \\lor B \\neq B"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "↛ as ∨ ≠",
       "∨ as ↛ ≠"
@@ -1767,7 +1767,7 @@
       "kind": "formula",
       "text": "(B \\equiv C) \\lor A \\equiv B \\to A \\equiv C \\to A"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "∨ pseudo-dist ≡"
     ],
@@ -1782,7 +1782,7 @@
       "kind": "formula",
       "text": "A \\land (B \\neq C) \\equiv A \\nrightarrow B \\neq A \\nrightarrow C"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "∧ pseudo-dist ≠"
     ],
@@ -1797,7 +1797,7 @@
       "kind": "formula",
       "text": "A \\to (B \\equiv C) \\equiv A \\land B \\equiv A \\land C"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "→ pseudo-dist ≡"
     ],
@@ -1812,7 +1812,7 @@
       "kind": "formula",
       "text": "A \\nleftarrow (B \\neq C) \\equiv A \\lor B \\neq A \\lor C"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "↚ pseudo-dist ≠"
     ],
@@ -1827,7 +1827,7 @@
       "kind": "formula",
       "text": "(A \\equiv B) \\land C \\to (E_x \\langle A \\rangle \\equiv E_x \\langle B \\rangle) \\lor D"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Leibniz ≡",
@@ -1844,7 +1844,7 @@
       "kind": "formula",
       "text": "A \\to (E_x \\langle A \\rangle \\equiv E_x \\langle \\top \\rangle)"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Leibniz ⊤",
@@ -1861,7 +1861,7 @@
       "kind": "formula",
       "text": "\\neg A \\to (E_x \\langle A \\rangle \\equiv E_x \\langle \\bot \\rangle)"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Leibniz ⊥",
@@ -1878,7 +1878,7 @@
       "kind": "formula",
       "text": "(A \\equiv B) \\land C \\to E_x \\langle A \\rangle \\lor D \\equiv (A \\equiv B) \\land C \\to E_x \\langle B \\rangle \\lor D"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Leibniz ≡"
@@ -1894,7 +1894,7 @@
       "kind": "formula",
       "text": "A \\land C \\to E_x \\langle A \\rangle \\lor D \\equiv A \\land C \\to E_x \\langle \\top \\rangle \\lor D"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Leibniz ⊤",
@@ -1911,7 +1911,7 @@
       "kind": "formula",
       "text": "\\neg A \\land C \\to E_x \\langle A \\rangle \\lor D \\equiv \\neg A \\land C \\to E_x \\langle \\bot \\rangle \\lor D"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Leibniz ⊥",
@@ -1928,7 +1928,7 @@
       "kind": "formula",
       "text": "(A \\equiv B) \\land C \\nrightarrow E_x \\langle A \\rangle \\lor D \\equiv (A \\equiv B) \\land C \\nrightarrow E_x \\langle B \\rangle \\lor D"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Leibniz ≡"
@@ -1944,7 +1944,7 @@
       "kind": "formula",
       "text": "A \\land C \\nrightarrow E_x \\langle A \\rangle \\lor D \\equiv A \\land C \\nrightarrow E_x \\langle \\top \\rangle \\lor D"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Leibniz ⊤",
@@ -1961,7 +1961,7 @@
       "kind": "formula",
       "text": "\\neg A \\land C \\nrightarrow E_x \\langle A \\rangle \\lor D \\equiv \\neg A \\land C \\nrightarrow E_x \\langle \\bot \\rangle \\lor D"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Leibniz ⊥",
@@ -1978,7 +1978,7 @@
       "kind": "formula",
       "text": "C \\land E_x \\langle A \\rangle \\to D \\lor (A \\neq B) \\equiv C \\land E_x \\langle B \\rangle \\to D \\lor (A \\neq B)"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Leibniz ≠"
@@ -1994,7 +1994,7 @@
       "kind": "formula",
       "text": "C \\land E_x \\langle A \\rangle \\to D \\lor \\neg A \\equiv C \\land E_x \\langle \\top \\rangle \\to D \\lor \\neg A"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Leibniz ⊤",
@@ -2011,7 +2011,7 @@
       "kind": "formula",
       "text": "C \\land E_x \\langle A \\rangle \\to D \\lor A \\equiv C \\land E_x \\langle \\bot \\rangle \\to D \\lor A"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Leibniz ⊥",
@@ -2028,7 +2028,7 @@
       "kind": "formula",
       "text": "C \\land E_x \\langle A \\rangle \\nrightarrow D \\lor (A \\neq B) \\equiv C \\land E_x \\langle B \\rangle \\nrightarrow D \\lor (A \\neq B)"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Leibniz ≠"
@@ -2044,7 +2044,7 @@
       "kind": "formula",
       "text": "C \\land E_x \\langle A \\rangle \\nrightarrow D \\lor \\neg A \\equiv C \\land E_x \\langle \\top \\rangle \\nrightarrow D \\lor \\neg A"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Leibniz ⊤",
@@ -2061,7 +2061,7 @@
       "kind": "formula",
       "text": "C \\land E_x \\langle A \\rangle \\nrightarrow D \\lor A \\equiv C \\land E_x \\langle \\bot \\rangle \\nrightarrow D \\lor A"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Leibniz ⊥",
@@ -2078,7 +2078,7 @@
       "kind": "formula",
       "text": "(A \\equiv B) \\land E_x \\langle A \\rangle \\equiv (A \\equiv B) \\land E_x \\langle B \\rangle"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Leibniz in ∧",
@@ -2095,7 +2095,7 @@
       "kind": "formula",
       "text": "A \\land E_x \\langle A \\rangle \\equiv A \\land E_x \\langle \\top \\rangle"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Leibniz in ∧",
@@ -2112,7 +2112,7 @@
       "kind": "formula",
       "text": "\\neg A \\land E_x \\langle A \\rangle \\equiv \\neg A \\land E_x \\langle \\bot \\rangle"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Leibniz in ∧",
@@ -2129,7 +2129,7 @@
       "kind": "formula",
       "text": "(A \\neq B) \\lor E_x \\langle A \\rangle \\equiv (A \\neq B) \\lor E_x \\langle B \\rangle"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Leibniz in ∨",
@@ -2146,7 +2146,7 @@
       "kind": "formula",
       "text": "\\neg A \\lor E_x \\langle A \\rangle \\equiv \\neg A \\lor E_x \\langle \\top \\rangle"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Leibniz in ∨",
@@ -2163,7 +2163,7 @@
       "kind": "formula",
       "text": "A \\lor E_x \\langle A \\rangle \\equiv A \\lor E_x \\langle \\bot \\rangle"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Leibniz in ∨",
@@ -2180,7 +2180,7 @@
       "kind": "formula",
       "text": "A_x \\langle B \\rangle \\equiv B \\to A_x \\langle \\top \\rangle \\equiv \\neg B \\to A_x \\langle \\bot \\rangle"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Shannon",
@@ -2197,7 +2197,7 @@
       "kind": "formula",
       "text": "A_x \\langle B \\rangle \\equiv A_x \\langle \\top \\rangle \\to \\neg B \\neq A_x \\langle \\bot \\rangle \\to B"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Shannon",
@@ -2214,7 +2214,7 @@
       "kind": "formula",
       "text": "A_x \\langle B \\rangle \\equiv B \\nrightarrow A_x \\langle \\top \\rangle \\equiv \\neg B \\nrightarrow A_x \\langle \\bot \\rangle"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Shannon",
@@ -2231,7 +2231,7 @@
       "kind": "formula",
       "text": "A_x \\langle B \\rangle \\equiv A_x \\langle \\top \\rangle \\nrightarrow \\neg B \\neq A_x \\langle \\bot \\rangle \\nrightarrow B"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Shannon",
@@ -2248,7 +2248,7 @@
       "kind": "formula",
       "text": "A_x \\langle B \\rangle \\equiv \\neg B \\lor A_x \\langle \\top \\rangle \\equiv B \\lor A_x \\langle \\bot \\rangle"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Shannon",
@@ -2265,7 +2265,7 @@
       "kind": "formula",
       "text": "A_x \\langle B \\rangle \\equiv B \\land A_x \\langle \\top \\rangle \\neq \\neg B \\land A_x \\langle \\bot \\rangle"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Shannon",
@@ -2282,7 +2282,7 @@
       "kind": "formula",
       "text": "A_x \\langle B \\rangle \\equiv (B \\to A_x \\langle \\top \\rangle) \\land (\\neg B \\to A_x \\langle \\bot \\rangle)"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Shannon",
@@ -2299,7 +2299,7 @@
       "kind": "formula",
       "text": "A_x \\langle B \\rangle \\equiv (A_x \\langle \\top \\rangle \\nrightarrow \\neg B) \\lor (A_x \\langle \\bot \\rangle \\to B)"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Shannon",
@@ -2316,7 +2316,7 @@
       "kind": "formula",
       "text": "A_x \\langle B \\rangle \\equiv (\\neg B \\lor A_x \\langle \\top \\rangle) \\land (B \\lor A_x \\langle \\bot \\rangle)"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Shannon",
@@ -2333,7 +2333,7 @@
       "kind": "formula",
       "text": "A_x \\langle B \\rangle \\equiv (B \\land A_x \\langle \\top \\rangle) \\lor (\\neg B \\land A_x \\langle \\bot \\rangle)"
     },
-    "topicId": "substitutions",
+    "topicId": "logic:substitutions",
     "aliases": [
       "Leibniz",
       "Shannon",
@@ -2350,7 +2350,7 @@
       "kind": "formula",
       "text": "A \\land (B \\lor C) \\to C \\lor D \\equiv A \\land B \\to C \\lor D"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs → in ant",
       "abs → ant"
@@ -2366,7 +2366,7 @@
       "kind": "formula",
       "text": "A \\land (B \\lor C) \\nrightarrow C \\lor D \\equiv A \\land B \\nrightarrow C \\lor D"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ↛ in ant",
       "abs ↛ ant"
@@ -2382,7 +2382,7 @@
       "kind": "formula",
       "text": "A \\land B \\to (B \\land C) \\lor D \\equiv A \\land B \\to C \\lor D"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs → in succ",
       "abs → succ"
@@ -2398,7 +2398,7 @@
       "kind": "formula",
       "text": "A \\land (B \\lor C) \\nrightarrow C \\lor D \\equiv A \\land B \\nrightarrow C \\lor D"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ↛ in succ",
       "abs ↛ succ"
@@ -2414,7 +2414,7 @@
       "kind": "formula",
       "text": "A \\lor \\neg A"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "excluded middle",
       "ex mid"
@@ -2430,7 +2430,7 @@
       "kind": "formula",
       "text": "\\neg (A \\land \\neg A)"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "contrad ∧"
     ],
@@ -2445,7 +2445,7 @@
       "kind": "formula",
       "text": "A \\to \\neg A \\equiv \\neg A"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2458,7 +2458,7 @@
       "kind": "formula",
       "text": "\\neg A \\nrightarrow A \\equiv \\neg A"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2471,7 +2471,7 @@
       "kind": "formula",
       "text": "(A \\equiv B) \\lor (A \\neq B)"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "excluded middle",
       "ex mid"
@@ -2487,7 +2487,7 @@
       "kind": "formula",
       "text": "(A \\to B) \\lor (B \\to C)"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "ant or succ"
     ],
@@ -2502,7 +2502,7 @@
       "kind": "formula",
       "text": "\\neg ((A \\nrightarrow B) \\land (B \\nrightarrow C))"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "ant nor succ ↛"
     ],
@@ -2517,7 +2517,7 @@
       "kind": "formula",
       "text": "(A \\nrightarrow B) \\to (B \\to C)"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "ant or succ",
       "ant or succ ↛"
@@ -2533,7 +2533,7 @@
       "kind": "formula",
       "text": "A \\land B \\to A \\lor C"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "∧ → ∨",
       "weak"
@@ -2549,7 +2549,7 @@
       "kind": "formula",
       "text": "A \\to A \\lor B"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "weak ∨"
     ],
@@ -2564,7 +2564,7 @@
       "kind": "formula",
       "text": "A \\land B \\to A"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "weak ∧"
     ],
@@ -2579,7 +2579,7 @@
       "kind": "formula",
       "text": "A \\lor (A \\to B)"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ∨ →",
       "abs ∨ (→)",
@@ -2596,7 +2596,7 @@
       "kind": "formula",
       "text": "\\neg (A \\land (B \\nrightarrow A))"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2609,7 +2609,7 @@
       "kind": "formula",
       "text": "A \\to (B \\to A)"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs → →",
       "abs → (→)",
@@ -2626,7 +2626,7 @@
       "kind": "formula",
       "text": "(A \\nrightarrow B) \\to A"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ← ↛",
       "abs (↛) →",
@@ -2643,7 +2643,7 @@
       "kind": "formula",
       "text": "\\neg A \\to (A \\to B)"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ¬ → →",
       "abs ¬ → (→)",
@@ -2660,7 +2660,7 @@
       "kind": "formula",
       "text": "(B \\nrightarrow A) \\to \\neg A"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ¬ ← ↛",
       "abs (↛) → ¬",
@@ -2677,7 +2677,7 @@
       "kind": "formula",
       "text": "A \\land B \\to (A \\to B)"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "∧ → →"
     ],
@@ -2692,7 +2692,7 @@
       "kind": "formula",
       "text": "(A \\nrightarrow B) \\to A \\lor B"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "↛ → ∨"
     ],
@@ -2707,7 +2707,7 @@
       "kind": "formula",
       "text": "A \\land B \\to (A \\equiv B)"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "∧ → ≡"
     ],
@@ -2722,7 +2722,7 @@
       "kind": "formula",
       "text": "(A \\neq B) \\to A \\lor B"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "≠ → ∨"
     ],
@@ -2737,7 +2737,7 @@
       "kind": "formula",
       "text": "(A \\nrightarrow B) \\to (A \\neq B)"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "↛ → ≠"
     ],
@@ -2752,7 +2752,7 @@
       "kind": "formula",
       "text": "(A \\equiv B) \\to (A \\to B)"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "≡ → →"
     ],
@@ -2767,7 +2767,7 @@
       "kind": "formula",
       "text": "A \\lor (A \\land B) \\equiv A"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ∨ ∧",
       "abs ∨ (∧)",
@@ -2784,7 +2784,7 @@
       "kind": "formula",
       "text": "A \\land (A \\lor B) \\equiv A"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ∧ ∨",
       "abs ∧ (∨)",
@@ -2801,7 +2801,7 @@
       "kind": "formula",
       "text": "A \\lor (A \\nrightarrow B) \\equiv A"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ∨ ↛",
       "abs ∨ (↛)",
@@ -2819,7 +2819,7 @@
       "kind": "formula",
       "text": "A \\land (B \\to A) \\equiv A"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ∧ →",
       "abs ∧ (→)",
@@ -2837,7 +2837,7 @@
       "kind": "formula",
       "text": "(A \\to B) \\to A \\equiv A"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ← →",
       "abs (→) →",
@@ -2855,7 +2855,7 @@
       "kind": "formula",
       "text": "A \\nrightarrow (B \\nrightarrow A) \\equiv A"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ↛ ↛",
       "abs ↛ (↛)",
@@ -2873,7 +2873,7 @@
       "kind": "formula",
       "text": "A \\lor (\\neg A \\land B) \\equiv A \\lor B"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ∨ ¬ ∧",
       "abs ∨ (¬ ∧)",
@@ -2890,7 +2890,7 @@
       "kind": "formula",
       "text": "A \\land (\\neg A \\lor B) \\equiv A \\land B"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ∧ ¬ ∨",
       "abs ∧ (¬ ∨)",
@@ -2907,7 +2907,7 @@
       "kind": "formula",
       "text": "A \\lor (B \\nrightarrow A) \\equiv A \\lor B"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ∨ ↛",
       "abs ∨ (↛)",
@@ -2925,7 +2925,7 @@
       "kind": "formula",
       "text": "A \\land (A \\to B) \\equiv A \\land B"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ∧ →",
       "abs ∧ (→)",
@@ -2943,7 +2943,7 @@
       "kind": "formula",
       "text": "A \\lor (A \\neq B) \\equiv A \\lor B"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ∨ ≠",
       "abs ∨ (≠)",
@@ -2960,7 +2960,7 @@
       "kind": "formula",
       "text": "A \\land (A \\equiv B) \\equiv A \\land B"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ∧ ≡",
       "abs ∧ (≡)",
@@ -2977,7 +2977,7 @@
       "kind": "formula",
       "text": "(A \\to B) \\to B \\equiv A \\lor B"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ← →",
       "abs (→) →",
@@ -2995,7 +2995,7 @@
       "kind": "formula",
       "text": "A \\nrightarrow (A \\nrightarrow B) \\equiv A \\land B"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ↛ ↛",
       "abs ↛ (↛)",
@@ -3013,7 +3013,7 @@
       "kind": "formula",
       "text": "(A \\equiv B) \\to A \\equiv A \\lor B"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ← ≡",
       "abs (≡) →",
@@ -3030,7 +3030,7 @@
       "kind": "formula",
       "text": "A \\nrightarrow (A \\neq B) \\equiv A \\land B"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ↛ ≠",
       "abs ↛ (≠)",
@@ -3047,7 +3047,7 @@
       "kind": "formula",
       "text": "B \\lor (A \\to B) \\equiv A \\to B"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ∨ →",
       "abs ∨ (→)",
@@ -3064,7 +3064,7 @@
       "kind": "formula",
       "text": "A \\land (A \\nrightarrow B) \\equiv A \\nrightarrow B"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ∧ ↛",
       "abs ∧ (↛)",
@@ -3081,7 +3081,7 @@
       "kind": "formula",
       "text": "B \\lor (A \\equiv B) \\equiv A \\to B"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ∨ ≡",
       "abs ∨ (≡)",
@@ -3098,7 +3098,7 @@
       "kind": "formula",
       "text": "A \\land (A \\neq B) \\equiv A \\nrightarrow B"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ∧ ≠",
       "abs ∧ (≠)",
@@ -3115,7 +3115,7 @@
       "kind": "formula",
       "text": "A \\to (A \\to B) \\equiv A \\to B"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs → →",
       "abs → (→)",
@@ -3133,7 +3133,7 @@
       "kind": "formula",
       "text": "(A \\nrightarrow B) \\nrightarrow B \\equiv A \\nrightarrow B"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ↚ ↛",
       "abs (↛) ↛",
@@ -3151,7 +3151,7 @@
       "kind": "formula",
       "text": "A \\to A \\land B \\equiv A \\to B"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs → ∧",
       "abs → (∧)",
@@ -3168,7 +3168,7 @@
       "kind": "formula",
       "text": "A \\lor B \\nrightarrow B \\equiv A \\nrightarrow B"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ↚ ∨",
       "abs (∨) ↛",
@@ -3185,7 +3185,7 @@
       "kind": "formula",
       "text": "A \\to (A \\equiv B) \\equiv A \\to B"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs → ≡",
       "abs → (≡)",
@@ -3202,7 +3202,7 @@
       "kind": "formula",
       "text": "A \\nrightarrow (A \\equiv B) \\equiv A \\nrightarrow B"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ↛ ≡",
       "abs ↛ (≡)",
@@ -3219,7 +3219,7 @@
       "kind": "formula",
       "text": "(A \\neq B) \\to A \\equiv B \\to A"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ← ≠",
       "abs (≠) →",
@@ -3236,7 +3236,7 @@
       "kind": "formula",
       "text": "(A \\neq B) \\nrightarrow A \\equiv B \\nrightarrow A"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "abs ↚ ≠",
       "abs (≠) ↛",
@@ -3253,7 +3253,7 @@
       "kind": "formula",
       "text": "A \\land (A \\to B) \\to B"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [],
     "source": {
       "file": "logic_theorems.pdf",
@@ -3266,7 +3266,7 @@
       "kind": "formula",
       "text": "B \\to A \\lor (B \\nrightarrow A)"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [],
     "source": {
       "file": "logic_theorems.pdf",
@@ -3279,7 +3279,7 @@
       "kind": "formula",
       "text": "A \\land (A \\equiv B) \\to B"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [],
     "source": {
       "file": "logic_theorems.pdf",
@@ -3292,7 +3292,7 @@
       "kind": "formula",
       "text": "B \\to A \\lor (A \\neq B)"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [],
     "source": {
       "file": "logic_theorems.pdf",
@@ -3305,7 +3305,7 @@
       "kind": "formula",
       "text": "(B \\to C) \\lor A \\equiv B \\to C \\lor A"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "assoc succ (→) ∨",
       "assoc ∨ succ (→)"
@@ -3321,7 +3321,7 @@
       "kind": "formula",
       "text": "A \\land (B \\nrightarrow C) \\equiv A \\land B \\nrightarrow C"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "assoc ant (↛) ∧",
       "assoc ∧ ant (↛)"
@@ -3337,7 +3337,7 @@
       "kind": "formula",
       "text": "A \\lor (B \\to C) \\equiv C \\lor (B \\to A)"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "comm succ (→) ∨",
       "comm ∨ succ (→)"
@@ -3353,7 +3353,7 @@
       "kind": "formula",
       "text": "(C \\nrightarrow B) \\land A \\equiv (A \\nrightarrow B) \\land C"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "comm ant (↛) ∧",
       "comm ∧ ant (↛)"
@@ -3369,7 +3369,7 @@
       "kind": "formula",
       "text": "A \\nrightarrow (B \\to C) \\equiv A \\land B \\nrightarrow C"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "coupling ↛ →",
       "coupling ↛ (→)"
@@ -3385,7 +3385,7 @@
       "kind": "formula",
       "text": "(A \\nrightarrow B) \\to C \\equiv A \\to B \\lor C"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [
       "coupling ↛ →",
       "coupling (↛) →"
@@ -3401,7 +3401,7 @@
       "kind": "formula",
       "text": "(A \\to B) \\to C \\neq \\neg C \\nrightarrow (\\neg B \\nrightarrow \\neg A)"
     },
-    "topicId": "other",
+    "topicId": "logic:other",
     "aliases": [],
     "source": {
       "file": "logic_theorems.pdf",
@@ -3414,7 +3414,7 @@
       "kind": "formula",
       "text": "A \\lor B \\equiv (A \\land B) \\lor (A \\neq B)"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "∨ as ∧ ∨ ≠",
       "cases of ∨",
@@ -3431,7 +3431,7 @@
       "kind": "formula",
       "text": "A \\land B \\equiv (A \\lor B) \\land (A \\equiv B)"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "∧ as ∨ ∧ ≡"
     ],
@@ -3446,7 +3446,7 @@
       "kind": "formula",
       "text": "A \\to B \\equiv (B \\nrightarrow A) \\lor (A \\equiv B)"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "→ as ↛ ∨ ≡",
       "cases of →",
@@ -3463,7 +3463,7 @@
       "kind": "formula",
       "text": "A \\nrightarrow B \\equiv (B \\to A) \\land (A \\neq B)"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "↛ as → ∧ ≠"
     ],
@@ -3478,7 +3478,7 @@
       "kind": "formula",
       "text": "A \\equiv B \\equiv (A \\land B) \\lor (\\neg A \\land \\neg B)"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "cases of ≡",
       "≡ cases"
@@ -3494,7 +3494,7 @@
       "kind": "formula",
       "text": "A \\neq B \\equiv (A \\land \\neg B) \\lor (B \\land \\neg A)"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "cases of ≠",
       "≠ cases"
@@ -3510,7 +3510,7 @@
       "kind": "formula",
       "text": "A \\equiv B \\equiv (A \\lor B) \\to (A \\land B)"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "≡ as ∨ → ∧"
     ],
@@ -3525,7 +3525,7 @@
       "kind": "formula",
       "text": "A \\neq B \\equiv A \\lor B \\nrightarrow A \\land B"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "≠ as ∨ ↛ ∧"
     ],
@@ -3540,7 +3540,7 @@
       "kind": "formula",
       "text": "A \\equiv B \\equiv A \\lor B \\equiv A \\land B"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "golden rule"
     ],
@@ -3555,7 +3555,7 @@
       "kind": "formula",
       "text": "A \\neq B \\equiv A \\to B \\equiv B \\nrightarrow A"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "¬ golden rule"
     ],
@@ -3570,7 +3570,7 @@
       "kind": "formula",
       "text": "A \\equiv B \\equiv A \\to B \\equiv B \\to A"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "→ golden rule",
       "≡ as → ≡ ←"
@@ -3586,7 +3586,7 @@
       "kind": "formula",
       "text": "A \\equiv B \\equiv A \\nrightarrow B \\equiv B \\nrightarrow A"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "↛ golden rule",
       "≡ as ↛ ≡ ↚"
@@ -3602,7 +3602,7 @@
       "kind": "formula",
       "text": "A \\neq B \\equiv A \\to \\neg B \\equiv \\neg A \\to B"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [
       "≠ as → ≡ →"
     ],
@@ -3617,7 +3617,7 @@
       "kind": "formula",
       "text": "\\neg A \\equiv (A \\to B) \\land (B \\to \\neg A)"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [],
     "source": {
       "file": "logic_theorems.pdf",
@@ -3633,7 +3633,7 @@
       "kind": "formula",
       "text": "\\neg A \\equiv A \\land B \\equiv A \\land \\neg B"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [],
     "source": {
       "file": "logic_theorems.pdf",
@@ -3646,7 +3646,7 @@
       "kind": "formula",
       "text": "\\neg A \\equiv A \\land B \\equiv A \\nrightarrow B"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [],
     "source": {
       "file": "logic_theorems.pdf",
@@ -3659,7 +3659,7 @@
       "kind": "formula",
       "text": "\\neg A \\equiv A \\to B \\equiv A \\to \\neg B"
     },
-    "topicId": "equivalences",
+    "topicId": "logic:equivalences",
     "aliases": [],
     "source": {
       "file": "logic_theorems.pdf",
@@ -3672,7 +3672,7 @@
       "kind": "formula",
       "text": "A \\lor (B \\neq C) \\equiv A \\lor B \\neq A \\lor C \\neq A"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "∨ pseudo-dist ≠"
     ],
@@ -3687,7 +3687,7 @@
       "kind": "formula",
       "text": "A \\land (B \\equiv C) \\equiv A \\land B \\equiv A \\land C \\equiv A"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "∧ pseudo-dist ≡"
     ],
@@ -3702,7 +3702,7 @@
       "kind": "formula",
       "text": "A \\leftarrow (B \\equiv C) \\equiv A \\equiv A \\leftarrow B \\equiv A \\leftarrow C"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "← pseudo-dist ≡"
     ],
@@ -3717,7 +3717,7 @@
       "kind": "formula",
       "text": "A \\nrightarrow (B \\neq C) \\equiv A \\nrightarrow B \\neq A \\nrightarrow C \\neq A"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "↛ pseudo-dist ≠"
     ],
@@ -3732,7 +3732,7 @@
       "kind": "formula",
       "text": "(B \\lor A \\nrightarrow C \\lor A) \\to (B \\nrightarrow C) \\lor A"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "∨ over ↛"
     ],
@@ -3747,7 +3747,7 @@
       "kind": "formula",
       "text": "A \\land (B \\to C) \\to (A \\land B \\to A \\land C)"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "∧ over →"
     ],
@@ -3762,7 +3762,7 @@
       "kind": "formula",
       "text": "(A \\leftarrow (B \\to C)) \\to ((A \\leftarrow B) \\to (A \\leftarrow C))"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "← over →"
     ],
@@ -3777,7 +3777,7 @@
       "kind": "formula",
       "text": "(A \\nrightarrow (B \\nleftarrow C)) \\leftarrow ((A \\nrightarrow B) \\nleftarrow (A \\nrightarrow C))"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "↛ over ↚"
     ],
@@ -3792,7 +3792,7 @@
       "kind": "formula",
       "text": "A \\to (B \\lor C) \\equiv (A \\to B) \\lor (A \\to C)"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "→ dist ∨"
     ],
@@ -3807,7 +3807,7 @@
       "kind": "formula",
       "text": "A \\nleftarrow (B \\land C) \\equiv (A \\nleftarrow B) \\land (A \\nleftarrow C)"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "↚ dist ∧"
     ],
@@ -3822,7 +3822,7 @@
       "kind": "formula",
       "text": "A \\to (B \\land C) \\equiv (A \\to B) \\land (A \\to C)"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "→ dist ∧"
     ],
@@ -3837,7 +3837,7 @@
       "kind": "formula",
       "text": "A \\nleftarrow (B \\lor C) \\equiv (A \\nleftarrow B) \\lor (A \\nleftarrow C)"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "↚ dist ∨"
     ],
@@ -3852,7 +3852,7 @@
       "kind": "formula",
       "text": "A \\leftarrow (B \\lor C) \\equiv (A \\leftarrow B) \\land (A \\leftarrow C)"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "← pseudo-dist ∨",
       "case analysis"
@@ -3868,7 +3868,7 @@
       "kind": "formula",
       "text": "A \\nrightarrow (B \\land C) \\equiv (A \\nrightarrow B) \\lor (A \\nrightarrow C)"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "↛ pseudo-dist ∨"
     ],
@@ -3883,7 +3883,7 @@
       "kind": "formula",
       "text": "A \\leftarrow (B \\land C) \\equiv (A \\leftarrow B) \\lor (A \\leftarrow C)"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "← pseudo-dist ∧",
       "case analysis"
@@ -3899,7 +3899,7 @@
       "kind": "formula",
       "text": "A \\nrightarrow (B \\lor C) \\equiv (A \\nrightarrow B) \\land (A \\nrightarrow C)"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "↛ pseudo-dist ∨"
     ],
@@ -3914,7 +3914,7 @@
       "kind": "formula",
       "text": "A \\to (B \\to C) \\equiv (A \\to B) \\to (A \\to C)"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "→ dist →"
     ],
@@ -3929,7 +3929,7 @@
       "kind": "formula",
       "text": "A \\nleftarrow (B \\nleftarrow C) \\equiv (A \\nleftarrow B) \\nleftarrow (A \\nleftarrow C)"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "↚ dist ↚"
     ],
@@ -3944,7 +3944,7 @@
       "kind": "formula",
       "text": "A \\to (B \\to C) \\equiv A \\land B \\to A \\land C"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "→ pseudo-dist →"
     ],
@@ -3959,7 +3959,7 @@
       "kind": "formula",
       "text": "A \\nleftarrow (B \\nleftarrow C) \\equiv A \\lor B \\nleftarrow A \\lor C"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "↚ pseudo-dist ↚"
     ],
@@ -3974,7 +3974,7 @@
       "kind": "formula",
       "text": "(A \\leftarrow (B \\nrightarrow C)) \\leftarrow ((A \\leftarrow B) \\nrightarrow (A \\leftarrow C))"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "← over ↛"
     ],
@@ -3989,7 +3989,7 @@
       "kind": "formula",
       "text": "(A \\nrightarrow (B \\leftarrow C)) \\to ((A \\nrightarrow B) \\leftarrow (A \\nrightarrow C))"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "↛ over ←"
     ],
@@ -4004,7 +4004,7 @@
       "kind": "formula",
       "text": "A \\to (B \\neq C) \\neq A \\to B \\equiv A \\to C \\equiv A"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "→ pseudo-dist ≠"
     ],
@@ -4019,7 +4019,7 @@
       "kind": "formula",
       "text": "A \\nleftarrow (B \\equiv C) \\neq A \\equiv A \\nleftarrow B \\equiv A \\nleftarrow C"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "↚ pseudo-dist ≡"
     ],
@@ -4034,7 +4034,7 @@
       "kind": "formula",
       "text": "A \\leftarrow (B \\neq C) \\equiv A \\leftarrow B \\equiv A \\leftarrow C"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "← pseudo-dist ≠"
     ],
@@ -4049,7 +4049,7 @@
       "kind": "formula",
       "text": "A \\nrightarrow (B \\equiv C) \\equiv A \\nrightarrow B \\neq A \\nrightarrow C"
     },
-    "topicId": "distributive-laws",
+    "topicId": "logic:distributive-laws",
     "aliases": [
       "↛ pseudo-dist ≡"
     ],
@@ -4064,7 +4064,7 @@
       "kind": "formula",
       "text": "(A \\to B) \\land (B \\to C) \\to (A \\to C)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "transitivity →",
       "transit →"
@@ -4080,7 +4080,7 @@
       "kind": "formula",
       "text": "(A \\nrightarrow C) \\to (A \\nrightarrow B) \\lor (B \\nrightarrow C)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [],
     "source": {
       "file": "logic_theorems.pdf",
@@ -4093,7 +4093,7 @@
       "kind": "formula",
       "text": "(A \\to B) \\land (A \\nrightarrow C) \\to (B \\nrightarrow C)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "transit → ↛"
     ],
@@ -4108,7 +4108,7 @@
       "kind": "formula",
       "text": "(A \\nrightarrow B) \\land (B \\nrightarrow C) \\to (A \\nrightarrow C)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "transit ↛ ↛"
     ],
@@ -4123,7 +4123,7 @@
       "kind": "formula",
       "text": "(A \\to B) \\land (A \\nrightarrow C) \\to (C \\to B)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [],
     "source": {
       "file": "logic_theorems.pdf",
@@ -4136,7 +4136,7 @@
       "kind": "formula",
       "text": "(A \\to B) \\land (B \\equiv C) \\to (A \\to C)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "transit → ≡"
     ],
@@ -4151,7 +4151,7 @@
       "kind": "formula",
       "text": "(A \\nrightarrow B) \\land (B \\equiv C) \\to (A \\nrightarrow C)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "transit ↛ ≡"
     ],
@@ -4166,7 +4166,7 @@
       "kind": "formula",
       "text": "(A \\to B) \\land (A \\nrightarrow C) \\to (B \\neq C)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [],
     "source": {
       "file": "logic_theorems.pdf",
@@ -4179,7 +4179,7 @@
       "kind": "formula",
       "text": "(A \\equiv B) \\land (B \\to C) \\to (A \\to C)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "transit ≡ →"
     ],
@@ -4194,7 +4194,7 @@
       "kind": "formula",
       "text": "(A \\equiv B) \\land (B \\nrightarrow C) \\to (A \\nrightarrow C)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "transit ≡ ↛"
     ],
@@ -4209,7 +4209,7 @@
       "kind": "formula",
       "text": "(A \\nrightarrow C) \\land (B \\to C) \\to (A \\neq B)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [],
     "source": {
       "file": "logic_theorems.pdf",
@@ -4225,7 +4225,7 @@
       "kind": "formula",
       "text": "(A \\equiv B) \\land (B \\equiv C) \\to (A \\equiv C)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "transit ≡"
     ],
@@ -4240,7 +4240,7 @@
       "kind": "formula",
       "text": "(A \\equiv B) \\land (B \\neq C) \\to (A \\neq C)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "transit ≡ ≠"
     ],
@@ -4255,7 +4255,7 @@
       "kind": "formula",
       "text": "(A \\neq B) \\land (B \\neq C) \\to (A \\equiv C)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "transit ≠ ≠"
     ],
@@ -4270,7 +4270,7 @@
       "kind": "formula",
       "text": "(A \\equiv B) \\lor (B \\equiv C) \\lor (C \\equiv A)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "dichotomy",
       "dichotomy w ≡"
@@ -4286,7 +4286,7 @@
       "kind": "formula",
       "text": "\\neg ((A \\neq B) \\land (B \\neq C) \\land (C \\neq A))"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "not trichotomy"
     ],
@@ -4301,7 +4301,7 @@
       "kind": "formula",
       "text": "(A \\equiv B) \\land (B \\equiv C) \\land (C \\equiv A) \\equiv (A \\equiv B) \\land (B \\equiv C)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "multiple ≡",
       "triple ≡"
@@ -4317,7 +4317,7 @@
       "kind": "formula",
       "text": "(A \\equiv B) \\land (B \\equiv C) \\equiv (A \\to B) \\land (B \\to C) \\land (C \\to A)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "triple →"
     ],
@@ -4332,7 +4332,7 @@
       "kind": "formula",
       "text": "(A \\to B) \\lor (C \\to D) \\equiv (A \\to D) \\lor (C \\to B)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "→ succ ex under ∨"
     ],
@@ -4347,7 +4347,7 @@
       "kind": "formula",
       "text": "(A \\nrightarrow B) \\land (C \\nrightarrow D) \\equiv (A \\nrightarrow D) \\land (C \\nrightarrow B)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "↛ succ ex under ∧"
     ],
@@ -4362,7 +4362,7 @@
       "kind": "formula",
       "text": "(A \\to B) \\lor (C \\to D) \\equiv A \\land C \\to B \\lor D"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [],
     "source": {
       "file": "logic_theorems.pdf",
@@ -4375,7 +4375,7 @@
       "kind": "formula",
       "text": "(A \\nrightarrow B) \\land (C \\nrightarrow D) \\equiv A \\land C \\nrightarrow B \\lor D"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [],
     "source": {
       "file": "logic_theorems.pdf",
@@ -4388,7 +4388,7 @@
       "kind": "formula",
       "text": "(A \\equiv B) \\to (A \\lor C \\equiv B \\lor C)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "≡ monot ∨",
       "monot ≡ ∨"
@@ -4404,7 +4404,7 @@
       "kind": "formula",
       "text": "(A \\equiv B) \\to (A \\land C \\equiv B \\land C)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "≡ monot ∧",
       "monot ≡ ∧"
@@ -4420,7 +4420,7 @@
       "kind": "formula",
       "text": "(A \\equiv B) \\to (A \\to C \\equiv B \\to C)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "≡ monot →",
       "monot ≡ →"
@@ -4436,7 +4436,7 @@
       "kind": "formula",
       "text": "(A \\equiv B) \\to (A \\nrightarrow C \\equiv B \\nrightarrow C)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "≡ monot ↛",
       "monot ≡ ↛"
@@ -4452,7 +4452,7 @@
       "kind": "formula",
       "text": "(A \\equiv B) \\to (A \\leftarrow C \\equiv B \\leftarrow C)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "≡ monot ←",
       "monot ≡ ←"
@@ -4468,7 +4468,7 @@
       "kind": "formula",
       "text": "(A \\equiv B) \\to (A \\nleftarrow C \\equiv B \\nleftarrow C)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "≡ monot ↚",
       "monot ≡ ↚"
@@ -4484,7 +4484,7 @@
       "kind": "formula",
       "text": "(A \\equiv B) \\lor (C \\equiv D) \\to (A \\lor C \\equiv B \\lor D)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "double monot ≡ ∨"
     ],
@@ -4499,7 +4499,7 @@
       "kind": "formula",
       "text": "(A \\equiv B) \\land (C \\equiv D) \\to (A \\land C \\equiv B \\land D)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "double monot ≡ ∧"
     ],
@@ -4514,7 +4514,7 @@
       "kind": "formula",
       "text": "(A \\equiv B) \\land (C \\equiv D) \\to (A \\to C \\equiv B \\to D)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "double monot ≡ →"
     ],
@@ -4529,7 +4529,7 @@
       "kind": "formula",
       "text": "(A \\equiv B) \\land (C \\equiv D) \\to (A \\nrightarrow C \\equiv B \\nrightarrow D)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "double monot ≡ ↛"
     ],
@@ -4544,7 +4544,7 @@
       "kind": "formula",
       "text": "(A \\to B) \\to (A \\land C \\to B \\lor D)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [],
     "source": {
       "file": "logic_theorems.pdf",
@@ -4557,7 +4557,7 @@
       "kind": "formula",
       "text": "(A \\to B) \\to (A \\land C \\to B \\land C)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "→ monot ∧",
       "monot → ∧"
@@ -4573,7 +4573,7 @@
       "kind": "formula",
       "text": "(A \\to B) \\to (A \\lor C \\to B \\lor C)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "→ monot ∨",
       "monot → ∨"
@@ -4589,7 +4589,7 @@
       "kind": "formula",
       "text": "(A \\to B) \\to ((A \\leftarrow C) \\to (B \\leftarrow C))"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "→ monot ←",
       "monot → ←"
@@ -4605,7 +4605,7 @@
       "kind": "formula",
       "text": "(A \\to B) \\to ((A \\nrightarrow C) \\to (B \\nrightarrow C))"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "→ monot ↛",
       "monot → ↛"
@@ -4621,7 +4621,7 @@
       "kind": "formula",
       "text": "(A \\to B) \\land (C \\to D) \\to (A \\land C \\to B \\land D)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "double monot → ∧"
     ],
@@ -4636,7 +4636,7 @@
       "kind": "formula",
       "text": "(A \\to B) \\land (C \\to D) \\to (A \\lor C \\to B \\lor D)"
     },
-    "topicId": "transitivity",
+    "topicId": "logic:transitivity-monotonicity",
     "aliases": [
       "double monot → ∨"
     ],
