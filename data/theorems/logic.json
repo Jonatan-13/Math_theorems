@@ -1,0 +1,4648 @@
+[
+  {
+    "id": "LM1",
+    "statement": {
+      "kind": "inference",
+      "text": "\\frac{\\Gamma \\vdash \\Delta}{\\Gamma \\vdash \\Delta}"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "(I) identity",
+      "(I) id."
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": "LM2",
+    "statement": {
+      "kind": "metatheorem",
+      "text": "\\text{If }A, \\Gamma \\vdash \\Delta \\text{ is provable, then }\\frac{\\Pi \\vdash \\Sigma, A}{\\Gamma, \\Pi \\vdash \\Sigma, \\Delta}\\text{ is provable.}"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "(M) simple sequent to inference",
+      "(M) simple (S)→(I)",
+      "(M) (S)→(I)",
+      "(M) (S)→(I) succedent",
+      "(M) (S)→(I) succ."
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": "LM3",
+    "statement": {
+      "kind": "metatheorem",
+      "text": "\\text{If } \\Gamma \\vdash \\Delta, A\\text{ is provable, then }\\frac{A, \\Pi \\vdash \\Sigma}{\\Gamma, \\Pi \\vdash \\Sigma, \\Delta}\\text{ is provable.}"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "(M) simple sequent to inference",
+      "(M) simple (S)→(I)",
+      "(M) (S)→(I)",
+      "(M) (S)→(I) antecedent",
+      "(M) (S)→(I) ant."
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": "LM4",
+    "statement": {
+      "kind": "metatheorem",
+      "text": "\\text{If }A, B, \\Phi \\vdash \\Psi \\text{ is provable, then }\\frac{\\Gamma \\vdash \\Delta, A \\quad \\Pi \\vdash \\Sigma, B}{\\Phi, \\Gamma, \\Pi \\vdash \\Delta, \\Sigma, \\Psi}\\text{ is provable.}"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "(M) sequent to compound inference",
+      "(M) (S)→ compound (I)",
+      "(M) (S)→(I)",
+      "(M) (S)→(I) succedent",
+      "(M) (S)→(I) succ."
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": "LM5",
+    "statement": {
+      "kind": "metatheorem",
+      "text": "\\text{If }A, B, \\Phi \\vdash \\Psi, C\\text{ is provable, then }\\frac{\\Gamma \\vdash \\Delta, A \\quad C, \\Pi \\vdash \\Sigma}{B, \\Phi, \\Gamma, \\Pi \\vdash \\Delta, \\Sigma, \\Psi}\\text{ is provable.}"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "(M) sequent to compound inference",
+      "(M) (S)→ compound (I)",
+      "(M) (S)→(I)"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": "LM6",
+    "statement": {
+      "kind": "metatheorem",
+      "text": "\\text{If } \\Psi \\vdash \\Phi, A, B\\text{ is provable, then }\\frac{A, \\Gamma \\vdash \\Delta \\quad B, \\Pi \\vdash \\Sigma}{\\Psi, \\Gamma, \\Pi \\vdash \\Delta, \\Sigma, \\Phi}\\text{ is provable.}"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "(M) sequent to compound inference",
+      "(M) (S)→ compound (I)",
+      "(M) (S)→(I)",
+      "(M) (S)→(I) antecedent",
+      "(M) (S)→(I) ant."
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": "LM7",
+    "statement": {
+      "kind": "metatheorem",
+      "text": "\\text{If }C, \\Psi \\vdash \\Phi, A, B\\text{ is provable, then }\\frac{A, \\Gamma \\vdash \\Delta \\quad \\Pi \\vdash \\Sigma, C}{\\Psi, \\Gamma, \\Pi \\vdash \\Delta, \\Sigma, \\Phi, B}\\text{ is provable.}"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "(M) sequent to compound inference",
+      "(M) (S)→ compound (I)",
+      "(M) (S)→(I)"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": "LM8",
+    "statement": {
+      "kind": "metatheorem",
+      "text": "\\text{If }\\frac{\\Gamma \\vdash \\Delta, A}{\\Gamma \\vdash \\Psi}\\text{ is provable for all } \\Gamma \\text{, then }A, \\Delta \\vdash \\Psi \\text{ is provable.}"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "(M) simple inference to sequent",
+      "(M) simple (I)→(S)",
+      "(M) (I)→(S)",
+      "(M) (I)→(S) succedent",
+      "(M) (I)→(S) succ."
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": "LM9",
+    "statement": {
+      "kind": "metatheorem",
+      "text": "\\text{If }\\frac{A, \\Gamma \\vdash \\Delta}{\\Psi \\vdash \\Delta}\\text{ is provable for all } \\Delta \\text{, then } \\Psi \\vdash \\Gamma, A\\text{ is provable.}"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "(M) simple inference to sequent",
+      "(M) simple (I)→(S)",
+      "(M) (I)→(S)",
+      "(M) (I)→(S) antecedent",
+      "(M) (I)→(S) ant."
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": "LM10",
+    "statement": {
+      "kind": "metatheorem",
+      "text": "\\text{If }\\frac{\\Gamma \\vdash \\Delta, A \\quad O \\vdash \\Pi, B}{\\Gamma, O \\vdash \\Psi}\\text{ is provable for all } \\Gamma \\text{ and }O\\text{, then } \\Delta, \\Pi, A, B \\vdash \\Psi \\text{ is provable.}"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "(M) compound inference to sequent",
+      "(M) compound (I)→(S)",
+      "(M) (I)→(S)",
+      "(M) (I)→(S) succedent",
+      "(M) (I)→(S) succ."
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": "LM11",
+    "statement": {
+      "kind": "metatheorem",
+      "text": "\\text{If }\\frac{A, \\Delta \\vdash \\Gamma \\quad B, \\Pi \\vdash O}{\\Psi \\vdash \\Gamma, O}\\text{ is provable for all } \\Gamma \\text{ and }O\\text{, then } \\Psi \\vdash \\Delta, \\Pi, A, B\\text{ is provable.}"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "(M) compound inference to sequent",
+      "(M) compound (I)→(S)",
+      "(M) (I)→(S)",
+      "(M) (I)→(S) antecedent",
+      "(M) (I)→(S) ant."
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": "LM12",
+    "statement": {
+      "kind": "metatheorem",
+      "text": "\\text{If }\\frac{\\Gamma \\vdash \\Delta, A}{\\Gamma \\vdash \\Psi}\\text{ is provable for all } \\Gamma \\text{, then }\\frac{\\Pi \\vdash \\Sigma, A}{\\Delta, \\Pi \\vdash \\Sigma, \\Psi}\\text{ is provable.}"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "(M) simple inference generalization",
+      "(M) (I) generalization in succedent",
+      "(M) (I) gener. in succ."
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "LM13",
+    "statement": {
+      "kind": "metatheorem",
+      "text": "\\text{If }\\frac{A, \\Gamma \\vdash \\Delta}{\\Psi \\vdash \\Delta}\\text{ is provable for all } \\Delta \\text{, then }\\frac{A, \\Pi \\vdash \\Sigma}{\\Psi, \\Pi \\vdash \\Sigma, \\Gamma}\\text{ is provable.}"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "(M) simple inference generalization",
+      "(M) (I) generalization in antecedent",
+      "(M) (I) gener. in ant."
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "LM14",
+    "statement": {
+      "kind": "metatheorem",
+      "text": "\\text{If }\\frac{\\Gamma \\vdash \\Delta, A \\quad O \\vdash \\Phi, B}{\\Gamma, O \\vdash \\Psi}\\text{ is provable for all } \\Gamma \\text{ and }O\\text{, then }\\frac{\\Gamma \\vdash \\Pi, A \\quad O \\vdash \\Sigma, B}{\\Delta, \\Phi, \\Gamma, O \\vdash \\Pi, \\Sigma, \\Psi}\\text{ is provable.}"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "(M) compound inference generalization",
+      "(M) (I) generalization in succedent",
+      "(M) (I) gener. in succ."
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "LM15",
+    "statement": {
+      "kind": "metatheorem",
+      "text": "\\text{If }\\frac{A, \\Gamma \\vdash \\Delta \\quad B, O \\vdash \\Phi}{\\Psi \\vdash \\Delta, \\Phi}\\text{ is provable for all } \\Delta \\text{ and } \\Phi \\text{, then }\\frac{A, \\Pi \\vdash \\Delta \\quad B, \\Sigma \\vdash \\Phi}{\\Psi, \\Pi, \\Sigma \\vdash \\Gamma, O, \\Delta, \\Phi}\\text{ is provable.}"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "(M) compound inference generalization",
+      "(M) (I) generalization in antecedent",
+      "(M) (I) gener. in ant."
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "LM16",
+    "statement": {
+      "kind": "metatheorem",
+      "text": "\\text{If }\\frac{\\Gamma \\vdash \\Pi, A}{\\Gamma \\vdash \\Sigma, B}\\text{ is provable for all } \\Gamma \\text{, then }\\frac{B, \\Gamma \\vdash \\Delta}{A, \\Pi, \\Gamma \\vdash \\Delta, \\Sigma}\\text{ is provable.}"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "(M) succedent to antecedent in inference",
+      "(M) succ.→ant. (I)"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "LM17",
+    "statement": {
+      "kind": "metatheorem",
+      "text": "\\text{If }\\frac{A, \\Pi \\vdash \\Delta}{B, \\Sigma \\vdash \\Delta}\\text{ is provable for all } \\Delta \\text{, then }\\frac{\\Gamma \\vdash \\Delta, B}{\\Sigma, \\Gamma \\vdash \\Delta, \\Pi, A}\\text{ is provable.}"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "(M) antecedent to succedent in inference",
+      "(M) ant.→succ. (I)"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "LM18",
+    "statement": {
+      "kind": "sequent",
+      "text": "A, A \\to B \\vdash B"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "modus ponens"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "LM19",
+    "statement": {
+      "kind": "sequent",
+      "text": "A, A \\equiv B \\vdash B"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "biconditional modus ponens",
+      "modus ponens"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "LM19*",
+    "statement": {
+      "kind": "sequent",
+      "text": "B, A \\equiv B \\vdash A"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "biconditional modus ponens",
+      "modus ponens"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "LM20",
+    "statement": {
+      "kind": "metatheorem",
+      "text": "\\text{If } \\vdash A \\equiv B\\text{ is provable, then }\\underset{\\Gamma \\vdash B}{\\overset{\\Gamma \\vdash A}{\\longleftrightarrow}}\\text{ and }\\underset{B \\vdash \\Delta}{\\overset{A \\vdash \\Delta}{\\longleftrightarrow}}\\text{ are provable.}"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "(M) ≡ to mutual inference",
+      "(M) mutual inference"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "LM21",
+    "statement": {
+      "kind": "metatheorem",
+      "text": "\\text{If }\\underset{\\Gamma \\vdash B}{\\overset{\\Gamma \\vdash A}{\\longleftrightarrow}}\\text{ is provable for all } \\Gamma \\text{, then } \\vdash A \\equiv B\\text{ is provable.}"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "(M) mutual inference to ≡",
+      "(M) mutual inference"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "LM21*",
+    "statement": {
+      "kind": "metatheorem",
+      "text": "\\text{If }\\underset{B \\vdash \\Delta}{\\overset{A \\vdash \\Delta}{\\longleftrightarrow}}\\text{ is provable for all } \\Delta \\text{, then } \\vdash A \\equiv B\\text{ is provable.}"
+    },
+    "topicId": "meta-logic",
+    "aliases": [],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "LM21**",
+    "statement": {
+      "kind": "metatheorem",
+      "text": "\\text{If }\\frac{A \\vdash \\Psi}{B \\vdash \\Psi}\\text{ and }\\frac{\\Psi \\vdash A}{\\Psi \\vdash B}\\text{ are provable for all } \\Psi \\text{, then } \\vdash A \\equiv B\\text{ is provable.}"
+    },
+    "topicId": "meta-logic",
+    "aliases": [],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "LM22",
+    "statement": {
+      "kind": "inference",
+      "text": "\\underset{A, \\Gamma \\vdash \\Delta}{\\overset{\\Gamma \\vdash \\Delta, \\neg A}{\\longleftrightarrow}}"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "(I) ¬ left"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "LM23",
+    "statement": {
+      "kind": "inference",
+      "text": "\\underset{\\Gamma \\vdash \\Delta, A}{\\overset{\\neg A, \\Gamma \\vdash \\Delta}{\\longleftrightarrow}}"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "(I) ¬ right"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": "LM24",
+    "statement": {
+      "kind": "inference",
+      "text": "\\underset{A \\land B, \\Gamma \\vdash \\Delta}{\\overset{A, B, \\Gamma \\vdash \\Delta}{\\longleftrightarrow}}"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "(I) antecedent as ∧",
+      "(I) ant. as ∧"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": "LM25",
+    "statement": {
+      "kind": "inference",
+      "text": "\\underset{\\Gamma \\vdash \\Delta, A \\lor B}{\\overset{\\Gamma \\vdash \\Delta, A, B}{\\longleftrightarrow}}"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "(I) succedent as ∨",
+      "(I) succ. as ∨"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": "LM26",
+    "statement": {
+      "kind": "inference",
+      "text": "\\underset{A, \\Gamma \\vdash \\Delta, B}{\\overset{\\Gamma \\vdash \\Delta, A \\to B}{\\longleftrightarrow}}"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "(I) deduction"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": "LM27",
+    "statement": {
+      "kind": "inference",
+      "text": "\\frac{\\vdash A}{\\vdash A_x\\{t\\}}"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "(I) unquantified individual particularization",
+      "(I) unquant. ind. partic.",
+      "(I) unquant. partic."
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": "LM28",
+    "statement": {
+      "kind": "inference",
+      "text": "\\frac{\\vdash A}{\\vdash A_x \\langle B \\rangle}"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "(I) unquantified boolean particularization",
+      "(I) unquant. bool. partic.",
+      "(I) unquant. partic."
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": "LM29",
+    "statement": {
+      "kind": "sequent",
+      "text": "A, B \\vdash A \\equiv B"
+    },
+    "topicId": "meta-logic",
+    "aliases": [],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": "LM30",
+    "statement": {
+      "kind": "sequent",
+      "text": "\\vdash A, B, A \\equiv B"
+    },
+    "topicId": "meta-logic",
+    "aliases": [],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": "LM31",
+    "statement": {
+      "kind": "inference",
+      "text": "\\frac{\\vdash A}{\\vdash A \\equiv \\top}"
+    },
+    "topicId": "meta-logic",
+    "aliases": [
+      "(I) theorems are true",
+      "(I) ⊤ theorems"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": "L1",
+    "statement": {
+      "kind": "formula",
+      "text": "\\neg (\\neg A) \\equiv A"
+    },
+    "topicId": "relations",
+    "aliases": [
+      "double ¬"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L2",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\lor A \\equiv A"
+    },
+    "topicId": "relations",
+    "aliases": [
+      "idempotency ∨",
+      "idemp ∨"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L3",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\lor B \\equiv B \\lor A"
+    },
+    "topicId": "relations",
+    "aliases": [
+      "commutativity ∨",
+      "comm ∨",
+      "symmetry ∨",
+      "sym ∨"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L4",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\lor B) \\lor C \\equiv A \\lor (B \\lor C)"
+    },
+    "topicId": "relations",
+    "aliases": [
+      "associativity ∨",
+      "assoc ∨"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L5",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land A \\equiv A"
+    },
+    "topicId": "relations",
+    "aliases": [
+      "idempotency ∧",
+      "idemp ∧"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L6",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land B \\equiv B \\land A"
+    },
+    "topicId": "relations",
+    "aliases": [
+      "commutativity ∧",
+      "comm ∧",
+      "symmetry ∧",
+      "sym ∧"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L7",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\land B) \\land C \\equiv A \\land (B \\land C)"
+    },
+    "topicId": "relations",
+    "aliases": [
+      "associativity ∧",
+      "assoc ∧"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L8",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\to A"
+    },
+    "topicId": "relations",
+    "aliases": [
+      "reflexivity →",
+      "ref →"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L9",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\equiv A"
+    },
+    "topicId": "relations",
+    "aliases": [
+      "reflexivity ≡",
+      "ref ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L10",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\equiv B) \\equiv (B \\equiv A)"
+    },
+    "topicId": "relations",
+    "aliases": [
+      "commutativity ≡",
+      "comm ∨",
+      "symmetry ≡",
+      "sym ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L11",
+    "statement": {
+      "kind": "formula",
+      "text": "((A \\equiv B) \\equiv C) \\equiv (A \\equiv (B \\equiv C))"
+    },
+    "topicId": "relations",
+    "aliases": [
+      "associativity ≡",
+      "assoc ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L12",
+    "statement": {
+      "kind": "formula",
+      "text": "\\neg (A \\nrightarrow A)"
+    },
+    "topicId": "relations",
+    "aliases": [
+      "irreflexivity ↛",
+      "irref ↛"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L13",
+    "statement": {
+      "kind": "formula",
+      "text": "\\neg (A \\neq A)"
+    },
+    "topicId": "relations",
+    "aliases": [
+      "irreflexivity ≠",
+      "irref ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L14",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\neq B) \\equiv (B \\neq A)"
+    },
+    "topicId": "relations",
+    "aliases": [
+      "commutativity ≠",
+      "comm ≠",
+      "symmetry ≠",
+      "sym ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L15",
+    "statement": {
+      "kind": "formula",
+      "text": "((A \\neq B) \\neq C) \\equiv (A \\neq (B \\neq C))"
+    },
+    "topicId": "relations",
+    "aliases": [
+      "associativity ≠",
+      "assoc ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L16",
+    "statement": {
+      "kind": "formula",
+      "text": "\\neg \\bot"
+    },
+    "topicId": "boolean-constants",
+    "aliases": [
+      "¬⊥"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L17",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\lor \\top"
+    },
+    "topicId": "boolean-constants",
+    "aliases": [
+      "absorption ∨",
+      "abs ∨"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L18",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\lor \\bot \\equiv A"
+    },
+    "topicId": "boolean-constants",
+    "aliases": [
+      "identity ∨",
+      "id ∨"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L19",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land \\top \\equiv A"
+    },
+    "topicId": "boolean-constants",
+    "aliases": [
+      "identity ∧",
+      "id ∧"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L20",
+    "statement": {
+      "kind": "formula",
+      "text": "\\neg (A \\land \\bot)"
+    },
+    "topicId": "boolean-constants",
+    "aliases": [
+      "absorption ∧",
+      "abs ∧"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L21",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\to \\top"
+    },
+    "topicId": "boolean-constants",
+    "aliases": [
+      "absorption →",
+      "abs →"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L22",
+    "statement": {
+      "kind": "formula",
+      "text": "\\bot \\to A"
+    },
+    "topicId": "boolean-constants",
+    "aliases": [
+      "absorption →",
+      "abs →"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L23",
+    "statement": {
+      "kind": "formula",
+      "text": "\\top \\to A \\equiv A"
+    },
+    "topicId": "boolean-constants",
+    "aliases": [
+      "identity →",
+      "id →"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L24",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\to \\bot \\equiv \\neg A"
+    },
+    "topicId": "boolean-constants",
+    "aliases": [
+      "¬ as →"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L25",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\equiv \\top \\equiv A"
+    },
+    "topicId": "boolean-constants",
+    "aliases": [
+      "identity ≡",
+      "id ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L26",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\equiv \\bot \\equiv \\neg A"
+    },
+    "topicId": "boolean-constants",
+    "aliases": [
+      "¬ as ≡",
+      "contradiction ≡",
+      "contrad ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L27",
+    "statement": {
+      "kind": "formula",
+      "text": "\\neg (A \\nrightarrow \\top)"
+    },
+    "topicId": "boolean-constants",
+    "aliases": [
+      "absorption ↛",
+      "abs ↛"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L28",
+    "statement": {
+      "kind": "formula",
+      "text": "\\neg (\\bot \\nrightarrow A)"
+    },
+    "topicId": "boolean-constants",
+    "aliases": [
+      "absorption ↛",
+      "abs ↛"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L29",
+    "statement": {
+      "kind": "formula",
+      "text": "\\top \\nrightarrow A \\equiv \\neg A"
+    },
+    "topicId": "boolean-constants",
+    "aliases": [
+      "¬ as ↛"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L30",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\nrightarrow \\bot \\equiv A"
+    },
+    "topicId": "boolean-constants",
+    "aliases": [
+      "identity ↛",
+      "id ↛"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L31",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\neq \\top) \\equiv \\neg A"
+    },
+    "topicId": "boolean-constants",
+    "aliases": [
+      "¬ as ≠",
+      "excluded middle ≠",
+      "ex mid ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L32",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\neq \\bot) \\equiv A"
+    },
+    "topicId": "boolean-constants",
+    "aliases": [
+      "identity ≠",
+      "id ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L33",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\equiv B \\equiv \\neg A \\equiv \\neg B"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "switch ¬",
+      "switch ¬ ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L34",
+    "statement": {
+      "kind": "formula",
+      "text": "((A \\neq B) \\equiv C) \\equiv (A \\neq (B \\equiv C))"
+    },
+    "topicId": "other",
+    "aliases": [
+      "associativity ≠ ≡",
+      "assoc ≠ ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "L35",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\neq B \\equiv C) \\equiv (A \\equiv B \\neq C)"
+    },
+    "topicId": "other",
+    "aliases": [
+      "double ≠",
+      "exchange ≠ ≡",
+      "ex ≠ ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L36",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\neq B \\equiv \\neg A \\neq \\neg B"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "switch ¬",
+      "switch ¬ ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L37",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\equiv B \\equiv \\neg A \\neq B"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "≡ as ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L38",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\neq B \\equiv \\neg A \\equiv B"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "≠ as ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L39",
+    "statement": {
+      "kind": "formula",
+      "text": "\\top \\equiv \\neg \\bot"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "⊤ as ⊥",
+      "¬⊥"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L40",
+    "statement": {
+      "kind": "formula",
+      "text": "\\bot \\equiv \\neg \\top"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "⊥ as ⊤",
+      "¬⊤"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L41",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\lor B \\equiv \\neg (\\neg A \\land \\neg B)"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "DeMorgan"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L42",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land B \\equiv \\neg (\\neg A \\lor \\neg B)"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "DeMorgan"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L43",
+    "statement": {
+      "kind": "formula",
+      "text": "\\neg (A \\lor B) \\equiv \\neg A \\land \\neg B"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "¬ over ∨"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L44",
+    "statement": {
+      "kind": "formula",
+      "text": "\\neg (A \\land B) \\equiv \\neg A \\lor \\neg B"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "¬ over ∧"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L45",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\lor B \\equiv \\neg A \\to B"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "∨ as →"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L46",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land B \\equiv A \\nrightarrow \\neg B"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "∧ as ↛"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L47",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\to B \\equiv \\neg A \\lor B"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "→ as ∨"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L48",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\nrightarrow B \\equiv A \\land \\neg B"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "↛ as ∧"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L49",
+    "statement": {
+      "kind": "formula",
+      "text": "\\neg (A \\to B) \\equiv A \\land \\neg B"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "¬ over →"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L50",
+    "statement": {
+      "kind": "formula",
+      "text": "\\neg (A \\nrightarrow B) \\equiv A \\to B"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "→ as ↛",
+      "¬ over ↛"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L51",
+    "statement": {
+      "kind": "formula",
+      "text": "\\neg (A \\equiv B) \\equiv \\neg A \\equiv B"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "¬ over ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L52",
+    "statement": {
+      "kind": "formula",
+      "text": "\\neg (A \\neq B) \\equiv A \\equiv B"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "¬ over ≠",
+      "≡ as ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L53",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\lor (B \\lor C) \\equiv (A \\lor B) \\lor (A \\lor C)"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "∨ dist ∨"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L54",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land (B \\land C) \\equiv (A \\land B) \\land (A \\land C)"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "∧ dist ∧"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L55",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\lor (B \\land C) \\equiv (A \\lor B) \\land (A \\lor C)"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "∨ dist ∧"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L56",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land (B \\lor C) \\equiv (A \\land B) \\lor (A \\land C)"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "∧ dist ∨"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L57",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land B \\to C \\lor D \\equiv A \\land \\neg C \\to \\neg B \\lor D"
+    },
+    "topicId": "other",
+    "aliases": [
+      "contrapositive",
+      "contrapos"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L58",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land B \\nrightarrow C \\lor D \\equiv A \\land \\neg C \\nrightarrow \\neg B \\lor D"
+    },
+    "topicId": "other",
+    "aliases": [
+      "contrapositive",
+      "contrapos"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L59",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\to (B \\to C) \\equiv A \\land B \\to C"
+    },
+    "topicId": "other",
+    "aliases": [
+      "coupling"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L60",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\nrightarrow B) \\nrightarrow C \\equiv A \\nrightarrow B \\lor C"
+    },
+    "topicId": "other",
+    "aliases": [
+      "coupling",
+      "coupling ↛"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L61",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\lor (B \\to C) \\equiv A \\lor B \\to A \\lor C"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "∨ dist →"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L62",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land (B \\nrightarrow C) \\equiv A \\land B \\nrightarrow A \\land C"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "∧ dist ↛"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L63",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\equiv B \\equiv (A \\to B) \\land (B \\to A)"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "double →",
+      "mutual →",
+      "≡ as double →"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L64",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\neq B \\equiv (A \\nrightarrow B) \\lor (B \\nrightarrow A)"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "≠ as double ↛"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L65",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\lor (B \\equiv C) \\equiv A \\lor B \\equiv A \\lor C"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "∨ dist ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L66",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land (B \\neq C) \\equiv A \\land B \\neq A \\land C"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "∧ dist ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L67",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\to (B \\equiv C) \\equiv A \\to B \\equiv A \\to B"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "→ dist ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L68",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\nleftarrow (B \\neq C) \\equiv A \\nleftarrow B \\neq A \\nleftarrow C"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "↚ dist ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L69",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\lor B \\equiv \\neg A \\lor B \\equiv B"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "∨ as ∨",
+      "∨ as ∨ ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L70",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land B \\equiv A \\land \\neg B \\neq A"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "∧ as ∧",
+      "∧ as ∧ ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "L71",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\to B \\equiv A \\lor B \\equiv B"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "→ as ∨ ≡",
+      "∨ as → ≡",
+      "abs → ≡ ∨",
+      "abs ∨ ≡ →"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L72",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\nrightarrow B \\equiv A \\land B \\neq A"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "↛ as ∧ ≠",
+      "∧ as ↛ ≠",
+      "abs ↛ ≠ ∧",
+      "abs ∧ ≠ ↛"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L73",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\lor B \\equiv \\neg A \\land B \\neq A"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "∨ as ∧ ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L74",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land B \\equiv A \\lor \\neg B \\equiv B"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "∧ as ∨ ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L75",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\to B \\equiv A \\land B \\equiv A"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "→ as ∧ ≡",
+      "∧ as → ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L76",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\nrightarrow B \\equiv A \\lor B \\neq B"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "↛ as ∨ ≠",
+      "∨ as ↛ ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L77",
+    "statement": {
+      "kind": "formula",
+      "text": "(B \\equiv C) \\lor A \\equiv B \\to A \\equiv C \\to A"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "∨ pseudo-dist ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L78",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land (B \\neq C) \\equiv A \\nrightarrow B \\neq A \\nrightarrow C"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "∧ pseudo-dist ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L79",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\to (B \\equiv C) \\equiv A \\land B \\equiv A \\land C"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "→ pseudo-dist ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L80",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\nleftarrow (B \\neq C) \\equiv A \\lor B \\neq A \\lor C"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "↚ pseudo-dist ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L81",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\equiv B) \\land C \\to (E_x \\langle A \\rangle \\equiv E_x \\langle B \\rangle) \\lor D"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Leibniz ≡",
+      "boolean Leibniz"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L82",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\to (E_x \\langle A \\rangle \\equiv E_x \\langle \\top \\rangle)"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Leibniz ⊤",
+      "Leibniz succ ⊤"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L83",
+    "statement": {
+      "kind": "formula",
+      "text": "\\neg A \\to (E_x \\langle A \\rangle \\equiv E_x \\langle \\bot \\rangle)"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Leibniz ⊥",
+      "Leibniz succ ⊥"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L84",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\equiv B) \\land C \\to E_x \\langle A \\rangle \\lor D \\equiv (A \\equiv B) \\land C \\to E_x \\langle B \\rangle \\lor D"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Leibniz ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L85",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land C \\to E_x \\langle A \\rangle \\lor D \\equiv A \\land C \\to E_x \\langle \\top \\rangle \\lor D"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Leibniz ⊤",
+      "Leibniz succ ⊤"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L86",
+    "statement": {
+      "kind": "formula",
+      "text": "\\neg A \\land C \\to E_x \\langle A \\rangle \\lor D \\equiv \\neg A \\land C \\to E_x \\langle \\bot \\rangle \\lor D"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Leibniz ⊥",
+      "Leibniz succ ⊥"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L87",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\equiv B) \\land C \\nrightarrow E_x \\langle A \\rangle \\lor D \\equiv (A \\equiv B) \\land C \\nrightarrow E_x \\langle B \\rangle \\lor D"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Leibniz ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L88",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land C \\nrightarrow E_x \\langle A \\rangle \\lor D \\equiv A \\land C \\nrightarrow E_x \\langle \\top \\rangle \\lor D"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Leibniz ⊤",
+      "Leibniz succ ⊤"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L89",
+    "statement": {
+      "kind": "formula",
+      "text": "\\neg A \\land C \\nrightarrow E_x \\langle A \\rangle \\lor D \\equiv \\neg A \\land C \\nrightarrow E_x \\langle \\bot \\rangle \\lor D"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Leibniz ⊥",
+      "Leibniz succ ⊥"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L90",
+    "statement": {
+      "kind": "formula",
+      "text": "C \\land E_x \\langle A \\rangle \\to D \\lor (A \\neq B) \\equiv C \\land E_x \\langle B \\rangle \\to D \\lor (A \\neq B)"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Leibniz ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L91",
+    "statement": {
+      "kind": "formula",
+      "text": "C \\land E_x \\langle A \\rangle \\to D \\lor \\neg A \\equiv C \\land E_x \\langle \\top \\rangle \\to D \\lor \\neg A"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Leibniz ⊤",
+      "Leibniz ant ⊤"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L92",
+    "statement": {
+      "kind": "formula",
+      "text": "C \\land E_x \\langle A \\rangle \\to D \\lor A \\equiv C \\land E_x \\langle \\bot \\rangle \\to D \\lor A"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Leibniz ⊥",
+      "Leibniz ant ⊥"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L93",
+    "statement": {
+      "kind": "formula",
+      "text": "C \\land E_x \\langle A \\rangle \\nrightarrow D \\lor (A \\neq B) \\equiv C \\land E_x \\langle B \\rangle \\nrightarrow D \\lor (A \\neq B)"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Leibniz ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L94",
+    "statement": {
+      "kind": "formula",
+      "text": "C \\land E_x \\langle A \\rangle \\nrightarrow D \\lor \\neg A \\equiv C \\land E_x \\langle \\top \\rangle \\nrightarrow D \\lor \\neg A"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Leibniz ⊤",
+      "Leibniz ant ⊤"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L95",
+    "statement": {
+      "kind": "formula",
+      "text": "C \\land E_x \\langle A \\rangle \\nrightarrow D \\lor A \\equiv C \\land E_x \\langle \\bot \\rangle \\nrightarrow D \\lor A"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Leibniz ⊥",
+      "Leibniz ant ⊥"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L96",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\equiv B) \\land E_x \\langle A \\rangle \\equiv (A \\equiv B) \\land E_x \\langle B \\rangle"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Leibniz in ∧",
+      "Leibniz ≡ in ∧"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L97",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land E_x \\langle A \\rangle \\equiv A \\land E_x \\langle \\top \\rangle"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Leibniz in ∧",
+      "Leibniz ⊤ in ∧"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L98",
+    "statement": {
+      "kind": "formula",
+      "text": "\\neg A \\land E_x \\langle A \\rangle \\equiv \\neg A \\land E_x \\langle \\bot \\rangle"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Leibniz in ∧",
+      "Leibniz ⊥ in ∧"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L99",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\neq B) \\lor E_x \\langle A \\rangle \\equiv (A \\neq B) \\lor E_x \\langle B \\rangle"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Leibniz in ∨",
+      "Leibniz ≠ in ∨"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L100",
+    "statement": {
+      "kind": "formula",
+      "text": "\\neg A \\lor E_x \\langle A \\rangle \\equiv \\neg A \\lor E_x \\langle \\top \\rangle"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Leibniz in ∨",
+      "Leibniz ⊤ in ∨"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L101",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\lor E_x \\langle A \\rangle \\equiv A \\lor E_x \\langle \\bot \\rangle"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Leibniz in ∨",
+      "Leibniz ⊥ in ∨"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L102",
+    "statement": {
+      "kind": "formula",
+      "text": "A_x \\langle B \\rangle \\equiv B \\to A_x \\langle \\top \\rangle \\equiv \\neg B \\to A_x \\langle \\bot \\rangle"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Shannon",
+      "Shannon → ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L103",
+    "statement": {
+      "kind": "formula",
+      "text": "A_x \\langle B \\rangle \\equiv A_x \\langle \\top \\rangle \\to \\neg B \\neq A_x \\langle \\bot \\rangle \\to B"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Shannon",
+      "Shannon → ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L104",
+    "statement": {
+      "kind": "formula",
+      "text": "A_x \\langle B \\rangle \\equiv B \\nrightarrow A_x \\langle \\top \\rangle \\equiv \\neg B \\nrightarrow A_x \\langle \\bot \\rangle"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Shannon",
+      "Shannon ↛ ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L105",
+    "statement": {
+      "kind": "formula",
+      "text": "A_x \\langle B \\rangle \\equiv A_x \\langle \\top \\rangle \\nrightarrow \\neg B \\neq A_x \\langle \\bot \\rangle \\nrightarrow B"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Shannon",
+      "Shannon ↛ ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L106",
+    "statement": {
+      "kind": "formula",
+      "text": "A_x \\langle B \\rangle \\equiv \\neg B \\lor A_x \\langle \\top \\rangle \\equiv B \\lor A_x \\langle \\bot \\rangle"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Shannon",
+      "Shannon ∨ ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L107",
+    "statement": {
+      "kind": "formula",
+      "text": "A_x \\langle B \\rangle \\equiv B \\land A_x \\langle \\top \\rangle \\neq \\neg B \\land A_x \\langle \\bot \\rangle"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Shannon",
+      "Shannon ∧ ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L108",
+    "statement": {
+      "kind": "formula",
+      "text": "A_x \\langle B \\rangle \\equiv (B \\to A_x \\langle \\top \\rangle) \\land (\\neg B \\to A_x \\langle \\bot \\rangle)"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Shannon",
+      "Shannon →"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "L109",
+    "statement": {
+      "kind": "formula",
+      "text": "A_x \\langle B \\rangle \\equiv (A_x \\langle \\top \\rangle \\nrightarrow \\neg B) \\lor (A_x \\langle \\bot \\rangle \\to B)"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Shannon",
+      "Shannon ↛"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L110",
+    "statement": {
+      "kind": "formula",
+      "text": "A_x \\langle B \\rangle \\equiv (\\neg B \\lor A_x \\langle \\top \\rangle) \\land (B \\lor A_x \\langle \\bot \\rangle)"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Shannon",
+      "Shannon ∨"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L111",
+    "statement": {
+      "kind": "formula",
+      "text": "A_x \\langle B \\rangle \\equiv (B \\land A_x \\langle \\top \\rangle) \\lor (\\neg B \\land A_x \\langle \\bot \\rangle)"
+    },
+    "topicId": "substitutions",
+    "aliases": [
+      "Leibniz",
+      "Shannon",
+      "Shannon ∧"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L112",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land (B \\lor C) \\to C \\lor D \\equiv A \\land B \\to C \\lor D"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs → in ant",
+      "abs → ant"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L113",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land (B \\lor C) \\nrightarrow C \\lor D \\equiv A \\land B \\nrightarrow C \\lor D"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ↛ in ant",
+      "abs ↛ ant"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L114",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land B \\to (B \\land C) \\lor D \\equiv A \\land B \\to C \\lor D"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs → in succ",
+      "abs → succ"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L115",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land (B \\lor C) \\nrightarrow C \\lor D \\equiv A \\land B \\nrightarrow C \\lor D"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ↛ in succ",
+      "abs ↛ succ"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L116",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\lor \\neg A"
+    },
+    "topicId": "other",
+    "aliases": [
+      "excluded middle",
+      "ex mid"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L117",
+    "statement": {
+      "kind": "formula",
+      "text": "\\neg (A \\land \\neg A)"
+    },
+    "topicId": "other",
+    "aliases": [
+      "contrad ∧"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L118",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\to \\neg A \\equiv \\neg A"
+    },
+    "topicId": "other",
+    "aliases": [],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L119",
+    "statement": {
+      "kind": "formula",
+      "text": "\\neg A \\nrightarrow A \\equiv \\neg A"
+    },
+    "topicId": "other",
+    "aliases": [],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L120",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\equiv B) \\lor (A \\neq B)"
+    },
+    "topicId": "other",
+    "aliases": [
+      "excluded middle",
+      "ex mid"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L121",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\to B) \\lor (B \\to C)"
+    },
+    "topicId": "other",
+    "aliases": [
+      "ant or succ"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L122",
+    "statement": {
+      "kind": "formula",
+      "text": "\\neg ((A \\nrightarrow B) \\land (B \\nrightarrow C))"
+    },
+    "topicId": "other",
+    "aliases": [
+      "ant nor succ ↛"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L123",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\nrightarrow B) \\to (B \\to C)"
+    },
+    "topicId": "other",
+    "aliases": [
+      "ant or succ",
+      "ant or succ ↛"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L124",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land B \\to A \\lor C"
+    },
+    "topicId": "other",
+    "aliases": [
+      "∧ → ∨",
+      "weak"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L125",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\to A \\lor B"
+    },
+    "topicId": "other",
+    "aliases": [
+      "weak ∨"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L126",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land B \\to A"
+    },
+    "topicId": "other",
+    "aliases": [
+      "weak ∧"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L127",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\lor (A \\to B)"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ∨ →",
+      "abs ∨ (→)",
+      "abs ∨ (* →)"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L128",
+    "statement": {
+      "kind": "formula",
+      "text": "\\neg (A \\land (B \\nrightarrow A))"
+    },
+    "topicId": "other",
+    "aliases": [],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L129",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\to (B \\to A)"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs → →",
+      "abs → (→)",
+      "abs → (→ *)"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L130",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\nrightarrow B) \\to A"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ← ↛",
+      "abs (↛) →",
+      "abs (* ↛) →"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L131",
+    "statement": {
+      "kind": "formula",
+      "text": "\\neg A \\to (A \\to B)"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ¬ → →",
+      "abs ¬ → (→)",
+      "abs ¬ → (* →)"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L132",
+    "statement": {
+      "kind": "formula",
+      "text": "(B \\nrightarrow A) \\to \\neg A"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ¬ ← ↛",
+      "abs (↛) → ¬",
+      "abs (→ *) → ¬"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L133",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land B \\to (A \\to B)"
+    },
+    "topicId": "other",
+    "aliases": [
+      "∧ → →"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L134",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\nrightarrow B) \\to A \\lor B"
+    },
+    "topicId": "other",
+    "aliases": [
+      "↛ → ∨"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L135",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land B \\to (A \\equiv B)"
+    },
+    "topicId": "other",
+    "aliases": [
+      "∧ → ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L136",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\neq B) \\to A \\lor B"
+    },
+    "topicId": "other",
+    "aliases": [
+      "≠ → ∨"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L137",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\nrightarrow B) \\to (A \\neq B)"
+    },
+    "topicId": "other",
+    "aliases": [
+      "↛ → ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L138",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\equiv B) \\to (A \\to B)"
+    },
+    "topicId": "other",
+    "aliases": [
+      "≡ → →"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L139",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\lor (A \\land B) \\equiv A"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ∨ ∧",
+      "abs ∨ (∧)",
+      "abs ∨ ∧ to *"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L140",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land (A \\lor B) \\equiv A"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ∧ ∨",
+      "abs ∧ (∨)",
+      "abs ∧ ∨ to *"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L141",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\lor (A \\nrightarrow B) \\equiv A"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ∨ ↛",
+      "abs ∨ (↛)",
+      "abs ∨ (* ↛)",
+      "abs ∨ ↛ to *"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L142",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land (B \\to A) \\equiv A"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ∧ →",
+      "abs ∧ (→)",
+      "abs ∧ (→ *)",
+      "abs ∧ → to *"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L143",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\to B) \\to A \\equiv A"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ← →",
+      "abs (→) →",
+      "abs (* →) →",
+      "abs → → to *"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L144",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\nrightarrow (B \\nrightarrow A) \\equiv A"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ↛ ↛",
+      "abs ↛ (↛)",
+      "abs ↛ (↛ *)",
+      "abs ↛ ↛ to *"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L145",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\lor (\\neg A \\land B) \\equiv A \\lor B"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ∨ ¬ ∧",
+      "abs ∨ (¬ ∧)",
+      "∨ as ∨ ¬ ∧"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L146",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land (\\neg A \\lor B) \\equiv A \\land B"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ∧ ¬ ∨",
+      "abs ∧ (¬ ∨)",
+      "∧ as ∧ ¬ ∨"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L147",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\lor (B \\nrightarrow A) \\equiv A \\lor B"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ∨ ↛",
+      "abs ∨ (↛)",
+      "abs ∨ (↛ *)",
+      "∨ as ∨ ↛"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L148",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land (A \\to B) \\equiv A \\land B"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ∧ →",
+      "abs ∧ (→)",
+      "abs ∧ (* →)",
+      "∧ as ∧ →"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "L149",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\lor (A \\neq B) \\equiv A \\lor B"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ∨ ≠",
+      "abs ∨ (≠)",
+      "∨ as ∨ ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L150",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land (A \\equiv B) \\equiv A \\land B"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ∧ ≡",
+      "abs ∧ (≡)",
+      "∧ as ∧ ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L151",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\to B) \\to B \\equiv A \\lor B"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ← →",
+      "abs (→) →",
+      "abs (→ *) →",
+      "∨ as → →"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L152",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\nrightarrow (A \\nrightarrow B) \\equiv A \\land B"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ↛ ↛",
+      "abs ↛ (↛)",
+      "abs ↛ (* ↛)",
+      "∧ as ↛ ↛"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L153",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\equiv B) \\to A \\equiv A \\lor B"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ← ≡",
+      "abs (≡) →",
+      "∨ as ← ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L154",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\nrightarrow (A \\neq B) \\equiv A \\land B"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ↛ ≠",
+      "abs ↛ (≠)",
+      "∧ as ↛ ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L155",
+    "statement": {
+      "kind": "formula",
+      "text": "B \\lor (A \\to B) \\equiv A \\to B"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ∨ →",
+      "abs ∨ (→)",
+      "→ as ∨ →"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L156",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land (A \\nrightarrow B) \\equiv A \\nrightarrow B"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ∧ ↛",
+      "abs ∧ (↛)",
+      "↛ as ∧ ↛"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L157",
+    "statement": {
+      "kind": "formula",
+      "text": "B \\lor (A \\equiv B) \\equiv A \\to B"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ∨ ≡",
+      "abs ∨ (≡)",
+      "→ as ∨ ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L158",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land (A \\neq B) \\equiv A \\nrightarrow B"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ∧ ≠",
+      "abs ∧ (≠)",
+      "↛ as ∧ ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L159",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\to (A \\to B) \\equiv A \\to B"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs → →",
+      "abs → (→)",
+      "abs → (* →)",
+      "→ as → →"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L160",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\nrightarrow B) \\nrightarrow B \\equiv A \\nrightarrow B"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ↚ ↛",
+      "abs (↛) ↛",
+      "abs (↛ *) ↛",
+      "↛ as ↚ ↛"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L161",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\to A \\land B \\equiv A \\to B"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs → ∧",
+      "abs → (∧)",
+      "→ as → ∧"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L162",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\lor B \\nrightarrow B \\equiv A \\nrightarrow B"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ↚ ∨",
+      "abs (∨) ↛",
+      "↛ as ↚ ∨"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L163",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\to (A \\equiv B) \\equiv A \\to B"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs → ≡",
+      "abs → (≡)",
+      "→ as → ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L164",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\nrightarrow (A \\equiv B) \\equiv A \\nrightarrow B"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ↛ ≡",
+      "abs ↛ (≡)",
+      "↛ as ↛ ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L165",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\neq B) \\to A \\equiv B \\to A"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ← ≠",
+      "abs (≠) →",
+      "→ as ← ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L166",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\neq B) \\nrightarrow A \\equiv B \\nrightarrow A"
+    },
+    "topicId": "other",
+    "aliases": [
+      "abs ↚ ≠",
+      "abs (≠) ↛",
+      "↛ as ↚ ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L167",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land (A \\to B) \\to B"
+    },
+    "topicId": "other",
+    "aliases": [],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L168",
+    "statement": {
+      "kind": "formula",
+      "text": "B \\to A \\lor (B \\nrightarrow A)"
+    },
+    "topicId": "other",
+    "aliases": [],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L169",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land (A \\equiv B) \\to B"
+    },
+    "topicId": "other",
+    "aliases": [],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L170",
+    "statement": {
+      "kind": "formula",
+      "text": "B \\to A \\lor (A \\neq B)"
+    },
+    "topicId": "other",
+    "aliases": [],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L171",
+    "statement": {
+      "kind": "formula",
+      "text": "(B \\to C) \\lor A \\equiv B \\to C \\lor A"
+    },
+    "topicId": "other",
+    "aliases": [
+      "assoc succ (→) ∨",
+      "assoc ∨ succ (→)"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L172",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land (B \\nrightarrow C) \\equiv A \\land B \\nrightarrow C"
+    },
+    "topicId": "other",
+    "aliases": [
+      "assoc ant (↛) ∧",
+      "assoc ∧ ant (↛)"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L173",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\lor (B \\to C) \\equiv C \\lor (B \\to A)"
+    },
+    "topicId": "other",
+    "aliases": [
+      "comm succ (→) ∨",
+      "comm ∨ succ (→)"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L174",
+    "statement": {
+      "kind": "formula",
+      "text": "(C \\nrightarrow B) \\land A \\equiv (A \\nrightarrow B) \\land C"
+    },
+    "topicId": "other",
+    "aliases": [
+      "comm ant (↛) ∧",
+      "comm ∧ ant (↛)"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L175",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\nrightarrow (B \\to C) \\equiv A \\land B \\nrightarrow C"
+    },
+    "topicId": "other",
+    "aliases": [
+      "coupling ↛ →",
+      "coupling ↛ (→)"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L176",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\nrightarrow B) \\to C \\equiv A \\to B \\lor C"
+    },
+    "topicId": "other",
+    "aliases": [
+      "coupling ↛ →",
+      "coupling (↛) →"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L177",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\to B) \\to C \\neq \\neg C \\nrightarrow (\\neg B \\nrightarrow \\neg A)"
+    },
+    "topicId": "other",
+    "aliases": [],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L178",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\lor B \\equiv (A \\land B) \\lor (A \\neq B)"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "∨ as ∧ ∨ ≠",
+      "cases of ∨",
+      "∨ cases"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L179",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land B \\equiv (A \\lor B) \\land (A \\equiv B)"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "∧ as ∨ ∧ ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L180",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\to B \\equiv (B \\nrightarrow A) \\lor (A \\equiv B)"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "→ as ↛ ∨ ≡",
+      "cases of →",
+      "→ cases"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L181",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\nrightarrow B \\equiv (B \\to A) \\land (A \\neq B)"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "↛ as → ∧ ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L182",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\equiv B \\equiv (A \\land B) \\lor (\\neg A \\land \\neg B)"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "cases of ≡",
+      "≡ cases"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L183",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\neq B \\equiv (A \\land \\neg B) \\lor (B \\land \\neg A)"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "cases of ≠",
+      "≠ cases"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L184",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\equiv B \\equiv (A \\lor B) \\to (A \\land B)"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "≡ as ∨ → ∧"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L185",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\neq B \\equiv A \\lor B \\nrightarrow A \\land B"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "≠ as ∨ ↛ ∧"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L186",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\equiv B \\equiv A \\lor B \\equiv A \\land B"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "golden rule"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L187",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\neq B \\equiv A \\to B \\equiv B \\nrightarrow A"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "¬ golden rule"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L188",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\equiv B \\equiv A \\to B \\equiv B \\to A"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "→ golden rule",
+      "≡ as → ≡ ←"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L189",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\equiv B \\equiv A \\nrightarrow B \\equiv B \\nrightarrow A"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "↛ golden rule",
+      "≡ as ↛ ≡ ↚"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L190",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\neq B \\equiv A \\to \\neg B \\equiv \\neg A \\to B"
+    },
+    "topicId": "equivalences",
+    "aliases": [
+      "≠ as → ≡ →"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "L191",
+    "statement": {
+      "kind": "formula",
+      "text": "\\neg A \\equiv (A \\to B) \\land (B \\to \\neg A)"
+    },
+    "topicId": "equivalences",
+    "aliases": [],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 8,
+      "references": [
+        "L118"
+      ]
+    }
+  },
+  {
+    "id": "L192",
+    "statement": {
+      "kind": "formula",
+      "text": "\\neg A \\equiv A \\land B \\equiv A \\land \\neg B"
+    },
+    "topicId": "equivalences",
+    "aliases": [],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L193",
+    "statement": {
+      "kind": "formula",
+      "text": "\\neg A \\equiv A \\land B \\equiv A \\nrightarrow B"
+    },
+    "topicId": "equivalences",
+    "aliases": [],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L194",
+    "statement": {
+      "kind": "formula",
+      "text": "\\neg A \\equiv A \\to B \\equiv A \\to \\neg B"
+    },
+    "topicId": "equivalences",
+    "aliases": [],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L195",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\lor (B \\neq C) \\equiv A \\lor B \\neq A \\lor C \\neq A"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "∨ pseudo-dist ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L196",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land (B \\equiv C) \\equiv A \\land B \\equiv A \\land C \\equiv A"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "∧ pseudo-dist ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L197",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\leftarrow (B \\equiv C) \\equiv A \\equiv A \\leftarrow B \\equiv A \\leftarrow C"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "← pseudo-dist ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L198",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\nrightarrow (B \\neq C) \\equiv A \\nrightarrow B \\neq A \\nrightarrow C \\neq A"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "↛ pseudo-dist ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L199",
+    "statement": {
+      "kind": "formula",
+      "text": "(B \\lor A \\nrightarrow C \\lor A) \\to (B \\nrightarrow C) \\lor A"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "∨ over ↛"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L200",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\land (B \\to C) \\to (A \\land B \\to A \\land C)"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "∧ over →"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L201",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\leftarrow (B \\to C)) \\to ((A \\leftarrow B) \\to (A \\leftarrow C))"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "← over →"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L202",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\nrightarrow (B \\nleftarrow C)) \\leftarrow ((A \\nrightarrow B) \\nleftarrow (A \\nrightarrow C))"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "↛ over ↚"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L203",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\to (B \\lor C) \\equiv (A \\to B) \\lor (A \\to C)"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "→ dist ∨"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L204",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\nleftarrow (B \\land C) \\equiv (A \\nleftarrow B) \\land (A \\nleftarrow C)"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "↚ dist ∧"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L205",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\to (B \\land C) \\equiv (A \\to B) \\land (A \\to C)"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "→ dist ∧"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L206",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\nleftarrow (B \\lor C) \\equiv (A \\nleftarrow B) \\lor (A \\nleftarrow C)"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "↚ dist ∨"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L207",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\leftarrow (B \\lor C) \\equiv (A \\leftarrow B) \\land (A \\leftarrow C)"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "← pseudo-dist ∨",
+      "case analysis"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L208",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\nrightarrow (B \\land C) \\equiv (A \\nrightarrow B) \\lor (A \\nrightarrow C)"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "↛ pseudo-dist ∨"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L209",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\leftarrow (B \\land C) \\equiv (A \\leftarrow B) \\lor (A \\leftarrow C)"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "← pseudo-dist ∧",
+      "case analysis"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L210",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\nrightarrow (B \\lor C) \\equiv (A \\nrightarrow B) \\land (A \\nrightarrow C)"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "↛ pseudo-dist ∨"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L211",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\to (B \\to C) \\equiv (A \\to B) \\to (A \\to C)"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "→ dist →"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L212",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\nleftarrow (B \\nleftarrow C) \\equiv (A \\nleftarrow B) \\nleftarrow (A \\nleftarrow C)"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "↚ dist ↚"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L213",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\to (B \\to C) \\equiv A \\land B \\to A \\land C"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "→ pseudo-dist →"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L214",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\nleftarrow (B \\nleftarrow C) \\equiv A \\lor B \\nleftarrow A \\lor C"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "↚ pseudo-dist ↚"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L215",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\leftarrow (B \\nrightarrow C)) \\leftarrow ((A \\leftarrow B) \\nrightarrow (A \\leftarrow C))"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "← over ↛"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L216",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\nrightarrow (B \\leftarrow C)) \\to ((A \\nrightarrow B) \\leftarrow (A \\nrightarrow C))"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "↛ over ←"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L217",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\to (B \\neq C) \\neq A \\to B \\equiv A \\to C \\equiv A"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "→ pseudo-dist ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L218",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\nleftarrow (B \\equiv C) \\neq A \\equiv A \\nleftarrow B \\equiv A \\nleftarrow C"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "↚ pseudo-dist ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L219",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\leftarrow (B \\neq C) \\equiv A \\leftarrow B \\equiv A \\leftarrow C"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "← pseudo-dist ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L220",
+    "statement": {
+      "kind": "formula",
+      "text": "A \\nrightarrow (B \\equiv C) \\equiv A \\nrightarrow B \\neq A \\nrightarrow C"
+    },
+    "topicId": "distributive-laws",
+    "aliases": [
+      "↛ pseudo-dist ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L221",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\to B) \\land (B \\to C) \\to (A \\to C)"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "transitivity →",
+      "transit →"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L222",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\nrightarrow C) \\to (A \\nrightarrow B) \\lor (B \\nrightarrow C)"
+    },
+    "topicId": "transitivity",
+    "aliases": [],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L223",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\to B) \\land (A \\nrightarrow C) \\to (B \\nrightarrow C)"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "transit → ↛"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L224",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\nrightarrow B) \\land (B \\nrightarrow C) \\to (A \\nrightarrow C)"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "transit ↛ ↛"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L225",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\to B) \\land (A \\nrightarrow C) \\to (C \\to B)"
+    },
+    "topicId": "transitivity",
+    "aliases": [],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L226",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\to B) \\land (B \\equiv C) \\to (A \\to C)"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "transit → ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L227",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\nrightarrow B) \\land (B \\equiv C) \\to (A \\nrightarrow C)"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "transit ↛ ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L228",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\to B) \\land (A \\nrightarrow C) \\to (B \\neq C)"
+    },
+    "topicId": "transitivity",
+    "aliases": [],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L229",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\equiv B) \\land (B \\to C) \\to (A \\to C)"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "transit ≡ →"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L230",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\equiv B) \\land (B \\nrightarrow C) \\to (A \\nrightarrow C)"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "transit ≡ ↛"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L231",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\nrightarrow C) \\land (B \\to C) \\to (A \\neq B)"
+    },
+    "topicId": "transitivity",
+    "aliases": [],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9,
+      "references": [
+        "L228"
+      ]
+    }
+  },
+  {
+    "id": "L232",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\equiv B) \\land (B \\equiv C) \\to (A \\equiv C)"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "transit ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L233",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\equiv B) \\land (B \\neq C) \\to (A \\neq C)"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "transit ≡ ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L234",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\neq B) \\land (B \\neq C) \\to (A \\equiv C)"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "transit ≠ ≠"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "L235",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\equiv B) \\lor (B \\equiv C) \\lor (C \\equiv A)"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "dichotomy",
+      "dichotomy w ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "L236",
+    "statement": {
+      "kind": "formula",
+      "text": "\\neg ((A \\neq B) \\land (B \\neq C) \\land (C \\neq A))"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "not trichotomy"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "L237",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\equiv B) \\land (B \\equiv C) \\land (C \\equiv A) \\equiv (A \\equiv B) \\land (B \\equiv C)"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "multiple ≡",
+      "triple ≡"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "L238",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\equiv B) \\land (B \\equiv C) \\equiv (A \\to B) \\land (B \\to C) \\land (C \\to A)"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "triple →"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "L239",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\to B) \\lor (C \\to D) \\equiv (A \\to D) \\lor (C \\to B)"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "→ succ ex under ∨"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "L240",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\nrightarrow B) \\land (C \\nrightarrow D) \\equiv (A \\nrightarrow D) \\land (C \\nrightarrow B)"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "↛ succ ex under ∧"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "L241",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\to B) \\lor (C \\to D) \\equiv A \\land C \\to B \\lor D"
+    },
+    "topicId": "transitivity",
+    "aliases": [],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "L242",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\nrightarrow B) \\land (C \\nrightarrow D) \\equiv A \\land C \\nrightarrow B \\lor D"
+    },
+    "topicId": "transitivity",
+    "aliases": [],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "L243",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\equiv B) \\to (A \\lor C \\equiv B \\lor C)"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "≡ monot ∨",
+      "monot ≡ ∨"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "L244",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\equiv B) \\to (A \\land C \\equiv B \\land C)"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "≡ monot ∧",
+      "monot ≡ ∧"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "L245",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\equiv B) \\to (A \\to C \\equiv B \\to C)"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "≡ monot →",
+      "monot ≡ →"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "L246",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\equiv B) \\to (A \\nrightarrow C \\equiv B \\nrightarrow C)"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "≡ monot ↛",
+      "monot ≡ ↛"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "L247",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\equiv B) \\to (A \\leftarrow C \\equiv B \\leftarrow C)"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "≡ monot ←",
+      "monot ≡ ←"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "L248",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\equiv B) \\to (A \\nleftarrow C \\equiv B \\nleftarrow C)"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "≡ monot ↚",
+      "monot ≡ ↚"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "L249",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\equiv B) \\lor (C \\equiv D) \\to (A \\lor C \\equiv B \\lor D)"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "double monot ≡ ∨"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "L250",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\equiv B) \\land (C \\equiv D) \\to (A \\land C \\equiv B \\land D)"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "double monot ≡ ∧"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "L251",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\equiv B) \\land (C \\equiv D) \\to (A \\to C \\equiv B \\to D)"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "double monot ≡ →"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "L252",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\equiv B) \\land (C \\equiv D) \\to (A \\nrightarrow C \\equiv B \\nrightarrow D)"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "double monot ≡ ↛"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "L253",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\to B) \\to (A \\land C \\to B \\lor D)"
+    },
+    "topicId": "transitivity",
+    "aliases": [],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "L254",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\to B) \\to (A \\land C \\to B \\land C)"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "→ monot ∧",
+      "monot → ∧"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "L255",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\to B) \\to (A \\lor C \\to B \\lor C)"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "→ monot ∨",
+      "monot → ∨"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "L256",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\to B) \\to ((A \\leftarrow C) \\to (B \\leftarrow C))"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "→ monot ←",
+      "monot → ←"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "L257",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\to B) \\to ((A \\nrightarrow C) \\to (B \\nrightarrow C))"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "→ monot ↛",
+      "monot → ↛"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "L258",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\to B) \\land (C \\to D) \\to (A \\land C \\to B \\land D)"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "double monot → ∧"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "L259",
+    "statement": {
+      "kind": "formula",
+      "text": "(A \\to B) \\land (C \\to D) \\to (A \\lor C \\to B \\lor D)"
+    },
+    "topicId": "transitivity",
+    "aliases": [
+      "double monot → ∨"
+    ],
+    "source": {
+      "file": "logic_theorems.pdf",
+      "page": 10
+    }
+  }
+]

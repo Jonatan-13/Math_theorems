@@ -4,26 +4,26 @@ A project for organizing and browsing mathematical theorems by ID, alias, and to
 
 ## Catalog source
 
-The logic entries come from the repository owner's handwritten notes in `logic_theorems.pdf`. The source labels are LM1–LM31, including three starred variants, and L1–L259. Catalog data uses JSON, and mathematical statements use LaTeX.
+The logic entries come from the repository owner's handwritten notes in [logic_theorems.pdf](sources/logic_theorems.pdf). The source labels are LM1–LM31, including three starred variants, and L1–L259. Catalog data uses JSON, and mathematical statements use LaTeX.
 
-## Proposed initial layout
+## Project layout
 
 ```text
 Math_theorems/
-  README.md
-  serve.mjs
-  data/
-    theorems.json
-    topics.json
-  public/
-    index.html
-    catalog.js
-    styles.css
-  sources/
-    logic_theorems.pdf
+	README.md
+	data/
+		theorems/
+			logic.json
+		topics.json
+	sources/
+		logic_theorems.pdf
 ```
 
-Keep the theorem and topic records in `data/`, the browser files in `public/`, and the original documents in `sources/`. The local server can expose the JSON files and the source PDF at explicit URLs. A `src/` directory fits if the browser app adopts a build step or grows into several modules that need their own source layout.
+Store one theorem JSON file per major area in `data/theorems/`, beginning with [logic.json](data/theorems/logic.json). The [shared topic registry](data/topics.json) defines the hierarchy for all areas. Each theorem record has a catalog-wide unique ID and a `topicId` that points to its immediate topic. Original documents live in `sources/`.
+
+## Indentation
+
+Use two spaces per indentation level in JSON. In other text files, use one tab per level and set the editor's tab width to four columns. Follow the relevant language's syntax where whitespace has meaning, such as indentation-sensitive Markdown.
 
 ## Branches and commits
 

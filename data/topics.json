@@ -1,0 +1,57 @@
+[
+  {
+    "id": "logic",
+    "name": "Logic",
+    "parentId": null
+  },
+  {
+    "id": "meta-logic",
+    "name": "Metatheorems, inferences and sequents",
+    "parentId": "logic"
+  },
+  {
+    "id": "propositional-logic",
+    "name": "Propositional logic",
+    "parentId": "logic"
+  },
+  {
+    "id": "logic:relations",
+    "name": "Logic relations",
+    "parentId": "propositional-logic"
+  },
+  {
+    "id": "logic:boolean-constants",
+    "name": "Boolean constants",
+    "parentId": "propositional-logic"
+  },
+  {
+    "id": "logic:equivalences",
+    "name": "Logic equivalences",
+    "parentId": "propositional-logic"
+  },
+  {
+    "id": "logic:substitutions",
+    "name": "Logic substitutions",
+    "parentId": "propositional-logic"
+  },
+  {
+    "id": "logic:distributive-laws",
+    "name": "Logic distributive laws",
+    "parentId": "propositional-logic"
+  },
+  {
+    "id": "logic:other",
+    "name": "Other logic theorems",
+    "parentId": "propositional-logic"
+  },
+  {
+    "id": "logic:transitivity-monotonicity",
+    "name": "Transitivity and monotonicity",
+    "parentId": "propositional-logic"
+  },
+  {
+    "id": "predicate-logic",
+    "name": "Predicate logic",
+    "parentId": "logic"
+  }
+]
