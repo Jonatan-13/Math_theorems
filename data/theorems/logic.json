@@ -487,7 +487,7 @@
     "id": "LM27",
     "statement": {
       "kind": "inference",
-      "text": "\\frac{\\vdash A}{\\vdash A_x\\{t\\}}"
+      "text": "\\frac{\\vdash A}{\\vdash A_x[t]}"
     },
     "topicId": "meta-logic",
     "aliases": [
@@ -504,7 +504,7 @@
     "id": "LM28",
     "statement": {
       "kind": "inference",
-      "text": "\\frac{\\vdash A}{\\vdash A_x \\langle B \\rangle}"
+      "text": "\\frac{\\vdash A}{\\vdash A_{\\underline{x}} \\langle B \\rangle}"
     },
     "topicId": "meta-logic",
     "aliases": [
@@ -760,12 +760,12 @@
     "id": "L13",
     "statement": {
       "kind": "formula",
-      "text": "\\neg (A \\neq A)"
+      "text": "\\neg (A \\not \\equiv A)"
     },
     "topicId": "logic:relations",
     "aliases": [
-      "irreflexivity \\(\\neq\\)",
-      "irref \\(\\neq\\)"
+      "irreflexivity \\(\\equiv\\)",
+      "irref \\(\\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -776,14 +776,14 @@
     "id": "L14",
     "statement": {
       "kind": "formula",
-      "text": "(A \\neq B) \\equiv (B \\neq A)"
+      "text": "(A \\not \\equiv B) \\equiv (B \\not \\equiv A)"
     },
     "topicId": "logic:relations",
     "aliases": [
-      "commutativity \\(\\neq\\)",
-      "comm \\(\\neq\\)",
-      "symmetry \\(\\neq\\)",
-      "sym \\(\\neq\\)"
+      "commutativity \\(\\not \\equiv\\)",
+      "comm \\(\\not \\equiv\\)",
+      "symmetry \\(\\not \\equiv\\)",
+      "sym \\(\\not \\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -794,12 +794,12 @@
     "id": "L15",
     "statement": {
       "kind": "formula",
-      "text": "((A \\neq B) \\neq C) \\equiv (A \\neq (B \\neq C))"
+      "text": "((A \\not \\equiv B) \\not \\equiv C) \\equiv (A \\not \\equiv (B \\not \\equiv C))"
     },
     "topicId": "logic:relations",
     "aliases": [
-      "associativity \\(\\neq\\)",
-      "assoc \\(\\neq\\)"
+      "associativity \\(\\not \\equiv\\)",
+      "assoc \\(\\not \\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -829,8 +829,8 @@
     },
     "topicId": "logic:boolean-constants",
     "aliases": [
-      "absorption \\(\\lor\\)",
-      "abs \\(\\lor\\)"
+      "reduction \\(\\lor\\)",
+      "red \\(\\lor\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -877,8 +877,8 @@
     },
     "topicId": "logic:boolean-constants",
     "aliases": [
-      "absorption \\(\\land\\)",
-      "abs \\(\\land\\)"
+      "reduction \\(\\land\\)",
+      "red \\(\\land\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -893,8 +893,8 @@
     },
     "topicId": "logic:boolean-constants",
     "aliases": [
-      "absorption \\(\\to\\)",
-      "abs \\(\\to\\)"
+      "reduction \\(\\to\\)",
+      "red \\(\\to\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -909,8 +909,8 @@
     },
     "topicId": "logic:boolean-constants",
     "aliases": [
-      "absorption \\(\\to\\)",
-      "abs \\(\\to\\)"
+      "reduction \\(\\to\\)",
+      "red \\(\\to\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -972,9 +972,9 @@
     },
     "topicId": "logic:boolean-constants",
     "aliases": [
-      "\\(\\neg\\) as \\(\\equiv\\)",
       "contradiction \\(\\equiv\\)",
-      "contrad \\(\\equiv\\)"
+      "contrad \\(\\equiv\\)",
+      "\\(\\neg\\) as \\(\\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -989,8 +989,8 @@
     },
     "topicId": "logic:boolean-constants",
     "aliases": [
-      "absorption \\(\\nrightarrow\\)",
-      "abs \\(\\nrightarrow\\)"
+      "reduction \\(\\nrightarrow\\)",
+      "red \\(\\nrightarrow\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1005,8 +1005,8 @@
     },
     "topicId": "logic:boolean-constants",
     "aliases": [
-      "absorption \\(\\nrightarrow\\)",
-      "abs \\(\\nrightarrow\\)"
+      "reduction \\(\\nrightarrow\\)",
+      "red \\(\\nrightarrow\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1048,13 +1048,13 @@
     "id": "L31",
     "statement": {
       "kind": "formula",
-      "text": "(A \\neq \\top) \\equiv \\neg A"
+      "text": "(A \\not \\equiv \\top) \\equiv \\neg A"
     },
     "topicId": "logic:boolean-constants",
     "aliases": [
-      "\\(\\neg\\) as \\(\\neq\\)",
-      "excluded middle \\(\\neq\\)",
-      "ex mid \\(\\neq\\)"
+      "excluded middle \\(\\not \\equiv\\)",
+      "ex mid \\(\\not \\equiv\\)",
+      "\\(\\neg\\) as \\(\\not \\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1065,12 +1065,12 @@
     "id": "L32",
     "statement": {
       "kind": "formula",
-      "text": "(A \\neq \\bot) \\equiv A"
+      "text": "(A \\not \\equiv \\bot) \\equiv A"
     },
     "topicId": "logic:boolean-constants",
     "aliases": [
-      "identity \\(\\neq\\)",
-      "id \\(\\neq\\)"
+      "identity \\(\\not \\equiv\\)",
+      "id \\(\\not \\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1085,8 +1085,8 @@
     },
     "topicId": "logic:equivalences",
     "aliases": [
-      "switch \\(\\neg\\)",
-      "switch \\(\\neg\\) \\(\\equiv\\)"
+      "switch \\(\\neg\\) \\(\\equiv\\)",
+      "switch \\(\\neg\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1097,12 +1097,14 @@
     "id": "L34",
     "statement": {
       "kind": "formula",
-      "text": "((A \\neq B) \\equiv C) \\equiv (A \\neq (B \\equiv C))"
+      "text": "((A \\not \\equiv B) \\equiv C) \\equiv (A \\not \\equiv (B \\equiv C))"
     },
     "topicId": "logic:other",
     "aliases": [
-      "associativity \\(\\neq\\) \\(\\equiv\\)",
-      "assoc \\(\\neq\\) \\(\\equiv\\)"
+      "associativity \\(\\not \\equiv\\) \\(\\equiv\\)",
+      "assoc \\(\\not \\equiv\\) \\(\\equiv\\)",
+      "associativity \\(\\equiv\\) \\(\\not \\equiv\\)",
+      "assoc \\(\\equiv\\) \\(\\not \\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1113,13 +1115,15 @@
     "id": "L35",
     "statement": {
       "kind": "formula",
-      "text": "(A \\neq B \\equiv C) \\equiv (A \\equiv B \\neq C)"
+      "text": "(A \\not \\equiv B \\equiv C) \\equiv (A \\equiv B \\not \\equiv C)"
     },
     "topicId": "logic:other",
     "aliases": [
-      "double \\(\\neq\\)",
-      "exchange \\(\\neq\\) \\(\\equiv\\)",
-      "ex \\(\\neq\\) \\(\\equiv\\)"
+      "double \\(\\not \\equiv\\)",
+      "exchange \\(\\not \\equiv\\) \\(\\equiv\\)",
+      "ex \\(\\not \\equiv\\) \\(\\equiv\\)",
+      "exchange \\(\\equiv\\) \\(\\not \\equiv\\)",
+      "ex \\(\\equiv\\) \\(\\not \\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1130,12 +1134,12 @@
     "id": "L36",
     "statement": {
       "kind": "formula",
-      "text": "A \\neq B \\equiv \\neg A \\neq \\neg B"
+      "text": "A \\not \\equiv B \\equiv \\neg A \\not \\equiv \\neg B"
     },
     "topicId": "logic:equivalences",
     "aliases": [
-      "switch \\(\\neg\\)",
-      "switch \\(\\neg\\) \\(\\neq\\)"
+      "switch \\(\\neg\\) \\(\\not \\equiv\\)",
+      "switch \\(\\neg\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1146,11 +1150,11 @@
     "id": "L37",
     "statement": {
       "kind": "formula",
-      "text": "A \\equiv B \\equiv \\neg A \\neq B"
+      "text": "A \\equiv B \\equiv \\neg A \\not \\equiv B"
     },
     "topicId": "logic:equivalences",
     "aliases": [
-      "\\(\\equiv\\) as \\(\\neq\\)"
+      "\\(\\equiv\\) as \\(\\not \\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1161,11 +1165,11 @@
     "id": "L38",
     "statement": {
       "kind": "formula",
-      "text": "A \\neq B \\equiv \\neg A \\equiv B"
+      "text": "A \\not \\equiv B \\equiv \\neg A \\equiv B"
     },
     "topicId": "logic:equivalences",
     "aliases": [
-      "\\(\\neq\\) as \\(\\equiv\\)"
+      "\\(\\not \\equiv\\) as \\(\\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1212,7 +1216,8 @@
     },
     "topicId": "logic:equivalences",
     "aliases": [
-      "DeMorgan"
+      "De Morgan \\(\\lor\\)",
+      "De Morgan"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1227,6 +1232,7 @@
     },
     "topicId": "logic:equivalences",
     "aliases": [
+      "DeMorgan \\(\\land\\)",
       "DeMorgan"
     ],
     "source": {
@@ -1374,12 +1380,12 @@
     "id": "L52",
     "statement": {
       "kind": "formula",
-      "text": "\\neg (A \\neq B) \\equiv A \\equiv B"
+      "text": "\\neg (A \\not \\equiv B) \\equiv A \\equiv B"
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
-      "\\(\\neg\\) over \\(\\neq\\)",
-      "\\(\\equiv\\) as \\(\\neq\\)"
+      "\\(\\neg\\) over \\(\\not \\equiv\\)",
+      "\\(\\equiv\\) as \\(\\not \\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1394,6 +1400,7 @@
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
+      "\\(\\lor\\) distributes over \\(\\lor\\)",
       "\\(\\lor\\) dist \\(\\lor\\)"
     ],
     "source": {
@@ -1409,6 +1416,7 @@
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
+      "\\(\\land\\) distributes over \\(\\land\\)",
       "\\(\\land\\) dist \\(\\land\\)"
     ],
     "source": {
@@ -1424,6 +1432,7 @@
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
+      "\\(\\lor\\) distributes over \\(\\land\\)",
       "\\(\\lor\\) dist \\(\\land\\)"
     ],
     "source": {
@@ -1439,6 +1448,7 @@
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
+      "\\(\\land\\) distributes over \\(\\lor\\)",
       "\\(\\land\\) dist \\(\\lor\\)"
     ],
     "source": {
@@ -1454,6 +1464,8 @@
     },
     "topicId": "logic:other",
     "aliases": [
+      "contrapositive \\(\\to\\)",
+      "contrapos \\(\\to\\)",
       "contrapositive",
       "contrapos"
     ],
@@ -1470,6 +1482,8 @@
     },
     "topicId": "logic:other",
     "aliases": [
+      "contrapositive \\(\\nrightarrow\\)",
+      "contrapos \\(\\nrightarrow\\)",
       "contrapositive",
       "contrapos"
     ],
@@ -1486,6 +1500,7 @@
     },
     "topicId": "logic:other",
     "aliases": [
+      "coupling \\(\\to\\)",
       "coupling"
     ],
     "source": {
@@ -1501,8 +1516,8 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "coupling",
-      "coupling \\(\\nrightarrow\\)"
+      "coupling \\(\\nrightarrow\\)",
+      "coupling"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1517,6 +1532,7 @@
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
+      "\\(\\lor\\) distributes over \\(\\to\\)",
       "\\(\\lor\\) dist \\(\\to\\)"
     ],
     "source": {
@@ -1532,6 +1548,7 @@
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
+      "\\(\\land\\) distributes over \\(\\nrightarrow\\)",
       "\\(\\land\\) dist \\(\\nrightarrow\\)"
     ],
     "source": {
@@ -1560,12 +1577,10 @@
     "id": "L64",
     "statement": {
       "kind": "formula",
-      "text": "A \\neq B \\equiv (A \\nrightarrow B) \\lor (B \\nrightarrow A)"
+      "text": "A \\not \\equiv B \\equiv (A \\nrightarrow B) \\lor (B \\nrightarrow A)"
     },
     "topicId": "logic:equivalences",
-    "aliases": [
-      "\\(\\neq\\) as double \\(\\nrightarrow\\)"
-    ],
+    "aliases": [],
     "source": {
       "file": "logic_theorems.pdf",
       "page": 5
@@ -1579,6 +1594,7 @@
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
+      "\\(\\lor\\) distributes over \\(\\equiv\\)",
       "\\(\\lor\\) dist \\(\\equiv\\)"
     ],
     "source": {
@@ -1590,11 +1606,12 @@
     "id": "L66",
     "statement": {
       "kind": "formula",
-      "text": "A \\land (B \\neq C) \\equiv A \\land B \\neq A \\land C"
+      "text": "A \\land (B \\not \\equiv C) \\equiv A \\land B \\not \\equiv A \\land C"
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
-      "\\(\\land\\) dist \\(\\neq\\)"
+      "\\(\\land\\) distributes over \\(\\not \\equiv\\)",
+      "\\(\\land\\) dist \\(\\not \\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1609,6 +1626,7 @@
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
+      "\\(\\to\\) distributes over \\(\\equiv\\)",
       "\\(\\to\\) dist \\(\\equiv\\)"
     ],
     "source": {
@@ -1620,11 +1638,12 @@
     "id": "L68",
     "statement": {
       "kind": "formula",
-      "text": "A \\nleftarrow (B \\neq C) \\equiv A \\nleftarrow B \\neq A \\nleftarrow C"
+      "text": "A \\nleftarrow (B \\not \\equiv C) \\equiv A \\nleftarrow B \\not \\equiv A \\nleftarrow C"
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
-      "\\(\\nleftarrow\\) dist \\(\\neq\\)"
+      "\\(\\nleftarrow\\) distributes over \\(\\not \\equiv\\)",
+      "\\(\\nleftarrow\\) dist \\(\\not \\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1639,8 +1658,8 @@
     },
     "topicId": "logic:equivalences",
     "aliases": [
-      "\\(\\lor\\) as \\(\\lor\\)",
-      "\\(\\lor\\) as \\(\\lor\\) \\(\\equiv\\)"
+      "\\(\\lor\\) as \\(\\lor\\) \\(\\equiv\\)",
+      "\\(\\lor\\) as \\(\\lor\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1651,12 +1670,12 @@
     "id": "L70",
     "statement": {
       "kind": "formula",
-      "text": "A \\land B \\equiv A \\land \\neg B \\neq A"
+      "text": "A \\land B \\equiv A \\land \\neg B \\not \\equiv A"
     },
     "topicId": "logic:equivalences",
     "aliases": [
-      "\\(\\land\\) as \\(\\land\\)",
-      "\\(\\land\\) as \\(\\land\\) \\(\\neq\\)"
+      "\\(\\land\\) as \\(\\land\\) \\(\\not \\equiv\\)",
+      "\\(\\land\\) as \\(\\land\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1673,8 +1692,10 @@
     "aliases": [
       "\\(\\to\\) as \\(\\lor\\) \\(\\equiv\\)",
       "\\(\\lor\\) as \\(\\to\\) \\(\\equiv\\)",
-      "abs \\(\\to\\) \\(\\equiv\\) \\(\\lor\\)",
-      "abs \\(\\lor\\) \\(\\equiv\\) \\(\\to\\)"
+      "reduction \\(\\to\\) \\(\\equiv\\) \\(\\lor\\)",
+      "red \\(\\to\\) \\(\\equiv\\) \\(\\lor\\)",
+      "reduction \\(\\lor\\) \\(\\equiv\\) \\(\\to\\)",
+      "red \\(\\lor\\) \\(\\equiv\\) \\(\\to\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1685,14 +1706,16 @@
     "id": "L72",
     "statement": {
       "kind": "formula",
-      "text": "A \\nrightarrow B \\equiv A \\land B \\neq A"
+      "text": "A \\nrightarrow B \\equiv A \\land B \\not \\equiv A"
     },
     "topicId": "logic:equivalences",
     "aliases": [
-      "\\(\\nrightarrow\\) as \\(\\land\\) \\(\\neq\\)",
-      "\\(\\land\\) as \\(\\nrightarrow\\) \\(\\neq\\)",
-      "abs \\(\\nrightarrow\\) \\(\\neq\\) \\(\\land\\)",
-      "abs \\(\\land\\) \\(\\neq\\) \\(\\nrightarrow\\)"
+      "\\(\\nrightarrow\\) as \\(\\land\\) \\(\\not \\equiv\\)",
+      "\\(\\land\\) as \\(\\nrightarrow\\) \\(\\not \\equiv\\)",
+      "reduction \\(\\nrightarrow\\) \\(\\not \\equiv\\) \\(\\land\\)",
+      "red \\(\\nrightarrow\\) \\(\\not \\equiv\\) \\(\\land\\)",
+      "reduction \\(\\land\\) \\(\\not \\equiv\\) \\(\\nrightarrow\\)",
+      "red \\(\\land\\) \\(\\not \\equiv\\) \\(\\nrightarrow\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1703,11 +1726,11 @@
     "id": "L73",
     "statement": {
       "kind": "formula",
-      "text": "A \\lor B \\equiv \\neg A \\land B \\neq A"
+      "text": "A \\lor B \\equiv \\neg A \\land B \\not \\equiv A"
     },
     "topicId": "logic:equivalences",
     "aliases": [
-      "\\(\\lor\\) as \\(\\land\\) \\(\\neq\\)"
+      "\\(\\lor\\) as \\(\\land\\) \\(\\not \\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1749,12 +1772,12 @@
     "id": "L76",
     "statement": {
       "kind": "formula",
-      "text": "A \\nrightarrow B \\equiv A \\lor B \\neq B"
+      "text": "A \\nrightarrow B \\equiv A \\lor B \\not \\equiv B"
     },
     "topicId": "logic:equivalences",
     "aliases": [
-      "\\(\\nrightarrow\\) as \\(\\lor\\) \\(\\neq\\)",
-      "\\(\\lor\\) as \\(\\nrightarrow\\) \\(\\neq\\)"
+      "\\(\\nrightarrow\\) as \\(\\lor\\) \\(\\not \\equiv\\)",
+      "\\(\\lor\\) as \\(\\nrightarrow\\) \\(\\not \\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1769,6 +1792,7 @@
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
+      "\\(\\lor\\) pseudo-distributes over \\(\\equiv\\)",
       "\\(\\lor\\) pseudo-dist \\(\\equiv\\)"
     ],
     "source": {
@@ -1780,11 +1804,12 @@
     "id": "L78",
     "statement": {
       "kind": "formula",
-      "text": "A \\land (B \\neq C) \\equiv A \\nrightarrow B \\neq A \\nrightarrow C"
+      "text": "A \\land (B \\not \\equiv C) \\equiv A \\nrightarrow B \\not \\equiv A \\nrightarrow C"
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
-      "\\(\\land\\) pseudo-dist \\(\\neq\\)"
+      "\\(\\land\\) pseudo-distributes over \\(\\not \\equiv\\)",
+      "\\(\\land\\) pseudo-dist \\(\\not \\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1799,6 +1824,7 @@
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
+      "\\(\\to\\) pseudo-distributes over \\(\\equiv\\)",
       "\\(\\to\\) pseudo-dist \\(\\equiv\\)"
     ],
     "source": {
@@ -1810,11 +1836,12 @@
     "id": "L80",
     "statement": {
       "kind": "formula",
-      "text": "A \\nleftarrow (B \\neq C) \\equiv A \\lor B \\neq A \\lor C"
+      "text": "A \\nleftarrow (B \\not \\equiv C) \\equiv A \\lor B \\not \\equiv A \\lor C"
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
-      "\\(\\nleftarrow\\) pseudo-dist \\(\\neq\\)"
+      "\\(\\nleftarrow\\) pseudo-distributes over \\(\\not \\equiv\\)",
+      "\\(\\nleftarrow\\) pseudo-dist \\(\\not \\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1825,13 +1852,13 @@
     "id": "L81",
     "statement": {
       "kind": "formula",
-      "text": "(A \\equiv B) \\land C \\to (E_x \\langle A \\rangle \\equiv E_x \\langle B \\rangle) \\lor D"
+      "text": "(A \\equiv B) \\land C \\to (E_{\\underline{x}} \\langle A \\rangle \\equiv E_{\\underline{x}} \\langle B \\rangle) \\lor D"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
+      "boolean Leibniz",
       "Leibniz \\(\\equiv\\)",
-      "boolean Leibniz"
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1842,13 +1869,12 @@
     "id": "L82",
     "statement": {
       "kind": "formula",
-      "text": "A \\to (E_x \\langle A \\rangle \\equiv E_x \\langle \\top \\rangle)"
+      "text": "A \\to (E_{\\underline{x}} \\langle A \\rangle \\equiv E_{\\underline{x}} \\langle \\top \\rangle)"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
       "Leibniz \\(\\top\\)",
-      "Leibniz succ \\(\\top\\)"
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1859,13 +1885,12 @@
     "id": "L83",
     "statement": {
       "kind": "formula",
-      "text": "\\neg A \\to (E_x \\langle A \\rangle \\equiv E_x \\langle \\bot \\rangle)"
+      "text": "\\neg A \\to (E_{\\underline{x}} \\langle A \\rangle \\equiv E_{\\underline{x}} \\langle \\bot \\rangle)"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
       "Leibniz \\(\\bot\\)",
-      "Leibniz succ \\(\\bot\\)"
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1876,12 +1901,13 @@
     "id": "L84",
     "statement": {
       "kind": "formula",
-      "text": "(A \\equiv B) \\land C \\to E_x \\langle A \\rangle \\lor D \\equiv (A \\equiv B) \\land C \\to E_x \\langle B \\rangle \\lor D"
+      "text": "(A \\equiv B) \\land C \\to E_{\\underline{x}} \\langle A \\rangle \\lor D \\equiv (A \\equiv B) \\land C \\to E_{\\underline{x}} \\langle B \\rangle \\lor D"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
-      "Leibniz \\(\\equiv\\)"
+      "Leibniz \\(\\equiv\\) in \\(\\to\\)",
+      "Leibniz \\(\\equiv\\)",
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1892,13 +1918,16 @@
     "id": "L85",
     "statement": {
       "kind": "formula",
-      "text": "A \\land C \\to E_x \\langle A \\rangle \\lor D \\equiv A \\land C \\to E_x \\langle \\top \\rangle \\lor D"
+      "text": "A \\land C \\to E_{\\underline{x}} \\langle A \\rangle \\lor D \\equiv A \\land C \\to E_{\\underline{x}} \\langle \\top \\rangle \\lor D"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
+      "Leibniz succedent \\(\\top\\) in \\(\\to\\)",
+      "Leibniz succ \\(\\top\\) in \\(\\to\\)",
+      "Leibniz succedent \\(\\top\\)",
+      "Leibniz succ \\(\\top\\)",
       "Leibniz \\(\\top\\)",
-      "Leibniz succ \\(\\top\\)"
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1909,13 +1938,16 @@
     "id": "L86",
     "statement": {
       "kind": "formula",
-      "text": "\\neg A \\land C \\to E_x \\langle A \\rangle \\lor D \\equiv \\neg A \\land C \\to E_x \\langle \\bot \\rangle \\lor D"
+      "text": "\\neg A \\land C \\to E_{\\underline{x}} \\langle A \\rangle \\lor D \\equiv \\neg A \\land C \\to E_{\\underline{x}} \\langle \\bot \\rangle \\lor D"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
+      "Leibniz succedent \\(\\bot\\) in \\(\\to\\)",
+      "Leibniz succ \\(\\bot\\) in \\(\\to\\)",
+      "Leibniz succedent \\(\\bot\\)",
+      "Leibniz succ \\(\\bot\\)",
       "Leibniz \\(\\bot\\)",
-      "Leibniz succ \\(\\bot\\)"
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1926,12 +1958,13 @@
     "id": "L87",
     "statement": {
       "kind": "formula",
-      "text": "(A \\equiv B) \\land C \\nrightarrow E_x \\langle A \\rangle \\lor D \\equiv (A \\equiv B) \\land C \\nrightarrow E_x \\langle B \\rangle \\lor D"
+      "text": "(A \\equiv B) \\land C \\nrightarrow E_{\\underline{x}} \\langle A \\rangle \\lor D \\equiv (A \\equiv B) \\land C \\nrightarrow E_{\\underline{x}} \\langle B \\rangle \\lor D"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
-      "Leibniz \\(\\equiv\\)"
+      "Leibniz \\(\\equiv\\) in \\(\\nrightarrow\\)",
+      "Leibniz \\(\\equiv\\)",
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1942,13 +1975,16 @@
     "id": "L88",
     "statement": {
       "kind": "formula",
-      "text": "A \\land C \\nrightarrow E_x \\langle A \\rangle \\lor D \\equiv A \\land C \\nrightarrow E_x \\langle \\top \\rangle \\lor D"
+      "text": "A \\land C \\nrightarrow E_{\\underline{x}} \\langle A \\rangle \\lor D \\equiv A \\land C \\nrightarrow E_{\\underline{x}} \\langle \\top \\rangle \\lor D"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
+      "Leibniz succedent \\(\\top\\) in \\(\\nrightarrow\\)",
+      "Leibniz succ \\(\\top\\) in \\(\\nrightarrow\\)",
+      "Leibniz succedent \\(\\top\\)",
+      "Leibniz succ \\(\\top\\)",
       "Leibniz \\(\\top\\)",
-      "Leibniz succ \\(\\top\\)"
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1959,13 +1995,16 @@
     "id": "L89",
     "statement": {
       "kind": "formula",
-      "text": "\\neg A \\land C \\nrightarrow E_x \\langle A \\rangle \\lor D \\equiv \\neg A \\land C \\nrightarrow E_x \\langle \\bot \\rangle \\lor D"
+      "text": "\\neg A \\land C \\nrightarrow E_{\\underline{x}} \\langle A \\rangle \\lor D \\equiv \\neg A \\land C \\nrightarrow E_{\\underline{x}} \\langle \\bot \\rangle \\lor D"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
+      "Leibniz succedent \\(\\bot\\) in \\(\\nrightarrow\\)",
+      "Leibniz succ \\(\\bot\\) in \\(\\nrightarrow\\)",
+      "Leibniz succedent \\(\\bot\\)",
+      "Leibniz succ \\(\\bot\\)",
       "Leibniz \\(\\bot\\)",
-      "Leibniz succ \\(\\bot\\)"
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1976,12 +2015,13 @@
     "id": "L90",
     "statement": {
       "kind": "formula",
-      "text": "C \\land E_x \\langle A \\rangle \\to D \\lor (A \\neq B) \\equiv C \\land E_x \\langle B \\rangle \\to D \\lor (A \\neq B)"
+      "text": "C \\land E_{\\underline{x}} \\langle A \\rangle \\to D \\lor (A \\not \\equiv B) \\equiv C \\land E_{\\underline{x}} \\langle B \\rangle \\to D \\lor (A \\not \\equiv B)"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
-      "Leibniz \\(\\neq\\)"
+      "Leibniz \\(\\not \\equiv\\) in \\(\\to\\)",
+      "Leibniz \\(\\not \\equiv\\)",
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -1992,13 +2032,16 @@
     "id": "L91",
     "statement": {
       "kind": "formula",
-      "text": "C \\land E_x \\langle A \\rangle \\to D \\lor \\neg A \\equiv C \\land E_x \\langle \\top \\rangle \\to D \\lor \\neg A"
+      "text": "C \\land E_{\\underline{x}} \\langle A \\rangle \\to D \\lor \\neg A \\equiv C \\land E_{\\underline{x}} \\langle \\top \\rangle \\to D \\lor \\neg A"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
+      "Leibniz antecedent \\(\\top\\) in \\(\\to\\)",
+      "Leibniz ant \\(\\top\\) in \\(\\to\\)",
+      "Leibniz antecedent \\(\\top\\)",
+      "Leibniz ant \\(\\top\\)",
       "Leibniz \\(\\top\\)",
-      "Leibniz ant \\(\\top\\)"
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2009,13 +2052,16 @@
     "id": "L92",
     "statement": {
       "kind": "formula",
-      "text": "C \\land E_x \\langle A \\rangle \\to D \\lor A \\equiv C \\land E_x \\langle \\bot \\rangle \\to D \\lor A"
+      "text": "C \\land E_{\\underline{x}} \\langle A \\rangle \\to D \\lor A \\equiv C \\land E_{\\underline{x}} \\langle \\bot \\rangle \\to D \\lor A"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
+      "Leibniz antecedent \\(\\bot\\) in \\(\\to\\)",
+      "Leibniz ant \\(\\bot\\) in \\(\\to\\)",
+      "Leibniz antecedent \\(\\bot\\)",
+      "Leibniz ant \\(\\bot\\)",
       "Leibniz \\(\\bot\\)",
-      "Leibniz ant \\(\\bot\\)"
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2026,12 +2072,13 @@
     "id": "L93",
     "statement": {
       "kind": "formula",
-      "text": "C \\land E_x \\langle A \\rangle \\nrightarrow D \\lor (A \\neq B) \\equiv C \\land E_x \\langle B \\rangle \\nrightarrow D \\lor (A \\neq B)"
+      "text": "C \\land E_{\\underline{x}} \\langle A \\rangle \\nrightarrow D \\lor (A \\not \\equiv B) \\equiv C \\land E_{\\underline{x}} \\langle B \\rangle \\nrightarrow D \\lor (A \\not \\equiv B)"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
-      "Leibniz \\(\\neq\\)"
+      "Leibniz \\(\\not \\equiv\\) in \\(\\nrightarrow\\)",
+      "Leibniz \\(\\not \\equiv\\)",
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2042,13 +2089,16 @@
     "id": "L94",
     "statement": {
       "kind": "formula",
-      "text": "C \\land E_x \\langle A \\rangle \\nrightarrow D \\lor \\neg A \\equiv C \\land E_x \\langle \\top \\rangle \\nrightarrow D \\lor \\neg A"
+      "text": "C \\land E_{\\underline{x}} \\langle A \\rangle \\nrightarrow D \\lor \\neg A \\equiv C \\land E_{\\underline{x}} \\langle \\top \\rangle \\nrightarrow D \\lor \\neg A"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
+      "Leibniz antecedent \\(\\top\\) in \\(\\nrightarrow\\)",
+      "Leibniz ant \\(\\top\\) in \\(\\nrightarrow\\)",
+      "Leibniz antecedent \\(\\top\\)",
+      "Leibniz ant \\(\\top\\)",
       "Leibniz \\(\\top\\)",
-      "Leibniz ant \\(\\top\\)"
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2059,13 +2109,16 @@
     "id": "L95",
     "statement": {
       "kind": "formula",
-      "text": "C \\land E_x \\langle A \\rangle \\nrightarrow D \\lor A \\equiv C \\land E_x \\langle \\bot \\rangle \\nrightarrow D \\lor A"
+      "text": "C \\land E_{\\underline{x}} \\langle A \\rangle \\nrightarrow D \\lor A \\equiv C \\land E_{\\underline{x}} \\langle \\bot \\rangle \\nrightarrow D \\lor A"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
+      "Leibniz antecedent \\(\\bot\\) in \\(\\nrightarrow\\)",
+      "Leibniz ant \\(\\bot\\) in \\(\\nrightarrow\\)",
+      "Leibniz antecedent \\(\\bot\\)",
+      "Leibniz ant \\(\\bot\\)",
       "Leibniz \\(\\bot\\)",
-      "Leibniz ant \\(\\bot\\)"
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2076,13 +2129,13 @@
     "id": "L96",
     "statement": {
       "kind": "formula",
-      "text": "(A \\equiv B) \\land E_x \\langle A \\rangle \\equiv (A \\equiv B) \\land E_x \\langle B \\rangle"
+      "text": "(A \\equiv B) \\land E_{\\underline{x}} \\langle A \\rangle \\equiv (A \\equiv B) \\land E_{\\underline{x}} \\langle B \\rangle"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
+      "Leibniz \\(\\equiv\\) in \\(\\land\\)",
       "Leibniz in \\(\\land\\)",
-      "Leibniz \\(\\equiv\\) in \\(\\land\\)"
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2093,13 +2146,13 @@
     "id": "L97",
     "statement": {
       "kind": "formula",
-      "text": "A \\land E_x \\langle A \\rangle \\equiv A \\land E_x \\langle \\top \\rangle"
+      "text": "A \\land E_{\\underline{x}} \\langle A \\rangle \\equiv A \\land E_{\\underline{x}} \\langle \\top \\rangle"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
+      "Leibniz \\(\\top\\) in \\(\\land\\)",
       "Leibniz in \\(\\land\\)",
-      "Leibniz \\(\\top\\) in \\(\\land\\)"
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2110,13 +2163,13 @@
     "id": "L98",
     "statement": {
       "kind": "formula",
-      "text": "\\neg A \\land E_x \\langle A \\rangle \\equiv \\neg A \\land E_x \\langle \\bot \\rangle"
+      "text": "\\neg A \\land E_{\\underline{x}} \\langle A \\rangle \\equiv \\neg A \\land E_{\\underline{x}} \\langle \\bot \\rangle"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
+      "Leibniz \\(\\bot\\) in \\(\\land\\)",
       "Leibniz in \\(\\land\\)",
-      "Leibniz \\(\\bot\\) in \\(\\land\\)"
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2127,13 +2180,13 @@
     "id": "L99",
     "statement": {
       "kind": "formula",
-      "text": "(A \\neq B) \\lor E_x \\langle A \\rangle \\equiv (A \\neq B) \\lor E_x \\langle B \\rangle"
+      "text": "(A \\not \\equiv B) \\lor E_{\\underline{x}} \\langle A \\rangle \\equiv (A \\not \\equiv B) \\lor E_{\\underline{x}} \\langle B \\rangle"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
+      "Leibniz \\(\\not \\equiv\\) in \\(\\lor\\)",
       "Leibniz in \\(\\lor\\)",
-      "Leibniz \\(\\neq\\) in \\(\\lor\\)"
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2144,13 +2197,13 @@
     "id": "L100",
     "statement": {
       "kind": "formula",
-      "text": "\\neg A \\lor E_x \\langle A \\rangle \\equiv \\neg A \\lor E_x \\langle \\top \\rangle"
+      "text": "\\neg A \\lor E_{\\underline{x}} \\langle A \\rangle \\equiv \\neg A \\lor E_{\\underline{x}} \\langle \\top \\rangle"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
+      "Leibniz \\(\\top\\) in \\(\\lor\\)",
       "Leibniz in \\(\\lor\\)",
-      "Leibniz \\(\\top\\) in \\(\\lor\\)"
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2161,13 +2214,13 @@
     "id": "L101",
     "statement": {
       "kind": "formula",
-      "text": "A \\lor E_x \\langle A \\rangle \\equiv A \\lor E_x \\langle \\bot \\rangle"
+      "text": "A \\lor E_{\\underline{x}} \\langle A \\rangle \\equiv A \\lor E_{\\underline{x}} \\langle \\bot \\rangle"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
+      "Leibniz \\(\\bot\\) in \\(\\lor\\)",
       "Leibniz in \\(\\lor\\)",
-      "Leibniz \\(\\bot\\) in \\(\\lor\\)"
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2178,13 +2231,13 @@
     "id": "L102",
     "statement": {
       "kind": "formula",
-      "text": "A_x \\langle B \\rangle \\equiv B \\to A_x \\langle \\top \\rangle \\equiv \\neg B \\to A_x \\langle \\bot \\rangle"
+      "text": "A_{\\underline{x}} \\langle B \\rangle \\equiv B \\to A_{\\underline{x}} \\langle \\top \\rangle \\equiv \\neg B \\to A_{\\underline{x}} \\langle \\bot \\rangle"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
+      "Shannon \\(\\to\\) \\(\\equiv\\)",
       "Shannon",
-      "Shannon \\(\\to\\) \\(\\equiv\\)"
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2195,13 +2248,13 @@
     "id": "L103",
     "statement": {
       "kind": "formula",
-      "text": "A_x \\langle B \\rangle \\equiv A_x \\langle \\top \\rangle \\to \\neg B \\neq A_x \\langle \\bot \\rangle \\to B"
+      "text": "A_{\\underline{x}} \\langle B \\rangle \\equiv A_{\\underline{x}} \\langle \\top \\rangle \\to \\neg B \\not \\equiv A_{\\underline{x}} \\langle \\bot \\rangle \\to B"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
+      "Shannon \\(\\to\\) \\(\\not \\equiv\\)",
       "Shannon",
-      "Shannon \\(\\to\\) \\(\\neq\\)"
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2212,13 +2265,13 @@
     "id": "L104",
     "statement": {
       "kind": "formula",
-      "text": "A_x \\langle B \\rangle \\equiv B \\nrightarrow A_x \\langle \\top \\rangle \\equiv \\neg B \\nrightarrow A_x \\langle \\bot \\rangle"
+      "text": "A_{\\underline{x}} \\langle B \\rangle \\equiv B \\nrightarrow A_{\\underline{x}} \\langle \\top \\rangle \\equiv \\neg B \\nrightarrow A_{\\underline{x}} \\langle \\bot \\rangle"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
+      "Shannon \\(\\nrightarrow\\) \\(\\equiv\\)",
       "Shannon",
-      "Shannon \\(\\nrightarrow\\) \\(\\equiv\\)"
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2229,13 +2282,13 @@
     "id": "L105",
     "statement": {
       "kind": "formula",
-      "text": "A_x \\langle B \\rangle \\equiv A_x \\langle \\top \\rangle \\nrightarrow \\neg B \\neq A_x \\langle \\bot \\rangle \\nrightarrow B"
+      "text": "A_{\\underline{x}} \\langle B \\rangle \\equiv A_{\\underline{x}} \\langle \\top \\rangle \\nrightarrow \\neg B \\not \\equiv A_{\\underline{x}} \\langle \\bot \\rangle \\nrightarrow B"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
+      "Shannon \\(\\nrightarrow\\) \\(\\not \\equiv\\)",
       "Shannon",
-      "Shannon \\(\\nrightarrow\\) \\(\\neq\\)"
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2246,13 +2299,13 @@
     "id": "L106",
     "statement": {
       "kind": "formula",
-      "text": "A_x \\langle B \\rangle \\equiv \\neg B \\lor A_x \\langle \\top \\rangle \\equiv B \\lor A_x \\langle \\bot \\rangle"
+      "text": "A_{\\underline{x}} \\langle B \\rangle \\equiv \\neg B \\lor A_{\\underline{x}} \\langle \\top \\rangle \\equiv B \\lor A_{\\underline{x}} \\langle \\bot \\rangle"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
+      "Shannon \\(\\lor\\) \\(\\equiv\\)",
       "Shannon",
-      "Shannon \\(\\lor\\) \\(\\equiv\\)"
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2263,13 +2316,13 @@
     "id": "L107",
     "statement": {
       "kind": "formula",
-      "text": "A_x \\langle B \\rangle \\equiv B \\land A_x \\langle \\top \\rangle \\neq \\neg B \\land A_x \\langle \\bot \\rangle"
+      "text": "A_{\\underline{x}} \\langle B \\rangle \\equiv B \\land A_{\\underline{x}} \\langle \\top \\rangle \\not \\equiv \\neg B \\land A_{\\underline{x}} \\langle \\bot \\rangle"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
+      "Shannon \\(\\land\\) \\(\\not \\equiv\\)",
       "Shannon",
-      "Shannon \\(\\land\\) \\(\\neq\\)"
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2280,13 +2333,13 @@
     "id": "L108",
     "statement": {
       "kind": "formula",
-      "text": "A_x \\langle B \\rangle \\equiv (B \\to A_x \\langle \\top \\rangle) \\land (\\neg B \\to A_x \\langle \\bot \\rangle)"
+      "text": "A_{\\underline{x}} \\langle B \\rangle \\equiv (B \\to A_{\\underline{x}} \\langle \\top \\rangle) \\land (\\neg B \\to A_{\\underline{x}} \\langle \\bot \\rangle)"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
+      "Shannon \\(\\to\\)",
       "Shannon",
-      "Shannon \\(\\to\\)"
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2297,13 +2350,13 @@
     "id": "L109",
     "statement": {
       "kind": "formula",
-      "text": "A_x \\langle B \\rangle \\equiv (A_x \\langle \\top \\rangle \\nrightarrow \\neg B) \\lor (A_x \\langle \\bot \\rangle \\to B)"
+      "text": "A_{\\underline{x}} \\langle B \\rangle \\equiv (A_{\\underline{x}} \\langle \\top \\rangle \\nrightarrow \\neg B) \\lor (A_{\\underline{x}} \\langle \\bot \\rangle \\to B)"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
+      "Shannon \\(\\nrightarrow\\)",
       "Shannon",
-      "Shannon \\(\\nrightarrow\\)"
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2314,13 +2367,13 @@
     "id": "L110",
     "statement": {
       "kind": "formula",
-      "text": "A_x \\langle B \\rangle \\equiv (\\neg B \\lor A_x \\langle \\top \\rangle) \\land (B \\lor A_x \\langle \\bot \\rangle)"
+      "text": "A_{\\underline{x}} \\langle B \\rangle \\equiv (\\neg B \\lor A_{\\underline{x}} \\langle \\top \\rangle) \\land (B \\lor A_{\\underline{x}} \\langle \\bot \\rangle)"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
+      "Shannon \\(\\lor\\)",
       "Shannon",
-      "Shannon \\(\\lor\\)"
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2331,13 +2384,13 @@
     "id": "L111",
     "statement": {
       "kind": "formula",
-      "text": "A_x \\langle B \\rangle \\equiv (B \\land A_x \\langle \\top \\rangle) \\lor (\\neg B \\land A_x \\langle \\bot \\rangle)"
+      "text": "A_{\\underline{x}} \\langle B \\rangle \\equiv (B \\land A_{\\underline{x}} \\langle \\top \\rangle) \\lor (\\neg B \\land A_{\\underline{x}} \\langle \\bot \\rangle)"
     },
     "topicId": "logic:substitutions",
     "aliases": [
-      "Leibniz",
+      "Shannon \\(\\land\\)",
       "Shannon",
-      "Shannon \\(\\land\\)"
+      "Leibniz"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2352,8 +2405,9 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\to\\) in ant",
-      "abs \\(\\to\\) ant"
+      "reduction \\(\\to\\) in antecedent",
+      "red \\(\\to\\) in ant",
+      "red \\(\\to\\) ant"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2368,8 +2422,9 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\nrightarrow\\) in ant",
-      "abs \\(\\nrightarrow\\) ant"
+      "reduction \\(\\nrightarrow\\) in antecedent",
+      "red \\(\\nrightarrow\\) in ant",
+      "red \\(\\nrightarrow\\) ant"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2384,8 +2439,9 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\to\\) in succ",
-      "abs \\(\\to\\) succ"
+      "reduction \\(\\to\\) in succedent",
+      "red \\(\\to\\) in succ",
+      "red \\(\\to\\) succ"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2400,8 +2456,9 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\nrightarrow\\) in succ",
-      "abs \\(\\nrightarrow\\) succ"
+      "reduction \\(\\nrightarrow\\) in succedent",
+      "red \\(\\nrightarrow\\) in succ",
+      "red \\(\\nrightarrow\\) succ"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2417,6 +2474,8 @@
     "topicId": "logic:other",
     "aliases": [
       "excluded middle",
+      "excluded middle \\(\\lor\\)",
+      "ex mid \\(\\lor\\)",
       "ex mid"
     ],
     "source": {
@@ -2432,6 +2491,7 @@
     },
     "topicId": "logic:other",
     "aliases": [
+      "contradiction \\(\\land\\)",
       "contrad \\(\\land\\)"
     ],
     "source": {
@@ -2469,10 +2529,14 @@
     "id": "L120",
     "statement": {
       "kind": "formula",
-      "text": "(A \\equiv B) \\lor (A \\neq B)"
+      "text": "(A \\equiv B) \\lor (A \\not \\equiv B)"
     },
     "topicId": "logic:other",
     "aliases": [
+      "excluded middle \\(\\equiv\\) \\(\\not \\equiv\\)",
+      "excluded middle \\(\\not \\equiv\\) \\(\\equiv\\)",
+      "ex mid \\(\\equiv\\) \\(\\not \\equiv\\)",
+      "ex mid \\(\\not \\equiv\\) \\(\\equiv\\)",
       "excluded middle",
       "ex mid"
     ],
@@ -2489,6 +2553,9 @@
     },
     "topicId": "logic:other",
     "aliases": [
+      "antecedent or succedent \\(\\to\\)",
+      "ant or succ \\(\\to\\)",
+      "antecedent or succedent",
       "ant or succ"
     ],
     "source": {
@@ -2504,6 +2571,7 @@
     },
     "topicId": "logic:other",
     "aliases": [
+      "antecedent nor succedent \\(\\nrightarrow\\)",
       "ant nor succ \\(\\nrightarrow\\)"
     ],
     "source": {
@@ -2519,8 +2587,10 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "ant or succ",
-      "ant or succ \\(\\nrightarrow\\)"
+      "antecedent or succedent \\(\\nrightarrow\\)",
+      "ant or succ \\(\\nrightarrow\\)",
+      "antecedent or succedent",
+      "ant or succ"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2535,8 +2605,9 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "\\(\\land\\) \\(\\to\\) \\(\\lor\\)",
-      "weak"
+      "weakening",
+      "weak",
+      "\\(\\land\\) \\(\\to\\) \\(\\lor\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2551,6 +2622,7 @@
     },
     "topicId": "logic:other",
     "aliases": [
+      "weakening \\(\\lor\\)",
       "weak \\(\\lor\\)"
     ],
     "source": {
@@ -2566,6 +2638,7 @@
     },
     "topicId": "logic:other",
     "aliases": [
+      "weakening \\(\\land\\)",
       "weak \\(\\land\\)"
     ],
     "source": {
@@ -2581,9 +2654,12 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\lor\\) \\(\\to\\)",
-      "abs \\(\\lor\\) (\\(\\to\\))",
-      "abs \\(\\lor\\) (\\(\\ast\\) \\(\\to\\))"
+      "reduction \\(\\lor\\) \\(\\to\\)",
+      "red \\(\\lor\\) \\(\\to\\)",
+      "reduction \\(\\lor\\) (\\(\\to\\))",
+      "red \\(\\lor\\) (\\(\\to\\))",
+      "reduction \\(\\lor\\) (\\(\\ast\\) \\(\\to\\))",
+      "red \\(\\lor\\) (\\(\\ast\\) \\(\\to\\))"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2611,9 +2687,12 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\to\\) \\(\\to\\)",
-      "abs \\(\\to\\) (\\(\\to\\))",
-      "abs \\(\\to\\) (\\(\\to\\) \\(\\ast\\))"
+      "reduction \\(\\to\\) \\(\\to\\)",
+      "red \\(\\to\\) \\(\\to\\)",
+      "reduction \\(\\to\\) (\\(\\to\\))",
+      "red \\(\\to\\) (\\(\\to\\))",
+      "reduction \\(\\to\\) (\\(\\to\\) \\(\\ast\\))",
+      "red \\(\\to\\) (\\(\\to\\) \\(\\ast\\))"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2628,9 +2707,12 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\leftarrow\\) \\(\\nrightarrow\\)",
-      "abs (\\(\\nrightarrow\\)) \\(\\to\\)",
-      "abs (\\(\\ast\\) \\(\\nrightarrow\\)) \\(\\to\\)"
+      "reduction \\(\\leftarrow\\) \\(\\nrightarrow\\)",
+      "red \\(\\leftarrow\\) \\(\\nrightarrow\\)",
+      "reduction (\\(\\nrightarrow\\)) \\(\\to\\)",
+      "red (\\(\\nrightarrow\\)) \\(\\to\\)",
+      "reduction (\\(\\ast\\) \\(\\nrightarrow\\)) \\(\\to\\)",
+      "red (\\(\\ast\\) \\(\\nrightarrow\\)) \\(\\to\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2645,9 +2727,12 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\neg\\) \\(\\to\\) \\(\\to\\)",
-      "abs \\(\\neg\\) \\(\\to\\) (\\(\\to\\))",
-      "abs \\(\\neg\\) \\(\\to\\) (\\(\\ast\\) \\(\\to\\))"
+      "reduction \\(\\neg\\) \\(\\to\\) \\(\\to\\)",
+      "red \\(\\neg\\) \\(\\to\\) \\(\\to\\)",
+      "reduction \\(\\neg\\) \\(\\to\\) (\\(\\to\\))",
+      "red \\(\\neg\\) \\(\\to\\) (\\(\\to\\))",
+      "reduction \\(\\neg\\) \\(\\to\\) (\\(\\ast\\) \\(\\to\\))",
+      "red \\(\\neg\\) \\(\\to\\) (\\(\\ast\\) \\(\\to\\))"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2662,9 +2747,12 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\neg\\) \\(\\leftarrow\\) \\(\\nrightarrow\\)",
-      "abs (\\(\\nrightarrow\\)) \\(\\to\\) \\(\\neg\\)",
-      "abs (\\(\\to\\) \\(\\ast\\)) \\(\\to\\) \\(\\neg\\)"
+      "reduction \\(\\neg\\) \\(\\leftarrow\\) \\(\\nrightarrow\\)",
+      "red \\(\\neg\\) \\(\\leftarrow\\) \\(\\nrightarrow\\)",
+      "reduction (\\(\\nrightarrow\\)) \\(\\to\\) \\(\\neg\\)",
+      "red (\\(\\nrightarrow\\)) \\(\\to\\) \\(\\neg\\)",
+      "reduction (\\(\\to\\) \\(\\ast\\)) \\(\\to\\) \\(\\neg\\)",
+      "red (\\(\\to\\) \\(\\ast\\)) \\(\\to\\) \\(\\neg\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2679,6 +2767,7 @@
     },
     "topicId": "logic:other",
     "aliases": [
+      "\\(\\land\\) implies \\(\\to\\)",
       "\\(\\land\\) \\(\\to\\) \\(\\to\\)"
     ],
     "source": {
@@ -2694,6 +2783,7 @@
     },
     "topicId": "logic:other",
     "aliases": [
+      "\\(\\nrightarrow\\) implies \\(\\lor\\)",
       "\\(\\nrightarrow\\) \\(\\to\\) \\(\\lor\\)"
     ],
     "source": {
@@ -2709,6 +2799,7 @@
     },
     "topicId": "logic:other",
     "aliases": [
+      "\\(\\land\\) implies \\(\\equiv\\)",
       "\\(\\land\\) \\(\\to\\) \\(\\equiv\\)"
     ],
     "source": {
@@ -2720,11 +2811,12 @@
     "id": "L136",
     "statement": {
       "kind": "formula",
-      "text": "(A \\neq B) \\to A \\lor B"
+      "text": "(A \\not \\equiv B) \\to A \\lor B"
     },
     "topicId": "logic:other",
     "aliases": [
-      "\\(\\neq\\) \\(\\to\\) \\(\\lor\\)"
+      "\\(\\not \\equiv\\) implies \\(\\lor\\)",
+      "\\(\\not \\equiv\\) \\(\\to\\) \\(\\lor\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2735,11 +2827,12 @@
     "id": "L137",
     "statement": {
       "kind": "formula",
-      "text": "(A \\nrightarrow B) \\to (A \\neq B)"
+      "text": "(A \\nrightarrow B) \\to (A \\not \\equiv B)"
     },
     "topicId": "logic:other",
     "aliases": [
-      "\\(\\nrightarrow\\) \\(\\to\\) \\(\\neq\\)"
+      "\\(\\nrightarrow\\) implies \\(\\not \\equiv\\)",
+      "\\(\\nrightarrow\\) \\(\\to\\) \\(\\not \\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2754,6 +2847,7 @@
     },
     "topicId": "logic:other",
     "aliases": [
+      "\\(\\equiv\\) implies \\(\\to\\)",
       "\\(\\equiv\\) \\(\\to\\) \\(\\to\\)"
     ],
     "source": {
@@ -2769,9 +2863,12 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\lor\\) \\(\\land\\)",
-      "abs \\(\\lor\\) (\\(\\land\\))",
-      "abs \\(\\lor\\) \\(\\land\\) to \\(\\ast\\)"
+      "reduction \\(\\lor\\) \\(\\land\\)",
+      "red \\(\\lor\\) \\(\\land\\)",
+      "reduction \\(\\lor\\) (\\(\\land\\))",
+      "red \\(\\lor\\) (\\(\\land\\))",
+      "reduction \\(\\lor\\) \\(\\land\\) to \\(\\ast\\)",
+      "red \\(\\lor\\) \\(\\land\\) to \\(\\ast\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2786,9 +2883,12 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\land\\) \\(\\lor\\)",
-      "abs \\(\\land\\) (\\(\\lor\\))",
-      "abs \\(\\land\\) \\(\\lor\\) to \\(\\ast\\)"
+      "reduction \\(\\land\\) \\(\\lor\\)",
+      "red \\(\\land\\) \\(\\lor\\)",
+      "reduction \\(\\land\\) (\\(\\lor\\))",
+      "red \\(\\land\\) (\\(\\lor\\))",
+      "reduction \\(\\land\\) \\(\\lor\\) to \\(\\ast\\)",
+      "red \\(\\land\\) \\(\\lor\\) to \\(\\ast\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2803,10 +2903,14 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\lor\\) \\(\\nrightarrow\\)",
-      "abs \\(\\lor\\) (\\(\\nrightarrow\\))",
-      "abs \\(\\lor\\) (\\(\\ast\\) \\(\\nrightarrow\\))",
-      "abs \\(\\lor\\) \\(\\nrightarrow\\) to \\(\\ast\\)"
+      "reduction \\(\\lor\\) \\(\\nrightarrow\\)",
+      "red \\(\\lor\\) \\(\\nrightarrow\\)",
+      "reduction \\(\\lor\\) (\\(\\nrightarrow\\))",
+      "red \\(\\lor\\) (\\(\\nrightarrow\\))",
+      "reduction \\(\\lor\\) (\\(\\ast\\) \\(\\nrightarrow\\))",
+      "red \\(\\lor\\) (\\(\\ast\\) \\(\\nrightarrow\\))",
+      "reduction \\(\\lor\\) \\(\\nrightarrow\\) to \\(\\ast\\)",
+      "red \\(\\lor\\) \\(\\nrightarrow\\) to \\(\\ast\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2821,10 +2925,14 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\land\\) \\(\\to\\)",
-      "abs \\(\\land\\) (\\(\\to\\))",
-      "abs \\(\\land\\) (\\(\\to\\) \\(\\ast\\))",
-      "abs \\(\\land\\) \\(\\to\\) to \\(\\ast\\)"
+      "reduction \\(\\land\\) \\(\\to\\)",
+      "red \\(\\land\\) \\(\\to\\)",
+      "reduction \\(\\land\\) (\\(\\to\\))",
+      "red \\(\\land\\) (\\(\\to\\))",
+      "reduction \\(\\land\\) (\\(\\to\\) \\(\\ast\\))",
+      "red \\(\\land\\) (\\(\\to\\) \\(\\ast\\))",
+      "reduction \\(\\land\\) \\(\\to\\) to \\(\\ast\\)",
+      "red \\(\\land\\) \\(\\to\\) to \\(\\ast\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2839,10 +2947,12 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\leftarrow\\) \\(\\to\\)",
-      "abs (\\(\\to\\)) \\(\\to\\)",
-      "abs (\\(\\ast\\) \\(\\to\\)) \\(\\to\\)",
-      "abs \\(\\to\\) \\(\\to\\) to \\(\\ast\\)"
+      "reduction \\(\\leftarrow\\) \\(\\to\\)",
+      "red \\(\\leftarrow\\) \\(\\to\\)",
+      "reduction (\\(\\to\\)) \\(\\to\\)",
+      "red (\\(\\to\\)) \\(\\to\\)",
+      "reduction (\\(\\ast\\) \\(\\to\\)) \\(\\to\\)",
+      "red (\\(\\ast\\) \\(\\to\\)) \\(\\to\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2857,10 +2967,12 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\nrightarrow\\) \\(\\nrightarrow\\)",
-      "abs \\(\\nrightarrow\\) (\\(\\nrightarrow\\))",
-      "abs \\(\\nrightarrow\\) (\\(\\nrightarrow\\) \\(\\ast\\))",
-      "abs \\(\\nrightarrow\\) \\(\\nrightarrow\\) to \\(\\ast\\)"
+      "reduction \\(\\nrightarrow\\) \\(\\nrightarrow\\)",
+      "red \\(\\nrightarrow\\) \\(\\nrightarrow\\)",
+      "reduction \\(\\nrightarrow\\) (\\(\\nrightarrow\\))",
+      "red \\(\\nrightarrow\\) (\\(\\nrightarrow\\))",
+      "reduction \\(\\nrightarrow\\) (\\(\\nrightarrow\\) \\(\\ast\\))",
+      "red \\(\\nrightarrow\\) (\\(\\nrightarrow\\) \\(\\ast\\))"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2875,8 +2987,10 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\lor\\) \\(\\neg\\) \\(\\land\\)",
-      "abs \\(\\lor\\) (\\(\\neg\\) \\(\\land\\))",
+      "reduction \\(\\lor\\) \\(\\neg\\) \\(\\land\\)",
+      "red \\(\\lor\\) \\(\\neg\\) \\(\\land\\)",
+      "reduction \\(\\lor\\) (\\(\\neg\\) \\(\\land\\))",
+      "red \\(\\lor\\) (\\(\\neg\\) \\(\\land\\))",
       "\\(\\lor\\) as \\(\\lor\\) \\(\\neg\\) \\(\\land\\)"
     ],
     "source": {
@@ -2892,8 +3006,10 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\land\\) \\(\\neg\\) \\(\\lor\\)",
-      "abs \\(\\land\\) (\\(\\neg\\) \\(\\lor\\))",
+      "reduction \\(\\land\\) \\(\\neg\\) \\(\\lor\\)",
+      "red \\(\\land\\) \\(\\neg\\) \\(\\lor\\)",
+      "reduction \\(\\land\\) (\\(\\neg\\) \\(\\lor\\))",
+      "red \\(\\land\\) (\\(\\neg\\) \\(\\lor\\))",
       "\\(\\land\\) as \\(\\land\\) \\(\\neg\\) \\(\\lor\\)"
     ],
     "source": {
@@ -2909,9 +3025,12 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\lor\\) \\(\\nrightarrow\\)",
-      "abs \\(\\lor\\) (\\(\\nrightarrow\\))",
-      "abs \\(\\lor\\) (\\(\\nrightarrow\\) \\(\\ast\\))",
+      "reduction \\(\\lor\\) \\(\\nrightarrow\\)",
+      "red \\(\\lor\\) \\(\\nrightarrow\\)",
+      "reduction \\(\\lor\\) (\\(\\nrightarrow\\))",
+      "red \\(\\lor\\) (\\(\\nrightarrow\\))",
+      "reduction \\(\\lor\\) (\\(\\nrightarrow\\) \\(\\ast\\))",
+      "red \\(\\lor\\) (\\(\\nrightarrow\\) \\(\\ast\\))",
       "\\(\\lor\\) as \\(\\lor\\) \\(\\nrightarrow\\)"
     ],
     "source": {
@@ -2927,9 +3046,12 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\land\\) \\(\\to\\)",
-      "abs \\(\\land\\) (\\(\\to\\))",
-      "abs \\(\\land\\) (\\(\\ast\\) \\(\\to\\))",
+      "reduction \\(\\land\\) \\(\\to\\)",
+      "red \\(\\land\\) \\(\\to\\)",
+      "reduction \\(\\land\\) (\\(\\to\\))",
+      "red \\(\\land\\) (\\(\\to\\))",
+      "reduction \\(\\land\\) (\\(\\ast\\) \\(\\to\\))",
+      "red \\(\\land\\) (\\(\\ast\\) \\(\\to\\))",
       "\\(\\land\\) as \\(\\land\\) \\(\\to\\)"
     ],
     "source": {
@@ -2941,13 +3063,15 @@
     "id": "L149",
     "statement": {
       "kind": "formula",
-      "text": "A \\lor (A \\neq B) \\equiv A \\lor B"
+      "text": "A \\lor (A \\not \\equiv B) \\equiv A \\lor B"
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\lor\\) \\(\\neq\\)",
-      "abs \\(\\lor\\) (\\(\\neq\\))",
-      "\\(\\lor\\) as \\(\\lor\\) \\(\\neq\\)"
+      "reduction \\(\\lor\\) \\(\\not \\equiv\\)",
+      "red \\(\\lor\\) \\(\\not \\equiv\\)",
+      "reduction \\(\\lor\\) (\\(\\not \\equiv\\))",
+      "red \\(\\lor\\) (\\(\\not \\equiv\\))",
+      "\\(\\lor\\) as \\(\\lor\\) \\(\\not \\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2962,8 +3086,10 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\land\\) \\(\\equiv\\)",
-      "abs \\(\\land\\) (\\(\\equiv\\))",
+      "reduction \\(\\land\\) \\(\\equiv\\)",
+      "red \\(\\land\\) \\(\\equiv\\)",
+      "reduction \\(\\land\\) (\\(\\equiv\\))",
+      "red \\(\\land\\) (\\(\\equiv\\))",
       "\\(\\land\\) as \\(\\land\\) \\(\\equiv\\)"
     ],
     "source": {
@@ -2979,10 +3105,13 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\leftarrow\\) \\(\\to\\)",
-      "abs (\\(\\to\\)) \\(\\to\\)",
-      "abs (\\(\\to\\) \\(\\ast\\)) \\(\\to\\)",
-      "\\(\\lor\\) as \\(\\to\\) \\(\\to\\)"
+      "reduction \\(\\leftarrow\\) \\(\\to\\)",
+      "red \\(\\leftarrow\\) \\(\\to\\)",
+      "reduction (\\(\\to\\)) \\(\\to\\)",
+      "red (\\(\\to\\)) \\(\\to\\)",
+      "reduction (\\(\\to\\) \\(\\ast\\)) \\(\\to\\)",
+      "red (\\(\\to\\) \\(\\ast\\)) \\(\\to\\)",
+      "\\(\\lor\\) as \\(\\leftarrow\\) \\(\\to\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -2997,9 +3126,12 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\nrightarrow\\) \\(\\nrightarrow\\)",
-      "abs \\(\\nrightarrow\\) (\\(\\nrightarrow\\))",
-      "abs \\(\\nrightarrow\\) (\\(\\ast\\) \\(\\nrightarrow\\))",
+      "reduction \\(\\nrightarrow\\) \\(\\nrightarrow\\)",
+      "red \\(\\nrightarrow\\) \\(\\nrightarrow\\)",
+      "reduction \\(\\nrightarrow\\) (\\(\\nrightarrow\\))",
+      "red \\(\\nrightarrow\\) (\\(\\nrightarrow\\))",
+      "reduction \\(\\nrightarrow\\) (\\(\\ast\\) \\(\\nrightarrow\\))",
+      "red \\(\\nrightarrow\\) (\\(\\ast\\) \\(\\nrightarrow\\))",
       "\\(\\land\\) as \\(\\nrightarrow\\) \\(\\nrightarrow\\)"
     ],
     "source": {
@@ -3015,8 +3147,10 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\leftarrow\\) \\(\\equiv\\)",
-      "abs (\\(\\equiv\\)) \\(\\to\\)",
+      "reduction \\(\\leftarrow\\) \\(\\equiv\\)",
+      "red \\(\\leftarrow\\) \\(\\equiv\\)",
+      "reduction (\\(\\equiv\\)) \\(\\to\\)",
+      "red (\\(\\equiv\\)) \\(\\to\\)",
       "\\(\\lor\\) as \\(\\leftarrow\\) \\(\\equiv\\)"
     ],
     "source": {
@@ -3028,13 +3162,15 @@
     "id": "L154",
     "statement": {
       "kind": "formula",
-      "text": "A \\nrightarrow (A \\neq B) \\equiv A \\land B"
+      "text": "A \\nrightarrow (A \\not \\equiv B) \\equiv A \\land B"
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\nrightarrow\\) \\(\\neq\\)",
-      "abs \\(\\nrightarrow\\) (\\(\\neq\\))",
-      "\\(\\land\\) as \\(\\nrightarrow\\) \\(\\neq\\)"
+      "reduction \\(\\nrightarrow\\) \\(\\not \\equiv\\)",
+      "red \\(\\nrightarrow\\) \\(\\not \\equiv\\)",
+      "reduction \\(\\nrightarrow\\) (\\(\\not \\equiv\\))",
+      "red \\(\\nrightarrow\\) (\\(\\not \\equiv\\))",
+      "\\(\\land\\) as \\(\\nrightarrow\\) \\(\\not \\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -3049,8 +3185,10 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\lor\\) \\(\\to\\)",
-      "abs \\(\\lor\\) (\\(\\to\\))",
+      "reduction \\(\\lor\\) \\(\\to\\)",
+      "red \\(\\lor\\) \\(\\to\\)",
+      "reduction \\(\\lor\\) (\\(\\to\\))",
+      "red \\(\\lor\\) (\\(\\to\\))",
       "\\(\\to\\) as \\(\\lor\\) \\(\\to\\)"
     ],
     "source": {
@@ -3066,8 +3204,10 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\land\\) \\(\\nrightarrow\\)",
-      "abs \\(\\land\\) (\\(\\nrightarrow\\))",
+      "reduction \\(\\land\\) \\(\\nrightarrow\\)",
+      "red \\(\\land\\) \\(\\nrightarrow\\)",
+      "reduction \\(\\land\\) (\\(\\nrightarrow\\))",
+      "red \\(\\land\\) (\\(\\nrightarrow\\))",
       "\\(\\nrightarrow\\) as \\(\\land\\) \\(\\nrightarrow\\)"
     ],
     "source": {
@@ -3083,8 +3223,10 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\lor\\) \\(\\equiv\\)",
-      "abs \\(\\lor\\) (\\(\\equiv\\))",
+      "reduction \\(\\lor\\) \\(\\equiv\\)",
+      "red \\(\\lor\\) \\(\\equiv\\)",
+      "reduction \\(\\lor\\) (\\(\\equiv\\))",
+      "red \\(\\lor\\) (\\(\\equiv\\))",
       "\\(\\to\\) as \\(\\lor\\) \\(\\equiv\\)"
     ],
     "source": {
@@ -3096,13 +3238,15 @@
     "id": "L158",
     "statement": {
       "kind": "formula",
-      "text": "A \\land (A \\neq B) \\equiv A \\nrightarrow B"
+      "text": "A \\land (A \\not \\equiv B) \\equiv A \\nrightarrow B"
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\land\\) \\(\\neq\\)",
-      "abs \\(\\land\\) (\\(\\neq\\))",
-      "\\(\\nrightarrow\\) as \\(\\land\\) \\(\\neq\\)"
+      "reduction \\(\\land\\) \\(\\not \\equiv\\)",
+      "red \\(\\land\\) \\(\\not \\equiv\\)",
+      "reduction \\(\\land\\) (\\(\\not \\equiv\\))",
+      "red \\(\\land\\) (\\(\\not \\equiv\\))",
+      "\\(\\nrightarrow\\) as \\(\\land\\) \\(\\not \\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -3117,9 +3261,12 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\to\\) \\(\\to\\)",
-      "abs \\(\\to\\) (\\(\\to\\))",
-      "abs \\(\\to\\) (\\(\\ast\\) \\(\\to\\))",
+      "reduction \\(\\to\\) \\(\\to\\)",
+      "red \\(\\to\\) \\(\\to\\)",
+      "reduction \\(\\to\\) (\\(\\to\\))",
+      "red \\(\\to\\) (\\(\\to\\))",
+      "reduction \\(\\to\\) (\\(\\ast\\) \\(\\to\\))",
+      "red \\(\\to\\) (\\(\\ast\\) \\(\\to\\))",
       "\\(\\to\\) as \\(\\to\\) \\(\\to\\)"
     ],
     "source": {
@@ -3135,9 +3282,12 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\nleftarrow\\) \\(\\nrightarrow\\)",
-      "abs (\\(\\nrightarrow\\)) \\(\\nrightarrow\\)",
-      "abs (\\(\\nrightarrow\\) \\(\\ast\\)) \\(\\nrightarrow\\)",
+      "reduction \\(\\nleftarrow\\) \\(\\nrightarrow\\)",
+      "red \\(\\nleftarrow\\) \\(\\nrightarrow\\)",
+      "reduction (\\(\\nrightarrow\\)) \\(\\nrightarrow\\)",
+      "red (\\(\\nrightarrow\\)) \\(\\nrightarrow\\)",
+      "reduction (\\(\\nrightarrow\\) \\(\\ast\\)) \\(\\nrightarrow\\)",
+      "red (\\(\\nrightarrow\\) \\(\\ast\\)) \\(\\nrightarrow\\)",
       "\\(\\nrightarrow\\) as \\(\\nleftarrow\\) \\(\\nrightarrow\\)"
     ],
     "source": {
@@ -3153,8 +3303,10 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\to\\) \\(\\land\\)",
-      "abs \\(\\to\\) (\\(\\land\\))",
+      "reduction \\(\\to\\) \\(\\land\\)",
+      "red \\(\\to\\) \\(\\land\\)",
+      "reduction \\(\\to\\) (\\(\\land\\))",
+      "red \\(\\to\\) (\\(\\land\\))",
       "\\(\\to\\) as \\(\\to\\) \\(\\land\\)"
     ],
     "source": {
@@ -3170,8 +3322,10 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\nleftarrow\\) \\(\\lor\\)",
-      "abs (\\(\\lor\\)) \\(\\nrightarrow\\)",
+      "reduction \\(\\nleftarrow\\) \\(\\lor\\)",
+      "red \\(\\nleftarrow\\) \\(\\lor\\)",
+      "reduction (\\(\\lor\\)) \\(\\nrightarrow\\)",
+      "red (\\(\\lor\\)) \\(\\nrightarrow\\)",
       "\\(\\nrightarrow\\) as \\(\\nleftarrow\\) \\(\\lor\\)"
     ],
     "source": {
@@ -3187,8 +3341,10 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\to\\) \\(\\equiv\\)",
-      "abs \\(\\to\\) (\\(\\equiv\\))",
+      "reduction \\(\\to\\) \\(\\equiv\\)",
+      "red \\(\\to\\) \\(\\equiv\\)",
+      "reduction \\(\\to\\) (\\(\\equiv\\))",
+      "red \\(\\to\\) (\\(\\equiv\\))",
       "\\(\\to\\) as \\(\\to\\) \\(\\equiv\\)"
     ],
     "source": {
@@ -3204,8 +3360,10 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\nrightarrow\\) \\(\\equiv\\)",
-      "abs \\(\\nrightarrow\\) (\\(\\equiv\\))",
+      "reduction \\(\\nrightarrow\\) \\(\\equiv\\)",
+      "red \\(\\nrightarrow\\) \\(\\equiv\\)",
+      "reduction \\(\\nrightarrow\\) (\\(\\equiv\\))",
+      "red \\(\\nrightarrow\\) (\\(\\equiv\\))",
       "\\(\\nrightarrow\\) as \\(\\nrightarrow\\) \\(\\equiv\\)"
     ],
     "source": {
@@ -3217,13 +3375,15 @@
     "id": "L165",
     "statement": {
       "kind": "formula",
-      "text": "(A \\neq B) \\to A \\equiv B \\to A"
+      "text": "(A \\not \\equiv B) \\to A \\equiv B \\to A"
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\leftarrow\\) \\(\\neq\\)",
-      "abs (\\(\\neq\\)) \\(\\to\\)",
-      "\\(\\to\\) as \\(\\leftarrow\\) \\(\\neq\\)"
+      "reduction \\(\\leftarrow\\) \\(\\not \\equiv\\)",
+      "red \\(\\leftarrow\\) \\(\\not \\equiv\\)",
+      "reduction (\\(\\not \\equiv\\)) \\(\\to\\)",
+      "red (\\(\\not \\equiv\\)) \\(\\to\\)",
+      "\\(\\to\\) as \\(\\leftarrow\\) \\(\\not \\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -3234,13 +3394,15 @@
     "id": "L166",
     "statement": {
       "kind": "formula",
-      "text": "(A \\neq B) \\nrightarrow A \\equiv B \\nrightarrow A"
+      "text": "(A \\not \\equiv B) \\nrightarrow A \\equiv B \\nrightarrow A"
     },
     "topicId": "logic:other",
     "aliases": [
-      "abs \\(\\nleftarrow\\) \\(\\neq\\)",
-      "abs (\\(\\neq\\)) \\(\\nrightarrow\\)",
-      "\\(\\nrightarrow\\) as \\(\\nleftarrow\\) \\(\\neq\\)"
+      "reduction \\(\\nleftarrow\\) \\(\\not \\equiv\\)",
+      "red \\(\\nleftarrow\\) \\(\\not \\equiv\\)",
+      "reduction (\\(\\not \\equiv\\)) \\(\\nrightarrow\\)",
+      "red (\\(\\not \\equiv\\)) \\(\\nrightarrow\\)",
+      "\\(\\nrightarrow\\) as \\(\\nleftarrow\\) \\(\\not \\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -3254,7 +3416,10 @@
       "text": "A \\land (A \\to B) \\to B"
     },
     "topicId": "logic:other",
-    "aliases": [],
+    "aliases": [
+      "modus ponens \\(\\to\\)",
+      "modus ponens"
+    ],
     "source": {
       "file": "logic_theorems.pdf",
       "page": 8
@@ -3280,7 +3445,10 @@
       "text": "A \\land (A \\equiv B) \\to B"
     },
     "topicId": "logic:other",
-    "aliases": [],
+    "aliases": [
+      "modus ponens \\(\\equiv\\)",
+      "modus ponens"
+    ],
     "source": {
       "file": "logic_theorems.pdf",
       "page": 8
@@ -3290,7 +3458,7 @@
     "id": "L170",
     "statement": {
       "kind": "formula",
-      "text": "B \\to A \\lor (A \\neq B)"
+      "text": "B \\to A \\lor (A \\not \\equiv B)"
     },
     "topicId": "logic:other",
     "aliases": [],
@@ -3307,8 +3475,10 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "assoc succ (\\(\\to\\)) \\(\\lor\\)",
-      "assoc \\(\\lor\\) succ (\\(\\to\\))"
+      "inter-associativity \\(\\to\\) \\(\\lor\\)",
+      "inter-assoc \\(\\to\\) \\(\\lor\\)",
+      "inter-associativity (\\(\\lor\\)) \\(\\to\\)",
+      "inter-assoc \\(\\lor\\) \\(\\to\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -3323,8 +3493,10 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "assoc ant (\\(\\nrightarrow\\)) \\(\\land\\)",
-      "assoc \\(\\land\\) ant (\\(\\nrightarrow\\))"
+      "inter-associativity \\(\\nrightarrow\\) \\(\\land\\)",
+      "inter-assoc \\(\\nrightarrow\\) \\(\\land\\)",
+      "inter-associativity \\(\\land\\) \\(\\nrightarrow\\)",
+      "inter-assoc \\(\\land\\) \\(\\nrightarrow\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -3339,8 +3511,10 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "comm succ (\\(\\to\\)) \\(\\lor\\)",
-      "comm \\(\\lor\\) succ (\\(\\to\\))"
+      "inter-commutativity \\(\\to\\) \\(\\lor\\)",
+      "inter-comm \\(\\to\\) \\(\\lor\\)",
+      "inter-commutativity \\(\\lor\\) \\(\\to\\)",
+      "inter-comm \\(\\lor\\) \\(\\to\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -3355,8 +3529,10 @@
     },
     "topicId": "logic:other",
     "aliases": [
-      "comm ant (\\(\\nrightarrow\\)) \\(\\land\\)",
-      "comm \\(\\land\\) ant (\\(\\nrightarrow\\))"
+      "inter-commutativity \\(\\nrightarrow\\) \\(\\land\\)",
+      "inter-comm \\(\\nrightarrow\\) \\(\\land\\)",
+      "inter-commutativity \\(\\land\\) \\(\\nrightarrow\\)",
+      "inter-comm \\(\\land\\) \\(\\nrightarrow\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -3399,7 +3575,7 @@
     "id": "L177",
     "statement": {
       "kind": "formula",
-      "text": "(A \\to B) \\to C \\neq \\neg C \\nrightarrow (\\neg B \\nrightarrow \\neg A)"
+      "text": "(A \\to B) \\to C \\not \\equiv \\neg C \\nrightarrow (\\neg B \\nrightarrow \\neg A)"
     },
     "topicId": "logic:other",
     "aliases": [],
@@ -3412,13 +3588,13 @@
     "id": "L178",
     "statement": {
       "kind": "formula",
-      "text": "A \\lor B \\equiv (A \\land B) \\lor (A \\neq B)"
+      "text": "A \\lor B \\equiv (A \\land B) \\lor (A \\not \\equiv B)"
     },
     "topicId": "logic:equivalences",
     "aliases": [
-      "\\(\\lor\\) as \\(\\land\\) \\(\\lor\\) \\(\\neq\\)",
       "cases of \\(\\lor\\)",
-      "\\(\\lor\\) cases"
+      "\\(\\lor\\) cases",
+      "\\(\\lor\\) as \\(\\land\\) \\(\\lor\\) \\(\\not \\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -3448,9 +3624,9 @@
     },
     "topicId": "logic:equivalences",
     "aliases": [
-      "\\(\\to\\) as \\(\\nrightarrow\\) \\(\\lor\\) \\(\\equiv\\)",
       "cases of \\(\\to\\)",
-      "\\(\\to\\) cases"
+      "\\(\\to\\) cases",
+      "\\(\\to\\) as \\(\\nrightarrow\\) \\(\\lor\\) \\(\\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -3461,11 +3637,11 @@
     "id": "L181",
     "statement": {
       "kind": "formula",
-      "text": "A \\nrightarrow B \\equiv (B \\to A) \\land (A \\neq B)"
+      "text": "A \\nrightarrow B \\equiv (B \\to A) \\land (A \\not \\equiv B)"
     },
     "topicId": "logic:equivalences",
     "aliases": [
-      "\\(\\nrightarrow\\) as \\(\\to\\) \\(\\land\\) \\(\\neq\\)"
+      "\\(\\nrightarrow\\) as \\(\\to\\) \\(\\land\\) \\(\\not \\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -3492,12 +3668,12 @@
     "id": "L183",
     "statement": {
       "kind": "formula",
-      "text": "A \\neq B \\equiv (A \\land \\neg B) \\lor (B \\land \\neg A)"
+      "text": "A \\not \\equiv B \\equiv (A \\land \\neg B) \\lor (B \\land \\neg A)"
     },
     "topicId": "logic:equivalences",
     "aliases": [
-      "cases of \\(\\neq\\)",
-      "\\(\\neq\\) cases"
+      "cases of \\(\\not \\equiv\\)",
+      "\\(\\not \\equiv\\) cases"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -3523,11 +3699,11 @@
     "id": "L185",
     "statement": {
       "kind": "formula",
-      "text": "A \\neq B \\equiv A \\lor B \\nrightarrow A \\land B"
+      "text": "A \\not \\equiv B \\equiv A \\lor B \\nrightarrow A \\land B"
     },
     "topicId": "logic:equivalences",
     "aliases": [
-      "\\(\\neq\\) as \\(\\lor\\) \\(\\nrightarrow\\) \\(\\land\\)"
+      "\\(\\not \\equiv\\) as \\(\\lor\\) \\(\\nrightarrow\\) \\(\\land\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -3542,7 +3718,14 @@
     },
     "topicId": "logic:equivalences",
     "aliases": [
-      "golden rule"
+      "golden rule",
+      "golden rule \\(\\equiv\\)",
+      "\\(\\equiv\\) as \\(\\lor\\) \\(\\equiv\\) \\(\\land\\)",
+      "\\(\\equiv\\) as \\(\\land\\) \\(\\equiv\\) \\(\\lor\\)",
+      "\\(\\lor\\) as \\(\\equiv\\) \\(\\equiv\\) \\(\\land\\)",
+      "\\(\\lor\\) as \\(\\land\\) \\(\\equiv\\) \\(\\equiv\\)",
+      "\\(\\land\\) as \\(\\equiv\\) \\(\\equiv\\) \\(\\lor\\)",
+      "\\(\\land\\) as \\(\\lor\\) \\(\\equiv\\) \\(\\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -3553,11 +3736,18 @@
     "id": "L187",
     "statement": {
       "kind": "formula",
-      "text": "A \\neq B \\equiv A \\to B \\equiv B \\nrightarrow A"
+      "text": "A \\not \\equiv B \\equiv A \\to B \\equiv B \\nrightarrow A"
     },
     "topicId": "logic:equivalences",
     "aliases": [
-      "\\(\\neg\\) golden rule"
+      "golden rule \\(\\neg\\)",
+      "golden rule \\(\\not \\equiv\\)",
+      "\\(\\not \\equiv\\) as \\(\\to\\) \\(\\equiv\\) \\(\\nrightarrow\\)",
+      "\\(\\not \\equiv\\) as \\(\\nrightarrow\\) \\(\\equiv\\) \\(\\to\\)",
+      "\\(\\to\\) as \\(\\not \\equiv\\) \\(\\equiv\\) \\(\\nrightarrow\\)",
+      "\\(\\to\\) as \\(\\nrightarrow\\) \\(\\equiv\\) \\(\\not \\equiv\\)",
+      "\\(\\nrightarrow\\) as \\(\\to\\) \\(\\equiv\\) \\(\\not \\equiv\\)",
+      "\\(\\nrightarrow\\) as \\(\\not \\equiv\\) \\(\\equiv\\) \\(\\to\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -3572,8 +3762,12 @@
     },
     "topicId": "logic:equivalences",
     "aliases": [
-      "\\(\\to\\) golden rule",
-      "\\(\\equiv\\) as \\(\\to\\) \\(\\equiv\\) \\(\\leftarrow\\)"
+      "golden rule \\(\\to\\)",
+      "\\(\\equiv\\) as \\(\\to\\) \\(\\equiv\\) \\(\\leftarrow\\)",
+      "\\(\\to\\) as \\(\\equiv\\) \\(\\equiv\\) \\(\\leftarrow\\)",
+      "\\(\\to\\) as \\(\\leftarrow\\) \\(\\equiv\\) \\(\\equiv\\)",
+      "\\(\\leftarrow\\) as \\(\\to\\) \\(\\equiv\\) \\(\\equiv\\)",
+      "\\(\\leftarrow\\) as \\(\\equiv\\) \\(\\equiv\\) \\(\\to\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -3588,8 +3782,12 @@
     },
     "topicId": "logic:equivalences",
     "aliases": [
-      "\\(\\nrightarrow\\) golden rule",
-      "\\(\\equiv\\) as \\(\\nrightarrow\\) \\(\\equiv\\) \\(\\nleftarrow\\)"
+      "golden rule \\(\\nrightarrow\\)",
+      "\\(\\equiv\\) as \\(\\nrightarrow\\) \\(\\equiv\\) \\(\\nleftarrow\\)",
+      "\\(\\nrightarrow\\) as \\(\\equiv\\) \\(\\equiv\\) \\(\\nleftarrow\\)",
+      "\\(\\nrightarrow\\) as \\(\\nleftarrow\\) \\(\\equiv\\) \\(\\equiv\\)",
+      "\\(\\nleftarrow\\) as \\(\\nrightarrow\\) \\(\\equiv\\) \\(\\equiv\\)",
+      "\\(\\nleftarrow\\) as \\(\\equiv\\) \\(\\equiv\\) \\(\\nrightarrow\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -3600,11 +3798,12 @@
     "id": "L190",
     "statement": {
       "kind": "formula",
-      "text": "A \\neq B \\equiv A \\to \\neg B \\equiv \\neg A \\to B"
+      "text": "A \\not \\equiv B \\equiv A \\to \\neg B \\equiv \\neg A \\to B"
     },
     "topicId": "logic:equivalences",
     "aliases": [
-      "\\(\\neq\\) as \\(\\to\\) \\(\\equiv\\) \\(\\to\\)"
+      "\\(\\not \\equiv\\) as \\((\\to \\neg)\\) \\(\\equiv\\) \\((\\neg \\to)\\)",
+      "\\(\\not \\equiv\\) as \\(\\to\\) \\(\\equiv\\) \\(\\to\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -3670,11 +3869,12 @@
     "id": "L195",
     "statement": {
       "kind": "formula",
-      "text": "A \\lor (B \\neq C) \\equiv A \\lor B \\neq A \\lor C \\neq A"
+      "text": "A \\lor (B \\not \\equiv C) \\equiv A \\lor B \\not \\equiv A \\lor C \\not \\equiv A"
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
-      "\\(\\lor\\) pseudo-dist \\(\\neq\\)"
+      "\\(\\lor\\) pseudo-distributes over \\(\\not \\equiv\\)",
+      "\\(\\lor\\) pseudo-dist \\(\\not \\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -3689,6 +3889,7 @@
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
+      "\\(\\land\\) pseudo-distributes over \\(\\equiv\\)",
       "\\(\\land\\) pseudo-dist \\(\\equiv\\)"
     ],
     "source": {
@@ -3704,6 +3905,7 @@
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
+      "\\(\\leftarrow\\) pseudo-distributes over \\(\\equiv\\)",
       "\\(\\leftarrow\\) pseudo-dist \\(\\equiv\\)"
     ],
     "source": {
@@ -3715,11 +3917,12 @@
     "id": "L198",
     "statement": {
       "kind": "formula",
-      "text": "A \\nrightarrow (B \\neq C) \\equiv A \\nrightarrow B \\neq A \\nrightarrow C \\neq A"
+      "text": "A \\nrightarrow (B \\not \\equiv C) \\equiv A \\nrightarrow B \\not \\equiv A \\nrightarrow C \\not \\equiv A"
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
-      "\\(\\nrightarrow\\) pseudo-dist \\(\\neq\\)"
+      "\\(\\nrightarrow\\) pseudo-distributes over \\(\\not \\equiv\\)",
+      "\\(\\nrightarrow\\) pseudo-dist \\(\\not \\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -3794,6 +3997,7 @@
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
+      "\\(\\to\\) distributes over \\(\\lor\\)",
       "\\(\\to\\) dist \\(\\lor\\)"
     ],
     "source": {
@@ -3809,6 +4013,7 @@
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
+      "\\(\\nleftarrow\\) distributes over \\(\\land\\)",
       "\\(\\nleftarrow\\) dist \\(\\land\\)"
     ],
     "source": {
@@ -3824,6 +4029,7 @@
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
+      "\\(\\to\\) distributes over \\(\\land\\)",
       "\\(\\to\\) dist \\(\\land\\)"
     ],
     "source": {
@@ -3839,6 +4045,7 @@
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
+      "\\(\\nleftarrow\\) distributes over \\(\\lor\\)",
       "\\(\\nleftarrow\\) dist \\(\\lor\\)"
     ],
     "source": {
@@ -3854,6 +4061,7 @@
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
+      "\\(\\leftarrow\\) pseudo-distributes over \\(\\lor\\)",
       "\\(\\leftarrow\\) pseudo-dist \\(\\lor\\)",
       "case analysis"
     ],
@@ -3870,6 +4078,7 @@
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
+      "\\(\\nrightarrow\\) pseudo-distributes over \\(\\lor\\)",
       "\\(\\nrightarrow\\) pseudo-dist \\(\\lor\\)"
     ],
     "source": {
@@ -3885,6 +4094,7 @@
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
+      "\\(\\leftarrow\\) pseudo-distributes over \\(\\land\\)",
       "\\(\\leftarrow\\) pseudo-dist \\(\\land\\)",
       "case analysis"
     ],
@@ -3901,6 +4111,7 @@
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
+      "\\(\\nrightarrow\\) pseudo-distributes over \\(\\lor\\)",
       "\\(\\nrightarrow\\) pseudo-dist \\(\\lor\\)"
     ],
     "source": {
@@ -3916,6 +4127,7 @@
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
+      "\\(\\to\\) distributes over \\(\\to\\)",
       "\\(\\to\\) dist \\(\\to\\)"
     ],
     "source": {
@@ -3931,6 +4143,7 @@
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
+      "\\(\\nleftarrow\\) distributes over \\(\\nleftarrow\\)",
       "\\(\\nleftarrow\\) dist \\(\\nleftarrow\\)"
     ],
     "source": {
@@ -3946,6 +4159,7 @@
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
+      "\\(\\to\\) pseudo-distributes over \\(\\to\\)",
       "\\(\\to\\) pseudo-dist \\(\\to\\)"
     ],
     "source": {
@@ -3961,6 +4175,7 @@
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
+      "\\(\\nleftarrow\\) pseudo-distributes over \\(\\nleftarrow\\)",
       "\\(\\nleftarrow\\) pseudo-dist \\(\\nleftarrow\\)"
     ],
     "source": {
@@ -4002,11 +4217,12 @@
     "id": "L217",
     "statement": {
       "kind": "formula",
-      "text": "A \\to (B \\neq C) \\neq A \\to B \\equiv A \\to C \\equiv A"
+      "text": "A \\to (B \\not \\equiv C) \\not \\equiv A \\to B \\equiv A \\to C \\equiv A"
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
-      "\\(\\to\\) pseudo-dist \\(\\neq\\)"
+      "\\(\\to\\) pseudo-distributes over \\(\\not \\equiv\\)",
+      "\\(\\to\\) pseudo-dist \\(\\not \\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -4017,10 +4233,11 @@
     "id": "L218",
     "statement": {
       "kind": "formula",
-      "text": "A \\nleftarrow (B \\equiv C) \\neq A \\equiv A \\nleftarrow B \\equiv A \\nleftarrow C"
+      "text": "A \\nleftarrow (B \\equiv C) \\not \\equiv A \\equiv A \\nleftarrow B \\equiv A \\nleftarrow C"
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
+      "\\(\\nleftarrow\\) pseudo-distributes over \\(\\equiv\\)",
       "\\(\\nleftarrow\\) pseudo-dist \\(\\equiv\\)"
     ],
     "source": {
@@ -4032,11 +4249,12 @@
     "id": "L219",
     "statement": {
       "kind": "formula",
-      "text": "A \\leftarrow (B \\neq C) \\equiv A \\leftarrow B \\equiv A \\leftarrow C"
+      "text": "A \\leftarrow (B \\not \\equiv C) \\equiv A \\leftarrow B \\equiv A \\leftarrow C"
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
-      "\\(\\leftarrow\\) pseudo-dist \\(\\neq\\)"
+      "\\(\\leftarrow\\) pseudo-distributes over \\(\\not \\equiv\\)",
+      "\\(\\leftarrow\\) pseudo-dist \\(\\not \\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -4047,10 +4265,11 @@
     "id": "L220",
     "statement": {
       "kind": "formula",
-      "text": "A \\nrightarrow (B \\equiv C) \\equiv A \\nrightarrow B \\neq A \\nrightarrow C"
+      "text": "A \\nrightarrow (B \\equiv C) \\equiv A \\nrightarrow B \\not \\equiv A \\nrightarrow C"
     },
     "topicId": "logic:distributive-laws",
     "aliases": [
+      "\\(\\nrightarrow\\) pseudo-distributes over \\(\\equiv\\)",
       "\\(\\nrightarrow\\) pseudo-dist \\(\\equiv\\)"
     ],
     "source": {
@@ -4095,6 +4314,7 @@
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [
+      "transitivity \\(\\to\\) \\(\\nrightarrow\\)",
       "transit \\(\\to\\) \\(\\nrightarrow\\)"
     ],
     "source": {
@@ -4110,6 +4330,7 @@
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [
+      "transitivity \\(\\nrightarrow\\) \\(\\nrightarrow\\)",
       "transit \\(\\nrightarrow\\) \\(\\nrightarrow\\)"
     ],
     "source": {
@@ -4124,7 +4345,10 @@
       "text": "(A \\to B) \\land (A \\nrightarrow C) \\to (C \\to B)"
     },
     "topicId": "logic:transitivity-monotonicity",
-    "aliases": [],
+    "aliases": [
+      "transitivity \\(\\nleftarrow\\) \\(\\to\\)",
+      "transit \\(\\nleftarrow\\) \\(\\to\\)"
+    ],
     "source": {
       "file": "logic_theorems.pdf",
       "page": 9
@@ -4138,6 +4362,7 @@
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [
+      "transitivity \\(\\to\\) \\(\\equiv\\)",
       "transit \\(\\to\\) \\(\\equiv\\)"
     ],
     "source": {
@@ -4153,6 +4378,7 @@
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [
+      "transitivity \\(\\nrightarrow\\) \\(\\equiv\\)",
       "transit \\(\\nrightarrow\\) \\(\\equiv\\)"
     ],
     "source": {
@@ -4164,7 +4390,7 @@
     "id": "L228",
     "statement": {
       "kind": "formula",
-      "text": "(A \\to B) \\land (A \\nrightarrow C) \\to (B \\neq C)"
+      "text": "(A \\to B) \\land (A \\nrightarrow C) \\to (B \\not \\equiv C)"
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [],
@@ -4181,6 +4407,7 @@
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [
+      "transitivity \\(\\equiv\\) \\(\\to\\)",
       "transit \\(\\equiv\\) \\(\\to\\)"
     ],
     "source": {
@@ -4196,6 +4423,7 @@
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [
+      "transitivity \\(\\equiv\\) \\(\\nrightarrow\\)",
       "transit \\(\\equiv\\) \\(\\nrightarrow\\)"
     ],
     "source": {
@@ -4207,7 +4435,7 @@
     "id": "L231",
     "statement": {
       "kind": "formula",
-      "text": "(A \\nrightarrow C) \\land (B \\to C) \\to (A \\neq B)"
+      "text": "(A \\nrightarrow C) \\land (B \\to C) \\to (A \\not \\equiv B)"
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [],
@@ -4227,6 +4455,7 @@
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [
+      "transitivity \\(\\equiv\\)",
       "transit \\(\\equiv\\)"
     ],
     "source": {
@@ -4238,11 +4467,14 @@
     "id": "L233",
     "statement": {
       "kind": "formula",
-      "text": "(A \\equiv B) \\land (B \\neq C) \\to (A \\neq C)"
+      "text": "(A \\equiv B) \\land (B \\not \\equiv C) \\to (A \\not \\equiv C)"
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [
-      "transit \\(\\equiv\\) \\(\\neq\\)"
+      "transitivity \\(\\equiv\\) \\(\\not \\equiv\\)",
+      "transit \\(\\equiv\\) \\(\\not \\equiv\\)",
+      "transitivity \\(\\not \\equiv\\) \\(\\equiv\\)",
+      "transit \\(\\not \\equiv\\) \\(\\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -4253,11 +4485,12 @@
     "id": "L234",
     "statement": {
       "kind": "formula",
-      "text": "(A \\neq B) \\land (B \\neq C) \\to (A \\equiv C)"
+      "text": "(A \\not \\equiv B) \\land (B \\not \\equiv C) \\to (A \\equiv C)"
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [
-      "transit \\(\\neq\\) \\(\\neq\\)"
+      "transitivity \\(\\not \\equiv\\) \\(\\not \\equiv\\)",
+      "transit \\(\\not \\equiv\\) \\(\\not \\equiv\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -4272,8 +4505,8 @@
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [
-      "dichotomy",
-      "dichotomy w \\(\\equiv\\)"
+      "dichotomy \\(\\equiv\\)",
+      "dichotomy"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -4284,7 +4517,7 @@
     "id": "L236",
     "statement": {
       "kind": "formula",
-      "text": "\\neg ((A \\neq B) \\land (B \\neq C) \\land (C \\neq A))"
+      "text": "\\neg ((A \\not \\equiv B) \\land (B \\not \\equiv C) \\land (C \\not \\equiv A))"
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [
@@ -4334,6 +4567,7 @@
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [
+      "\\(\\to\\) succedent exchange under \\(\\lor\\)",
       "\\(\\to\\) succ ex under \\(\\lor\\)"
     ],
     "source": {
@@ -4349,6 +4583,7 @@
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [
+      "\\(\\nrightarrow\\) succedent exchange under \\(\\land\\)",
       "\\(\\nrightarrow\\) succ ex under \\(\\land\\)"
     ],
     "source": {
@@ -4390,8 +4625,12 @@
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [
+      "monotonicity \\(\\equiv\\) under \\(\\lor\\)",
       "\\(\\equiv\\) monot \\(\\lor\\)",
-      "monot \\(\\equiv\\) \\(\\lor\\)"
+      "monot \\(\\equiv\\) \\(\\lor\\)",
+      "invariance \\(\\equiv\\) under \\(\\lor\\)",
+      "\\(\\equiv\\) invar \\(\\lor\\)",
+      "invar \\(\\equiv\\) \\(\\lor\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -4406,8 +4645,12 @@
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [
+      "monotonicity \\(\\equiv\\) under \\(\\land\\)",
       "\\(\\equiv\\) monot \\(\\land\\)",
-      "monot \\(\\equiv\\) \\(\\land\\)"
+      "monot \\(\\equiv\\) \\(\\land\\)",
+      "invariance \\(\\equiv\\) under \\(\\land\\)",
+      "\\(\\equiv\\) invar \\(\\land\\)",
+      "invar \\(\\equiv\\) \\(\\land\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -4422,8 +4665,12 @@
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [
+      "monotonicity \\(\\equiv\\) under \\(\\to\\)",
       "\\(\\equiv\\) monot \\(\\to\\)",
-      "monot \\(\\equiv\\) \\(\\to\\)"
+      "monot \\(\\equiv\\) \\(\\to\\)",
+      "invariance \\(\\equiv\\) under \\(\\to\\)",
+      "\\(\\equiv\\) invar \\(\\to\\)",
+      "invar \\(\\equiv\\) \\(\\to\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -4438,8 +4685,12 @@
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [
+      "monotonicity \\(\\equiv\\) under \\(\\nrightarrow\\)",
       "\\(\\equiv\\) monot \\(\\nrightarrow\\)",
-      "monot \\(\\equiv\\) \\(\\nrightarrow\\)"
+      "monot \\(\\equiv\\) \\(\\nrightarrow\\)",
+      "invariance \\(\\equiv\\) under \\(\\nrightarrow\\)",
+      "\\(\\equiv\\) invar \\(\\nrightarrow\\)",
+      "invar \\(\\equiv\\) \\(\\nrightarrow\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -4454,8 +4705,12 @@
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [
+      "monotonicity \\(\\equiv\\) under \\(\\leftarrow\\)",
       "\\(\\equiv\\) monot \\(\\leftarrow\\)",
-      "monot \\(\\equiv\\) \\(\\leftarrow\\)"
+      "monot \\(\\equiv\\) \\(\\leftarrow\\)",
+      "invariance \\(\\equiv\\) under \\(\\leftarrow\\)",
+      "\\(\\equiv\\) invar \\(\\leftarrow\\)",
+      "invar \\(\\equiv\\) \\(\\leftarrow\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -4470,8 +4725,12 @@
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [
+      "monotonicity \\(\\equiv\\) under \\(\\nleftarrow\\)",
       "\\(\\equiv\\) monot \\(\\nleftarrow\\)",
-      "monot \\(\\equiv\\) \\(\\nleftarrow\\)"
+      "monot \\(\\equiv\\) \\(\\nleftarrow\\)",
+      "invariance \\(\\equiv\\) under \\(\\nleftarrow\\)",
+      "\\(\\equiv\\) invar \\(\\nleftarrow\\)",
+      "invar \\(\\equiv\\) \\(\\nleftarrow\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -4486,6 +4745,7 @@
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [
+      "double monotonicity \\(\\equiv\\) \\(\\lor\\)",
       "double monot \\(\\equiv\\) \\(\\lor\\)"
     ],
     "source": {
@@ -4501,6 +4761,7 @@
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [
+      "double monotonicity \\(\\equiv\\) \\(\\land\\)",
       "double monot \\(\\equiv\\) \\(\\land\\)"
     ],
     "source": {
@@ -4516,6 +4777,7 @@
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [
+      "double monotonicity \\(\\equiv\\) \\(\\to\\)",
       "double monot \\(\\equiv\\) \\(\\to\\)"
     ],
     "source": {
@@ -4531,6 +4793,7 @@
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [
+      "double monotonicity \\(\\equiv\\) \\(\\nrightarrow\\)",
       "double monot \\(\\equiv\\) \\(\\nrightarrow\\)"
     ],
     "source": {
@@ -4545,7 +4808,12 @@
       "text": "(A \\to B) \\to (A \\land C \\to B \\lor D)"
     },
     "topicId": "logic:transitivity-monotonicity",
-    "aliases": [],
+    "aliases": [
+      "strengthening and weakening",
+      "strength and weak",
+      "strengthening of antecedent and weakening of consequent",
+      "strength ant and weak conseq"
+    ],
     "source": {
       "file": "logic_theorems.pdf",
       "page": 10
@@ -4559,8 +4827,12 @@
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [
+      "monotonicity \\(\\to\\) under \\(\\land\\)",
       "\\(\\to\\) monot \\(\\land\\)",
-      "monot \\(\\to\\) \\(\\land\\)"
+      "monot \\(\\to\\) \\(\\land\\)",
+      "invariance \\(\\to\\) under \\(\\land\\)",
+      "\\(\\to\\) invar \\(\\land\\)",
+      "invar \\(\\to\\) \\(\\land\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -4575,8 +4847,12 @@
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [
+      "monotonicity \\(\\to\\) under \\(\\lor\\)",
       "\\(\\to\\) monot \\(\\lor\\)",
-      "monot \\(\\to\\) \\(\\lor\\)"
+      "monot \\(\\to\\) \\(\\lor\\)",
+      "invariance \\(\\to\\) under \\(\\lor\\)",
+      "\\(\\to\\) invar \\(\\lor\\)",
+      "invar \\(\\to\\) \\(\\lor\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -4591,8 +4867,12 @@
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [
+      "monotonicity \\(\\to\\) under \\(\\leftarrow\\)",
       "\\(\\to\\) monot \\(\\leftarrow\\)",
-      "monot \\(\\to\\) \\(\\leftarrow\\)"
+      "monot \\(\\to\\) \\(\\leftarrow\\)",
+      "invariance \\(\\to\\) under \\(\\leftarrow\\)",
+      "\\(\\to\\) invar \\(\\leftarrow\\)",
+      "invar \\(\\to\\) \\(\\leftarrow\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -4607,8 +4887,12 @@
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [
+      "monotonicity \\(\\to\\) under \\(\\nrightarrow\\)",
       "\\(\\to\\) monot \\(\\nrightarrow\\)",
-      "monot \\(\\to\\) \\(\\nrightarrow\\)"
+      "monot \\(\\to\\) \\(\\nrightarrow\\)",
+      "invariance \\(\\to\\) under \\(\\nrightarrow\\)",
+      "\\(\\to\\) invar \\(\\nrightarrow\\)",
+      "invar \\(\\to\\) \\(\\nrightarrow\\)"
     ],
     "source": {
       "file": "logic_theorems.pdf",
@@ -4623,6 +4907,7 @@
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [
+      "double monotonicity \\(\\to\\) \\(\\land\\)",
       "double monot \\(\\to\\) \\(\\land\\)"
     ],
     "source": {
@@ -4638,6 +4923,7 @@
     },
     "topicId": "logic:transitivity-monotonicity",
     "aliases": [
+      "double monotonicity \\(\\to\\) \\(\\lor\\)",
       "double monot \\(\\to\\) \\(\\lor\\)"
     ],
     "source": {
